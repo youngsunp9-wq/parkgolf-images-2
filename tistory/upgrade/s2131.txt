@@ -1,0 +1,164 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 11월 30일</p>
+<p data-ke-size="size16"><b>9월 1일 JW신약과 현대약품이 상한가를 기록하며 시작된 탈모 치료제 테마는 석 달이 지난 지금 숫자로 다시 점검할 때입니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">해외 신약 개발사의 임상 결과, 국내 관련주의 3분기 실적, 탈모 치료 건강보험 적용 논의가 어디까지 왔는지 11월 30일 기준으로 정리했습니다.</p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">탈모 치료제 관련주, 9월 1일 상한가의 배경</h2>
+<p data-ke-size="size16">9월 1일 블룸버그가 비만 치료제 다음 투자처로 <b>탈모 신약 개발사</b>를 주목한다고 보도하자 국내 탈모 관련 종목이 한꺼번에 뛰었습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">당일 JW신약과 현대약품은 상한가를 기록했고 삼익제약, 바이오니아, 위더스제약, 명문제약도 두 자릿수로 올랐습니다(당시 보도 기준).</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">해외 파이프라인 기대감에 국내 <b>건강보험 급여화 논의</b>가 겹친 것이 급등의 두 가지 재료였습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그렇다면 해외 신약은 그 뒤 어떻게 됐을까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">베라더믹스 VDPHL01, 3상 주요 목표 달성</h2>
+<p data-ke-size="size16">미국 베라더믹스의 VDPHL01은 <b>서방형 먹는 미녹시딜</b>입니다. 남성형 탈모 환자 536명을 대상으로 한 3상에서 주요 평가 목표를 달성했다고 발표했습니다.</p>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@1a80a5ec8cddb68f721b053ee9ce982bb1c1bfa4/tistory/upgrade/img/tm_vd.png" alt="베라더믹스 VDPHL01 3상 6개월 모발 수 증가 위약 비교 그래프" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">VDPHL01 3상 결과</span></p>
+<p data-ke-size="size16">6개월 뒤 모발 수는 1일 2회 투여군에서 cm²당 <b>36.4개</b>, 1일 1회군에서 28.6개 늘었고 위약군은 6.6개였습니다. 치료와 관련된 심각한 이상반응은 보고되지 않았습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">다만 아직 <b>FDA 승인 전</b> 약입니다. 여성형 탈모 결과는 내년 상반기에 나올 예정이라고 보도됐습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>다른 해외 후보 물질도 함께 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">앱사이·코스모 등 해외 탈모 신약 파이프라인</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">회사</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">후보 물질</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">단계 (보도 기준)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">베라더믹스</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">VDPHL01 (먹는 약)</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;"><b>남성 3상 목표 달성</b></td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">앱사이</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">ABS-201 (AI 설계 항체)</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">1/2a상 첫 투약 (9월 보도)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">코스모 파마</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">클라스코테론 (바르는 약)</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">2027년 1분기 FDA 신청 계획</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">앱사이와 코스모의 일정은 9월 보도 기준이며, 그 뒤 새 결과는 이 글에서 확인하지 못했습니다. 신약은 허가 심사까지 일정이 자주 바뀝니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">먹는 약, 항체 주사, 바르는 약처럼 방식이 다양해졌다는 점이 이번 테마의 특징입니다. 1990년대 미녹시딜·피나스테리드 이후 새 기전 약이 거의 없었기 때문입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이제 국내 종목으로 돌아와 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">JW신약 주가, 상한가 이후 흐름</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">날짜</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">종가</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">8월 31일</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">2,300원</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">테마 직전</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">9월 1일</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">2,990원</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">상한가</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">9월 8일</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">3,890원</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">장중 4,335원 고점</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">11월 11일</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">2,465원</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">상승분 대부분 반납</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">JW신약은 일주일 만에 60% 넘게 올랐지만 10월 들어 거래가 줄면서 상승분 대부분을 되돌렸습니다. 9월 3일에는 투자경고종목 지정예고도 나왔습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 주가는 날마다 바뀝니다. 위 표는 날짜별 기록이며 지금 시세는 증권사 앱에서 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>주가가 식은 이유는 실적에서 보입니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">JW신약 3분기 실적, 탈모 효과는 아직</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@5d88d6daf5d9fab34ccee55ed9bd1f57e1d82d80/tistory/upgrade/img/tm_jw.png" alt="JW신약 2026년 3분기 매출 영업이익 누적 영업이익 그래프" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">JW신약 3분기 실적</span></p>
+<p data-ke-size="size16">11월 5일 잠정 공시 기준 3분기 매출은 <b>212.6억원(+3.3%)</b>, 영업이익은 26.1억원(-3.1%)으로 큰 변화가 없었습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">1~3분기 누적 영업이익은 90.8억원으로 50.4% 늘었지만 상반기 개선 덕분입니다. 탈모 사업 변화가 숫자로 드러난 단계는 아닙니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">바르는 탈모 치료제 후보 AD-303은 아직 상용화 전입니다. 임상 진척이 확인돼야 가치를 따질 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>다른 관련주들은 어떤 사업으로 묶였을까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국내 탈모 관련주 사업 연관성 정리</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">종목</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">탈모 관련 사업</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">JW신약</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">먹는 피나스테리드 제네릭, AD-303</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">현대약품</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">기존 탈모 치료제 판매</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">삼익제약·위더스제약</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">장기지속형 주사제 개발</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">바이오니아</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">RNA 간섭 기반 탈모 완화 제품</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">명문제약</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">탈모 관련 파이프라인</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">대부분 <b>기존 약 판매나 개발 초기 단계</b>입니다. 해외 신약이 성공해도 국내 회사가 직접 수혜를 받는 구조인지는 종목마다 따로 확인해야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">현대약품 등 다른 종목의 3분기 실적은 각 회사 공시(DART)에서 확인하는 것이 정확합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>테마의 또 다른 재료, 건강보험 이야기입니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">탈모 건강보험 급여화, 결정 미뤄져</h2>
+<p data-ke-size="size16">정부는 6월 청년층부터 탈모 치료에 건강보험을 적용하는 방안을 검토했고, 한 보도는 연간 재정 소요를 <b>최대 1,797억원</b>으로 추산했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">하지만 6월 말 복지부가 공론화 논의를 멈췄다는 보도가 나왔고, <b>11월 30일 현재 적용 대상과 시기는 정해지지 않았습니다.</b> 대한의사협회는 중증 질환이 먼저라며 반대하고 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">처방이 필요한 탈모 치료제 공급액은 2022년 2,164억원에서 2025년 2,568억원으로 늘었다는 국회 자료가 있습니다. 시장 자체는 커지고 있다는 뜻입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>정리하면 기대와 위험이 함께 있습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">탈모 관련주 투자 전 체크 포인트</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@666926183a6d65ec5f3bc9c5ee40e72f91a4602f/tistory/upgrade/img/tm_vs.png" alt="탈모 치료제 관련주 기대 요인과 위험 요인 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">기대와 위험</span></p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>해외 신약 소식은 국내 종목 실적과 바로 연결되지 않습니다</li>
+<li>급여화는 아직 결정 전이라 일정이 늦어질 수 있습니다</li>
+<li>테마주는 거래량이 줄면 빠르게 식습니다</li>
+<li>전환사채 같은 주식 수 증가 요인도 공시로 확인하세요</li>
+</ul>
+<p data-ke-size="size16">테마 초기에 산 사람과 고점에 산 사람의 결과가 크게 갈렸습니다. 뉴스보다 <b>실적과 공시</b>를 먼저 보는 습관이 필요합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>앞으로 볼 일정도 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">탈모 치료제 테마, 앞으로 볼 일정</h2>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>베라더믹스 여성형 탈모 결과 (내년 상반기 예정 보도)</li>
+<li>베라더믹스 FDA 허가 신청 여부</li>
+<li>코스모 클라스코테론 FDA 신청 (2027년 1분기 계획)</li>
+<li>복지부 탈모 급여화 재논의 여부</li>
+<li>국내 관련주 4분기 실적 (내년 초 공시)</li>
+</ol>
+<p data-ke-size="size16">이 일정이 다가올 때마다 테마가 다시 움직일 수 있습니다. 다만 같은 재료로 두 번째 급등이 나올지는 아무도 장담할 수 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">💡 관심 종목은 공시 알림을 켜 두면 실적과 임상 소식을 놓치지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 받는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">탈모 치료제 관련주 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 탈모 관련주는 왜 9월에 급등했나요?</b><br />A. 해외 탈모 신약 개발사에 대한 월가 관심 보도와 국내 건강보험 적용 논의가 겹쳤기 때문입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 베라더믹스 먹는 탈모약은 승인됐나요?</b><br />A. 아닙니다. 남성 3상에서 주요 목표를 달성했지만 11월 30일 현재 FDA 승인 전입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 탈모 치료 건강보험 적용은 확정됐나요?</b><br />A. 아닙니다. 6월 검토 뒤 공론화가 멈췄다는 보도가 있었고, 현재까지 대상과 시기는 발표되지 않았습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. JW신약 3분기 실적은 어땠나요?</b><br />A. 매출 212.6억원(+3.3%), 영업이익 26.1억원(-3.1%)입니다. 누적 영업이익은 50.4% 늘었습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 탈모 관련주는 지금 사도 되나요?</b><br />A. 이 글은 투자 권유가 아닙니다. 실적·공시·임상 일정을 직접 확인하고 본인 판단으로 결정하세요.</p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 탈모 치료제 관련주 핵심 요약</h2>
+<div data-polished="1" style="background: #f5f3ff; border-left: 5px solid #7c3aed; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 해외 베라더믹스 먹는 탈모약은 <b>3상 목표를 달성</b>했지만 아직 승인 전입니다.<br />② JW신약 3분기 실적은 <b>큰 변화가 없었고</b>, 주가는 9월 상승분 대부분을 반납했습니다.<br />③ 탈모 건강보험 적용은 <b>11월 30일 현재 결정되지 않았습니다.</b></p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 베라더믹스 3상 발표 보도(2026년), JW신약 영업(잠정)실적 공시(2026.11.05), 탈모약 급여화 관련 보도(데일리메디·데일리팜·주간경향, 2026년 6월). 이 글은 정보 제공용이며 특정 종목의 매수·매도를 권유하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.</p>
