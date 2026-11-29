@@ -1,0 +1,179 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 11월 30일</p>
+<p data-ke-size="size16"><b>국민임대주택은 1인 가구 월소득 343만 2,027원 이하면 신청할 수 있고, 주변 시세의 60~80% 임대료로 최장 30년까지 살 수 있습니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">혼자 사는 분, 부부 둘이 사는 분도 대상이 됩니다. 마이홈포털의 2026년도 적용 기준으로 소득·자산·순위·신청 방법을 정리했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">국민임대는 공고가 지역마다 수시로 나오기 때문에 기준을 미리 알아 두면 공고가 떴을 때 바로 신청할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">소득과 자산을 먼저 계산해 보고, 맞는 면적과 순위를 차례로 확인해 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="text-align: center; margin: 20px 0;"><a style="display: inline-block; background: #15803d; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://dustm.tndlrs.com/301">생애최초 특별공급 자격도 확인하기</a></p>
+<h2 style="border-left: 6px solid #15803d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국민임대주택이란 (시세 60~80%, 최장 30년)</h2>
+<p data-ke-size="size16">국민임대주택은 나라와 LH, 지방공사가 무주택 서민에게 빌려주는 <b>장기 공공임대주택</b>입니다. 보증금과 월 임대료가 주변 시세의 60~80% 수준입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">계약은 <b>2년마다 갱신</b>하고, 자격을 계속 유지하면 최장 30년까지 살 수 있습니다. 집주인이 바뀌어 이사해야 하는 걱정이 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>먼저 기본 자격부터 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #15803d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국민임대 입주 자격 (무주택 세대)</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@82b29bbdbad25740cd686d4ebdb81d553271a536/tistory/upgrade/img/gm_fact.png" alt="국민임대주택 임대료 거주기간 총자산 자동차 기준 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">국민임대 한눈에</span></p>
+<p data-ke-size="size16">모집공고일 현재 <b>세대 구성원 모두 무주택</b>이어야 합니다. 세대 구성원은 신청자, 배우자, 함께 사는 부모와 자녀 등입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">여기에 소득 기준과 자산 기준을 함께 맞춰야 합니다. 두 가지 중 하나만 넘어도 신청할 수 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>가장 궁금한 소득 기준입니다.</b></p>
+<h2 style="border-left: 6px solid #15803d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2026 국민임대 소득 기준표</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #15803d; color: #ffffff; padding: 10px; border: 1px solid #15803d;">가구원 수</th>
+<th style="background: #15803d; color: #ffffff; padding: 10px; border: 1px solid #15803d;">일반 기준 (월평균)</th>
+<th style="background: #15803d; color: #ffffff; padding: 10px; border: 1px solid #15803d;">50㎡ 미만 우선 기준</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;">1인</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;"><b>3,432,027원</b> (90%)</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;">2,669,354원 (70%)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center; background: #f0fdf4;">2인</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center; background: #f0fdf4;"><b>4,693,016원</b> (80%)</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center; background: #f0fdf4;">3,519,762원 (60%)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;">3인</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;">5,717,900원 (70%)</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;">4,084,215원 (50%)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center; background: #f0fdf4;">4인</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center; background: #f0fdf4;">6,161,541원 (70%)</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center; background: #f0fdf4;">4,401,101원 (50%)</td></tr>
+</tbody>
+</table>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@babb41eebe28ea44b9bf1e4c309275051fc59493/tistory/upgrade/img/gm_inc.png" alt="국민임대주택 가구원수별 소득 기준 그래프" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">소득 기준</span></p>
+<p data-ke-size="size16">기준은 전년도 도시근로자 월평균소득입니다. <b>1인 가구는 90%, 2인 가구는 80%</b>까지 넓혀 줘 혼자 사는 분에게 유리합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>소득만큼 중요한 것이 자산입니다.</b></p>
+<h2 style="border-left: 6px solid #15803d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국민임대 자산 기준 (총자산·자동차)</h2>
+<table style="width: 100%; border-collapse: collapse; text-align: center; margin: 8px 0 20px 0;" data-ke-align="alignLeft">
+<tbody>
+<tr>
+<td style="width: 50%; padding: 16px 8px; background: #dcfce7; border: 4px solid #ffffff;"><span style="font-size: 13px; color: #555;">총자산</span><br /><b>3억4,500만원 이하</b></td>
+<td style="width: 50%; padding: 16px 8px; background: #dcfce7; border: 4px solid #ffffff;"><span style="font-size: 13px; color: #555;">자동차</span><br /><b>4,542만원 이하</b></td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16">총자산은 부동산, 자동차, 금융자산, 일반자산을 모두 더한 뒤 <b>부채를 빼서</b> 계산합니다. 세대원 전체를 합칩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">자동차는 가장 비싼 차 한 대가 아니라 보유한 차 가격을 기준표대로 따집니다. 지역 공사 공고는 숫자가 조금 다를 수 있으니 공고문을 꼭 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>평수에 따라 순위 정하는 방식도 다릅니다.</b></p>
+<h2 style="border-left: 6px solid #15803d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">전용면적별 입주 순위</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #15803d; color: #ffffff; padding: 10px; border: 1px solid #15803d;">면적</th>
+<th style="background: #15803d; color: #ffffff; padding: 10px; border: 1px solid #15803d;">1순위</th>
+<th style="background: #15803d; color: #ffffff; padding: 10px; border: 1px solid #15803d;">2순위</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;">50㎡ 미만</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;"><b>해당 시·군·구 거주자</b></td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;">연접 지역 거주자</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center; background: #f0fdf4;">50㎡ 이상</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center; background: #f0fdf4;"><b>청약통장 24회 이상</b> 납입</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center; background: #f0fdf4;">6회 이상 납입</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">전용 50㎡ 미만 작은 집은 <b>청약통장이 없어도</b> 그 지역에 살면 1순위입니다. 혼자 사는 분에게 가장 문턱이 낮은 길입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">50㎡ 미만 물량은 소득 50% 이하(1인 70%, 2인 60%) 세대에게 먼저 돌아가고, 남은 집을 70% 이하 세대에게 공급합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>고령자나 장애인은 따로 우선 물량이 있습니다.</b></p>
+<h2 style="border-left: 6px solid #15803d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국민임대 우선공급 대상</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>65세 이상 고령자</li>
+<li>장애인</li>
+<li>한부모가족</li>
+<li>신혼부부·다자녀 가구</li>
+<li>국가유공자 등 기관 추천 대상</li>
+</ul>
+<p data-ke-size="size16">우선공급 대상은 일반공급보다 먼저 뽑힙니다. 우선공급은 <b>방문 접수</b>만 받는 경우도 있으니 공고문의 접수 방법을 꼭 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이제 신청 순서입니다.</b></p>
+<h2 style="border-left: 6px solid #15803d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국민임대 신청 방법</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@f160e1f4766ebc7dae1200e8e682c26fd574b997/tistory/upgrade/img/gm_flow.png" alt="국민임대주택 공고 확인부터 계약 입주까지 신청 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">신청 순서</span></p>
+<p data-ke-size="size16">공고는 <b>마이홈포털</b>과 <b>LH청약플러스</b>에 올라옵니다. 경기도는 경기주택도시공사(GH) 공고도 함께 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">당첨 여부는 LH 전화(1661-7700)로도 확인할 수 있습니다. 서류 제출 기한을 놓치면 당첨이 취소되니 날짜를 달력에 적어 두세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>살다가 주의할 점도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #15803d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국민임대 갱신 때 주의할 점</h2>
+<p data-ke-size="size16">2년마다 계약을 갱신할 때 <b>소득과 자산을 다시 확인</b>합니다. 기준을 넘으면 임대료가 올라가거나 재계약이 안 될 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">자녀가 취업해 세대 소득이 늘거나 차를 바꿀 때는 미리 기준을 확인해 보세요. 집을 사면 무주택 조건이 깨져 나가야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 숫자는 매년 바뀝니다. 신청 전에 해당 단지 공고문을 최종 기준으로 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>몇 가지를 더 알아 두면 좋습니다.</b></p>
+<h2 style="border-left: 6px solid #15803d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국민임대주택, 더 알아 두면 좋은 점</h2>
+<p data-ke-size="size16"><b>부부 둘이 살면 소득 기준이 얼마인가요?</b><br />2인 가구는 월평균소득 4,693,016원 이하(80%)면 일반공급 기준을 맞춥니다. 50㎡ 미만 우선 물량은 3,519,762원 이하입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>계약 갱신 때 소득이 늘면 바로 나가야 하나요?</b><br />기준을 조금 넘으면 임대료 할증으로 계속 살 수 있는 경우도 있지만, 크게 넘으면 재계약이 안 될 수 있습니다. 단지 공고의 갱신 기준을 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>국민임대가 나에게 맞는지 다른 임대와 비교해 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #15803d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국민임대 vs 행복주택 vs 영구임대</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #15803d; color: #ffffff; padding: 10px; border: 1px solid #15803d;">구분</th>
+<th style="background: #15803d; color: #ffffff; padding: 10px; border: 1px solid #15803d;">주요 대상</th>
+<th style="background: #15803d; color: #ffffff; padding: 10px; border: 1px solid #15803d;">특징</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;">국민임대</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;">무주택 서민·1~2인 가구</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;"><b>최장 30년</b> 거주</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center; background: #f0fdf4;">행복주택</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center; background: #f0fdf4;">청년·신혼부부 등</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center; background: #f0fdf4;">젊은 층 위주, 거주 기간 제한</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;">영구임대</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;">기초생활수급자 등</td><td style="padding: 10px; border: 1px solid #bbf7d0; text-align: center;">임대료가 가장 낮음</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">국민임대는 소득 문턱이 비교적 넓고 오래 살 수 있다는 점이 장점입니다. 수급자라면 영구임대를, 청년이라면 행복주택도 함께 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">요즘은 여러 공공임대를 하나로 묶은 통합공공임대 공고도 나오니 마이홈포털에서 같이 확인하면 좋습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>50~60대가 특히 챙길 점도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #15803d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">50~60대가 국민임대 신청할 때</h2>
+<p data-ke-size="size16">자녀가 독립해 부부 둘만 남았다면 <b>2인 가구 기준(월 469만원)</b>을 적용받습니다. 퇴직 뒤 소득이 줄었다면 다시 계산해 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">65세가 넘으면 고령자 우선공급 대상이 될 수 있습니다. 집을 판 돈이 예금으로 남아 있다면 총자산 3억4,500만원 기준에 들어가는지 꼭 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 받는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #15803d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국민임대주택 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 청약통장이 없어도 되나요?</b><br />A. 전용 50㎡ 미만은 청약통장 없이도 해당 지역에 살면 1순위입니다. 50㎡ 이상은 납입 횟수가 필요합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 혼자 살아도 신청할 수 있나요?</b><br />A. 네. 1인 가구는 월소득 3,432,027원 이하(90%)면 일반공급에 신청할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 얼마나 오래 살 수 있나요?</b><br />A. 2년마다 갱신하며 자격을 유지하면 최장 30년까지 살 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 자산은 어떻게 계산하나요?</b><br />A. 세대원 전체의 부동산, 자동차, 금융자산 등을 더하고 부채를 뺀 금액이 3억4,500만원 이하여야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 공고는 어디서 보나요?</b><br />A. 마이홈포털과 LH청약플러스, 지역 공사 누리집에서 볼 수 있습니다.</p>
+<h2 style="border-left: 6px solid #15803d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 국민임대주택 핵심 요약</h2>
+<div data-polished="1" style="background: #f0fdf4; border-left: 5px solid #15803d; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 1인 가구 월 <b>343만원</b>, 2인 가구 <b>469만원</b> 이하면 신청 대상입니다.<br />② 총자산 <b>3억4,500만원</b>, 자동차 <b>4,542만원</b> 이하(2026년도 기준).<br />③ 시세 60~80% 임대료로 <b>최장 30년</b>, 50㎡ 미만은 청약통장 없이 1순위.</p>
+</div>
+<p style="text-align: center; margin: 24px 0;"><a style="display: inline-block; background: #15803d; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://www.myhome.go.kr/hws/portal/cont/selectNationalRentalHouseView.do">마이홈포털 국민임대 안내 보기</a></p>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 마이홈포털 국민임대주택 안내(2026년도 적용 기준, 11월 30일 확인). 지역 공사 공고는 기준이 조금 다를 수 있으니 단지 공고문을 따르세요.</p>
