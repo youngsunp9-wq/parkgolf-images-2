@@ -1,0 +1,171 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 11월 30일</p>
+<p data-ke-size="size16"><b>생애최초 특별공급은 민영주택 물량의 30%를 추첨으로 뽑아, 소득이 160%를 넘거나 혼자 사는 자녀도 부동산 3억3,100만원 이하면 기회가 있습니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">가점이 낮아 일반 청약은 엄두가 안 나는 자녀를 둔 부모님이라면 꼭 알아 두세요. 청약홈 기준으로 자격과 소득 기준을 정리했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">생애최초는 조건 하나만 빠져도 당첨 뒤 부적격으로 취소될 수 있어 미리 따져 보는 것이 가장 중요합니다. 자격, 소득표, 추첨 조건, 자주 떨어지는 이유까지 순서대로 확인해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">자녀와 함께 등본, 소득세 납부 기록, 청약통장을 한 번에 점검해 두면 공고가 났을 때 서두르지 않아도 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="text-align: center; margin: 20px 0;"><a style="display: inline-block; background: #b45309; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://dustm.tndlrs.com/291">국민임대주택 자격도 확인하기</a></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">생애최초 특별공급이란</h2>
+<p data-ke-size="size16">생애최초 특별공급은 <b>평생 한 번도 집을 가져 본 적 없는 세대</b>에게 새 아파트를 먼저 분양하는 제도입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">일반 청약처럼 무주택 기간이나 부양가족 수로 점수를 매기지 않습니다. 자격을 갖춘 사람끼리 <b>소득 구간과 추첨</b>으로 당첨자를 정합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">그래서 가점이 낮은 20~30대 자녀도 충분히 노려 볼 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>물량은 어떻게 나눌까요?</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">민영주택 생애최초 물량 (우선 50·일반 20·추첨 30)</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@6842ea772b1d7d1995a5c21d31f11903fd3dc664/tistory/upgrade/img/sc_flow.png" alt="민영주택 생애최초 특별공급 우선 일반 추첨 배정 비율" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">물량 나누기</span></p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>우선공급 50%: 소득 130% 이하</li>
+<li>일반공급 20%: 130% 초과 160% 이하</li>
+<li>추첨공급 30%: 소득 160% 초과 + 부동산 3억3,100만원 이하, 또는 1인 가구</li>
+</ul>
+<p data-ke-size="size16">특별공급 전체 물량은 단지마다 다르니 입주자모집공고의 특별공급 표를 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>소득 기준을 금액으로 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">생애최초 소득 기준 금액표</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">가구원 수</th>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">130% (우선)</th>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">160% (일반)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">3인 이하</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">9,793,892원</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;"><b>12,054,021원</b></td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">4인</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">11,442,863원</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;"><b>14,083,523원</b></td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">5인</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">12,125,081원</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">14,923,176원</td></tr>
+</tbody>
+</table>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@7a18c221b71b3ad906e0b019a863bb92dc041969/tistory/upgrade/img/sc_inc.png" alt="생애최초 특별공급 3인 이하 가구 소득 기준 그래프" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">소득 기준</span></p>
+<p data-ke-size="size16">청약홈에 게시된 <b>2025년도 도시근로자 월평균소득 기준표</b>입니다. 통계가 새로 나오면 금액이 바뀌니 실제 단지 공고문 금액을 따르세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>소득이 넘어도 길이 있습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">소득 160% 넘어도 되는 추첨 30%</h2>
+<p data-ke-size="size16">소득이 160%를 넘는 맞벌이 부부도 <b>토지·건물 합계가 3억3,100만원 이하</b>면 추첨 물량에 신청할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">여기서 자산은 <b>부동산 가액만</b> 봅니다. 자동차나 예금은 이 추첨 기준에 들어가지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">💡 고소득 맞벌이 자녀라면 일반 청약 가점보다 생애최초 추첨이 더 현실적인 경우가 많습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>혼자 사는 자녀는 어떨까요?</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">1인 가구 생애최초 신청 조건</h2>
+<p data-ke-size="size16">결혼하지 않은 1인 가구도 <b>추첨 물량</b>에 신청할 수 있습니다. 소득 기준이나 부동산 기준 가운데 하나를 맞추면 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">다만 등본에 혼자만 있는 단독세대는 <b>전용 60㎡ 이하</b> 주택형만 신청할 수 있습니다. 부모와 함께 등본에 있으면 85㎡ 이하까지 가능합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">정확한 면적 조건은 단지 공고문에서 다시 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>가장 많이 떨어지는 이유는 따로 있습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">세대원 전원 무주택 이력 (부모님 주의)</h2>
+<p data-ke-size="size16">생애최초는 <b>세대원 모두가 과거에 한 번도</b> 집을 가진 적이 없어야 합니다. 지금 없는 것만으로는 부족합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">다른 청약에서는 만 60세 이상 부모의 집을 무주택으로 봐 주기도 하지만, 생애최초에는 이 예외가 없습니다. 같이 사는 부모님이 집을 가진 적이 있다면 자녀는 신청할 수 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 부모님과 같은 등본에 있는 자녀라면 세대 분리 여부를 공고일 전에 미리 따져 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>소득세 5년 조건도 빠뜨리기 쉽습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">소득세 5년 납부 요건</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@094f469880c19bd3ce236e4f9c9435d4d57254c1/tistory/upgrade/img/sc_chk.png" alt="생애최초 특별공급 신청 전 체크 무주택 소득세 청약통장 1인가구" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">신청 전 체크</span></p>
+<p data-ke-size="size16">근로자나 자영업자로 <b>통산 5년 이상 소득세를 낸 기록</b>이 있어야 합니다. 5년 연속일 필요는 없고, 띄엄띄엄 낸 해를 합쳐도 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">홈택스에서 소득금액증명이나 원천징수영수증으로 납부한 해를 미리 세어 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이제 신청 순서입니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">생애최초 특별공급 신청 방법</h2>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>홈택스에서 소득세 납부 연수 확인</li>
+<li>청약통장 1순위 요건과 지역별 예치금 확인</li>
+<li>청약홈에서 관심 단지 공고 확인</li>
+<li>특별공급 청약일에 청약홈 접수</li>
+<li>당첨 뒤 서류 제출과 자격 검증</li>
+</ol>
+<p data-ke-size="size16">특별공급은 <b>평생 한 번</b>만 당첨될 수 있습니다. 자녀와 함께 원하는 지역과 평수를 정해 두고 공고를 기다리세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>몇 가지를 더 알아 두면 좋습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">생애최초 특별공급, 더 알아 두면 좋은 점</h2>
+<p data-ke-size="size16"><b>당첨 뒤 부적격이 되면 어떻게 되나요?</b><br />당첨이 취소되고 일정 기간 다른 청약도 제한될 수 있습니다. 신청 전에 무주택 이력과 소득세 납부 연수를 꼭 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>국민주택 생애최초는 기준이 다른가요?</b><br />네. 국민주택은 우선 100%, 일반 130% 이하 등 민영보다 소득 기준이 낮게 잡혀 있습니다. 단지가 민영인지 국민주택인지 공고문에서 먼저 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>결혼한 자녀는 1인 가구가 아닌가요?</b><br />혼인 중이거나 미혼 자녀가 있으면 1인 가구가 아니라 일반 기준을 적용받습니다. 1인 가구 조건은 혼자 사는 미혼자에게 해당합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>부모님 입장에서 미리 챙길 점도 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">부모님이 자녀 청약을 도울 때</h2>
+<p data-ke-size="size16">자녀 이름으로 된 <b>청약통장</b>이 1순위 요건을 채우고 있는지 먼저 보세요. 지역마다 가입 기간과 예치금 기준이 다릅니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">부모님과 같은 등본에 있는 자녀는 부모님의 주택 소유 이력이 그대로 영향을 줍니다. 세대 분리는 공고일 전에 끝나 있어야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">당첨 뒤 계약금과 중도금 계획도 미리 세워 두세요. 자금 계획 없이 당첨되면 포기하는 경우가 생깁니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>다른 특별공급과 비교도 해 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">생애최초 vs 신혼부부 특공 비교</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">구분</th>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">생애최초</th>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">신혼부부</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">핵심 조건</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;"><b>평생 무주택</b>·소득세 5년</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">혼인 7년 이내</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">1인 가구</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">추첨 신청 가능</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">신청 불가</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">추첨 기준</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">부동산 3억3,100만 이하</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">부동산 3억3,100만 이하</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">특별공급은 평생 한 번이니 자녀 상황에 더 유리한 쪽을 골라 신청하는 것이 좋습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 받는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">생애최초 특별공급 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 혼자 사는 자녀도 신청할 수 있나요?</b><br />A. 네. 추첨 물량에 신청할 수 있고, 단독세대는 전용 60㎡ 이하 주택형만 가능합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 소득이 160%를 넘으면 안 되나요?</b><br />A. 부동산 합계가 3억3,100만원 이하면 추첨 30% 물량에 신청할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 부모님이 예전에 집을 팔았어요.</b><br />A. 같은 세대원이 과거에 집을 가진 적이 있으면 생애최초 자격이 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 소득세는 5년 연속 내야 하나요?</b><br />A. 아닙니다. 낸 해를 합쳐 통산 5년 이상이면 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 아이를 낳으면 기준이 넓어지나요?</b><br />A. LH 공공분양은 2023년 3월 28일 이후 출산 가구에 기준을 10~20%p 넓혀 줍니다. 민영은 공고문을 확인하세요.</p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 생애최초 특별공급 핵심 요약</h2>
+<div data-polished="1" style="background: #fffbeb; border-left: 5px solid #b45309; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 민영주택은 우선 50%·일반 20%·<b>추첨 30%</b>로 나눠 뽑습니다.<br />② 소득 160% 초과나 1인 가구도 <b>부동산 3억3,100만원 이하</b>면 추첨 기회.<br />③ 세대원 <b>평생 무주택</b>, 소득세 <b>통산 5년</b>이 꼭 필요합니다.</p>
+</div>
+<p style="text-align: center; margin: 24px 0;"><a style="display: inline-block; background: #b45309; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://www.applyhome.co.kr/ar/ara/selectSubscrptIntroSpetialView.do">청약홈 특별공급 안내 보기</a></p>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 한국부동산원 청약홈 특별공급 제도 안내(2025년도 도시근로자 월평균소득 기준표, 2026년 11월 30일 확인). 실제 기준은 단지별 입주자모집공고를 따릅니다.</p>
