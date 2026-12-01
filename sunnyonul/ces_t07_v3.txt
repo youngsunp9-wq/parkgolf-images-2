@@ -1,0 +1,218 @@
+<div data-polished="1" style="font-size: 18px; line-height: 1.85; color: #222;">
+
+<div style="background: #f1f5ff; border-left: 6px solid #2f5bea; padding: 16px 18px; margin: 0 0 20px; border-radius: 8px;">
+<b>이 글 핵심 3줄</b><br>
+· CES 2027 기조연설자 6명이 발표됐고, 모빌리티와 로봇이 그중 절반입니다<br>
+· 한국 기업은 기조연설 대신 미디어데이 무대에 섭니다: LG전자 월드 프리미어, 기아 프레스 콘퍼런스<br>
+· 웨이모와 레노버 연설은 한국 시간으로 낮, 국내 증시가 열려 있는 시간에 열립니다
+</div>
+
+<p>__THUMB__</p>
+
+<p>CES를 챙겨 보는 분들이 가장 먼저 찾는 것은 기조연설 일정입니다. 누가 무대에 오르느냐가 그해 기술 업계가 어디를 보고 있는지 알려주기 때문입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>CES 2027 개막(현지 1월 6일)을 한 달여 앞두고 기조연설자 명단이 거의 모양을 갖췄습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p>이번 글에서는 누가 언제 무대에 서는지 한국 시간으로 정리하고, 한국 기업은 어떤 무대를 준비하는지 쉽게 풀어 보겠습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>먼저 기조연설이 왜 그렇게 주목받는지부터 짚어 보겠습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 기조연설이 중요한 이유</h2>
+
+<p>CES 기조연설은 주최 측인 미국소비자기술협회(CTA)가 직접 고른 기업의 최고경영자가 큰 무대에서 1시간 안팎으로 회사의 비전을 발표하는 자리입니다. 전 세계 언론이 생중계하듯 보도합니다.</p>
+
+<ul>
+<li><b>트렌드의 신호</b>: 어떤 산업의 CEO가 초대받았는지가 그해 CES의 중심 주제를 보여줌</li>
+<li><b>신제품 첫 공개</b>: 새 차량, 새 플랫폼, 새 파트너십이 이 무대에서 처음 나오는 경우가 많음</li>
+<li><b>시장의 관심</b>: 연설 기업과 손잡은 회사들까지 함께 주목받음</li>
+</ul>
+
+<p>그래서 기조연설 명단을 보면 "올해 CES는 어디에 힘을 줬나"가 한눈에 보입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그럼 올해 명단에는 어떤 이름이 올라 있을까요?</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 기조연설자 6명 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@03f97934d8bac7e48c34fd2576178e9aefcd3f70/sunnyonul/img2/t07_keynotes.png" alt="CES 2027 기조연설자 6명 웨이모 스텔란티스 WPP 워너뮤직 레노버 애질리티" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">CES 2027 기조연설자 · 자료: CES 공식 보도자료 · 파인더스 경제인사이트 작성</span></p>
+
+
+<table style="width: 100%; border-collapse: collapse; font-size: 16px; margin: 12px 0 20px;">
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>웨이모</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">테케드라 마와카나 공동 CEO, 자율주행 로보택시</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>스텔란티스</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">안토니오 필로사 CEO, 사람 중심 모빌리티와 새 차량 공개</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>WPP</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">신디 로즈 CEO, AI 시대의 데이터와 신뢰</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>워너뮤직그룹</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">로버트 키넬 CEO, 음악 기업 대표의 첫 공식 기조연설</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>레노버</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">양위안칭 회장, 공연장 스피어에서 하이브리드 AI 발표</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>애질리티 로보틱스</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">페기 존슨 CEO, 초청제 만찬(LIT) 연설</td></tr>
+</tbody>
+</table>
+
+<p>자율주행, 완성차, 휴머노이드 로봇까지 <b>움직이는 기계</b> 쪽이 세 자리를 차지했습니다. 반면 한국 기업 CEO의 공식 기조연설은 12월 초 기준으로 아직 발표되지 않았습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>명단을 알았으니 이제 시간표가 궁금해집니다. 한국에서는 언제 볼 수 있을까요?</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">기조연설 시간표, 한국 시간으로 바꾸면</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@edb82158271b224ae057898e268fa451eca28474/sunnyonul/img2/t07_kst.png" alt="CES 2027 기조연설 한국 시간 일정표" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">CES 2027 기조연설 한국 시간 · 자료: CES 공식 보도자료 · 파인더스 경제인사이트 작성</span></p>
+
+
+<p>라스베이거스는 한국보다 17시간 늦습니다. 현지 시각에 17시간을 더하면 한국 시간이 됩니다.</p>
+
+<ul>
+<li><b>1월 6일(수) 오전 11시 30분</b>: 웨이모 (현지 5일 저녁, 개막 전날)</li>
+<li><b>1월 7일(목) 새벽 1시 30분</b>: 스텔란티스 (현지 개막일 첫 무대)</li>
+<li><b>1월 7일(목) 새벽 4시</b>: WPP (업계지 보도 기준)</li>
+<li><b>1월 7일(목) 오전 7시</b>: 워너뮤직그룹</li>
+<li><b>1월 7일(목) 오전 10시</b>: 레노버</li>
+<li><b>현지 1월 7일</b>: 애질리티 로보틱스 만찬 연설, 시각 미공개</li>
+</ul>
+
+<p>눈여겨볼 점은 웨이모와 레노버 연설이 한국의 평일 낮, 그러니까 <b>국내 증시가 열려 있는 시간</b>에 열린다는 것입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그런데 기조연설보다 먼저 열리는 무대가 있습니다. 바로 미디어데이입니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">개막 전 이틀, 미디어데이는 무엇인가</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@a62b9a99d6f1c528ef8294ac552f34c942e24389/sunnyonul/img2/t07_mediaday.png" alt="CES 2027 미디어데이 일정 LG 월드 프리미어 기아" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">CES 2027 미디어데이 흐름 · 자료: CTA, LG전자 · 파인더스 경제인사이트 작성</span></p>
+
+
+<p>CES는 전시장이 열리기 전 이틀(현지 1월 4~5일)을 기자와 업계 관계자만을 위한 미디어데이로 운영합니다. 기업들은 이때 프레스 콘퍼런스를 열어 신제품을 먼저 공개합니다.</p>
+
+<ul>
+<li><b>1월 4일 오후</b>: CTA의 올해 주목할 기술 트렌드 발표, 이어서 스타트업과 혁신상 제품을 먼저 보여주는 CES 언베일드</li>
+<li><b>1월 5일</b>: 대형 기업들의 프레스 콘퍼런스가 하루 종일 이어짐</li>
+<li><b>공식 콘퍼런스 기업</b>: ADT, AMD, 보쉬, 체임벌린, 기아, LG전자, 지멘스, 폭스바겐</li>
+</ul>
+
+<p>여기서 한국 기업은 <b>LG전자와 기아</b> 두 곳입니다. 사실상 한국 기업의 CES 첫 무대는 기조연설이 아니라 이 미디어데이입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>두 곳 중 무엇을 보여줄지 먼저 공개한 곳은 LG전자입니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">LG 월드 프리미어, 두 발로 걷는 클로이드</h2>
+
+<p>LG전자는 현지 1월 5일 오전 8시(한국 6일 새벽 1시) 만달레이베이에서 'LG 월드 프리미어'를 엽니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p>류재철 CEO가 대표 연사로 나서 현실에서 보고, 판단하고, 움직이는 <b>피지컬 AI</b> 비전을 발표합니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>가장 눈길을 끈 것은 초청장입니다. 홈 로봇 클로이드가 <b>두 다리로 서 있는 모습</b>이 처음 공개됐습니다. 지난 CES 2026 때는 바퀴 달린 하체로 집안일을 시연했습니다.</p>
+
+<ul>
+<li><b>초청 규모</b>: 언론과 협력사 관계자 약 1,000명</li>
+<li><b>생중계</b>: LG전자 홈페이지, 유튜브, X 채널</li>
+<li><b>아직 모르는 것</b>: 키, 무게, 출시 시점 같은 구체적 사양</li>
+</ul>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>LG가 다리를 보여줬다면, 삼성은 손을 보여줄 것이라는 이야기가 나옵니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">삼성은 손, LG는 다리: 휴머노이드 맞대결</h2>
+
+<p>언론 보도에 따르면 삼성전자도 이번 CES 2027에서 <b>첫 휴머노이드 로봇</b>을 공개할 예정입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p>화려한 움직임보다 손가락 관절마다 구동부를 넣어 물건을 돌리고 다시 쥐는 섬세한 손 기술에 힘을 줬다는 설명입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>정리하면 LG는 걷는 능력, 삼성은 손재주를 앞세우는 셈입니다. CTA가 올해 핵심 흐름으로 로봇의 손재주를 꼽은 것과도 맞물립니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>다만 삼성전자의 공식 발표나 행사 일정은 12월 초 기준으로 아직 나오지 않았습니다. 삼성은 이번 미디어데이 공식 명단에도 이름이 없습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>로봇 다음은 자동차입니다. 기조연설 첫날을 여는 것도 자동차 회사입니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">웨이모·스텔란티스 무대와 현대차그룹</h2>
+
+<p>웨이모는 개막 전날 저녁 기조연설을 엽니다. 웨이모는 현대차와 손잡고 아이오닉 5 기반 로보택시를 들여오기로 한 회사라, 한국에서는 현대차그룹과 함께 이야기되는 경우가 많습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>개막일 아침 첫 기조연설은 스텔란티스가 맡습니다. 새 차량과 소프트웨어 플랫폼을 무대에서 공개할 예정입니다. CTA는 이번 CES의 차량 기술 전시 면적이 역대 최대라고 밝혔습니다.</p>
+
+<ul>
+<li><b>기아</b>: 미디어데이 공식 프레스 콘퍼런스 (발표 내용은 아직 비공개)</li>
+<li><b>현대모비스</b>: CES 2027 최고혁신상 수상 기업</li>
+<li><b>현대차</b>: 웨이모 로보택시 차량 공급 파트너</li>
+</ul>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이렇게 무대와 엮인 한국 기업이 보이면, 자연스럽게 관련주 이야기가 나옵니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 기조연설 관련주, 이렇게 나눠 보면 쉽다</h2>
+
+<ul>
+<li><b>휴머노이드 무대</b>: LG전자, 삼성전자, 삼성전자가 최대주주인 레인보우로보틱스</li>
+<li><b>모빌리티 무대</b>: 현대차, 기아, 현대모비스</li>
+</ul>
+
+<p>종목별 최근 주가 흐름과 종가 표는 에셋파킹의 <a href="https://assetparking.tndlrs.com/2026/12/ces-2027-keynote-stocks-1202.html" style="color: #2f5bea; font-weight: 700;">CES 2027 시리즈 8편</a>에 정리해 두었습니다.</p>
+
+<div style="background: #fff7ed; border-left: 6px solid #f97316; padding: 16px 18px; margin: 20px 0; border-radius: 8px;">
+⚠️ 이 글은 공개된 발표와 보도를 정리한 정보이며 특정 종목의 매수·매도를 권하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.
+</div>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>관련주를 봤다면, 투자 전에 꼭 짚어야 할 점도 함께 봐야 합니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">기조연설 관련주, 투자 전 체크포인트</h2>
+
+<ol>
+<li><b>발표 날 오히려 빠지기도 합니다</b>: 기대감으로 미리 오른 뒤 정작 공개 당일 차익 매물이 나오는 흐름이 자주 거론됩니다</li>
+<li><b>장중 연설은 바로 반영됩니다</b>: 웨이모와 레노버 연설은 국내 장중이라 주가가 즉시 흔들릴 수 있습니다</li>
+<li><b>보도와 공식 발표를 구분하세요</b>: 삼성 휴머노이드와 기아 발표 내용은 아직 보도나 계획 단계입니다</li>
+<li><b>확인은 공식 자료로</b>: 연설 시각은 CES 공식 사이트(ces.tech), 공급 계약은 전자공시(DART)로 확인하는 것이 안전합니다</li>
+</ol>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>끝으로 자주 받는 질문을 모았습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 기조연설 자주 묻는 질문</h2>
+
+<p><b>Q. 기조연설은 일반인도 볼 수 있나요?</b><br>
+A. 현장은 CES에 등록한 업계 관계자만 들어갈 수 있습니다. 다만 많은 기조연설과 LG 월드 프리미어 같은 기업 행사는 온라인으로 생중계됩니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p><b>Q. 한국 기업 기조연설은 없나요?</b><br>
+A. 12월 초 기준으로 한국 기업 CEO의 공식 기조연설은 발표되지 않았습니다. 대신 LG전자와 기아가 미디어데이 프레스 콘퍼런스를 엽니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p><b>Q. 기조연설자가 더 늘어날 수 있나요?</b><br>
+A. CTA는 개막 직전까지 연사를 추가로 발표하곤 합니다. CES 공식 보도자료를 수시로 확인하는 것이 좋습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p><b>Q. CES 2027 기간과 장소는요?</b><br>
+A. 현지 시각 2027년 1월 6일부터 9일까지, 미국 라스베이거스 컨벤션센터(LVCC) 등에서 열립니다. 미디어데이는 그 전 1월 4~5일입니다.</p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">📌 CES 2027 기조연설 핵심 요약</h2>
+
+<div style="background: #f1f5ff; border-left: 6px solid #2f5bea; padding: 16px 18px; margin: 20px 0; border-radius: 8px;">
+· 기조연설자 6명: 웨이모, 스텔란티스, WPP, 워너뮤직, 레노버, 애질리티 로보틱스<br>
+· 한국 시간 1월 6일 오전 웨이모, 7일 새벽부터 오전까지 나머지 연설<br>
+· 한국 기업 무대는 미디어데이: LG 월드 프리미어(걷는 클로이드), 기아 프레스 콘퍼런스<br>
+· 삼성전자 첫 휴머노이드 공개 보도, 공식 일정은 아직<br>
+· 관련주는 휴머노이드 무대와 모빌리티 무대로 나눠 보면 쉬움
+</div>
+
+<p style="font-size: 14px; color: #777; margin-top: 30px;">※ CES 공식 보도자료와 CTA 발표, 2026년 12월 2일까지의 국내외 언론 보도 기준입니다. 연설 일정과 기업별 행사 계획은 바뀔 수 있습니다.</p>
+
+</div>
