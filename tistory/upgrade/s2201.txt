@@ -1,0 +1,186 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 3일 (2026년 12월 3일 운행 시간표 기준)</p>
+<p data-ke-size="size16"><b>남원역 KTX는 용산역에서 하루 17편</b>이 출발하고, 일반실 기본 운임은 37,800원입니다. 가장 빠른 열차는 약 1시간 55분 걸립니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">남원역은 전라선 KTX가 서는 역으로 광한루원과 지리산으로 가는 출발점입니다. 예전 글의 편수와 요금이 실제와 달라 12월 운행 자료로 모두 다시 확인했습니다.</p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">남원역 KTX 시간표 한눈에 보기</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@6d3283c3a72097a2b3b3609796484e5810dc1e6b/tistory/upgrade/img/nw_daily.png" alt="남원역 KTX 출발역별 하루 편수 그래프" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">출발역별 하루 편수</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">출발역</th>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">하루 편수</th>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">첫차</th>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">막차</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">용산</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">17편</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">05:08</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">21:48</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">광명</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">15편</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">05:25</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">22:05</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">천안아산</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">9편</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">07:50</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">21:13</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">서울</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">6편</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">07:03</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">17:37</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">행신</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">6편</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">06:41</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">18:21</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">남원행 KTX는 <b>용산역 출발이 가장 많습니다</b>. 예전 글의 '용산 24편'은 12월 3일 자료로 보면 17편입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>용산 출발 시간을 자세히 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">용산역 출발 남원 KTX 시간표</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">시간대</th>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">용산 출발</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">새벽·오전</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">05:08, 07:10, 07:43, 07:47, 08:40, 09:53, 10:53</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">낮</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">12:18, 12:45, 14:10, 14:38, 16:43</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">저녁·밤</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">17:44, 18:48, 20:09, 20:33, 21:48</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">첫차는 <b>05:08</b>, 막차는 <b>21:48</b>입니다. 소요시간은 약 1시간 55분~2시간 54분로 열차마다 서는 역 수에 따라 1시간 가까이 차이 납니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">빨리 가고 싶다면 예매 화면에서 소요시간이 짧은 열차를 골라 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>서울역에서도 탈 수 있습니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">서울역·광명역 출발 남원 KTX</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">시간대</th>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">서울역 출발</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">새벽·오전</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">07:03, 07:39, 09:45</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">낮</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">12:08, 16:35</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">저녁·밤</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">17:37</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">서울역 출발은 하루 <b>6편</b>으로 적습니다. 운임은 39,500원로 용산보다 조금 비쌉니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">경기 남부에 산다면 광명역이 편합니다. 광명 출발은 하루 15편, 운임 36,000원, 약 1시간 38분~2시간 36분입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>남원에서 올라오는 열차입니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">남원역에서 서울 가는 KTX 시간표</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">시간대</th>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">남원 출발 (용산행)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">새벽·오전</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">06:00, 06:59, 08:45, 09:36, 11:12</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">낮</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">12:52, 13:02, 13:52, 14:56, 15:51, 16:25</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">저녁·밤</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">17:21, 17:30, 19:02, 19:49, 20:20, 21:17, 22:45</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">남원에서 용산으로 가는 KTX는 하루 18편, 마지막 열차는 <b>22:45</b>입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">여행을 마치고 저녁에 올라오는 분이 많아 일요일 오후 열차는 일찍 찹니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>요금을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">남원역 KTX 요금</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@1378f8eb1b765dc9caaa52c56648351baa1c9556/tistory/upgrade/img/nw_fare.png" alt="남원역 KTX 용산 서울 광명 천안아산 일반실 운임" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">일반실 운임</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">구간</th>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">일반실 기본 운임</th>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">소요시간</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">용산 → 남원</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">37,800원</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">약 1시간 55분~2시간 54분</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">서울 → 남원</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">39,500원</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">약 2시간 13분~2시간 22분</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">광명 → 남원</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">36,000원</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">약 1시간 38분~2시간 36분</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">천안아산 → 남원</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">25,800원</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">약 1시간 26분~2시간 14분</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">행신 → 남원</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">39,700원</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">약 2시간 34분~2시간 43분</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">예전 글에 적힌 '용산 21,100원'은 맞지 않습니다. 12월 공공데이터의 용산 출발 일반실 기본 운임은 <b>37,800원</b>입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>소요시간도 출발역마다 다릅니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">남원까지 가장 빠른 KTX</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@648ba0b0405e0ddf018ec74e6953de4d2e06e11b/tistory/upgrade/img/nw_time.png" alt="남원역까지 출발역별 최단 소요시간 그래프" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">최단 소요시간</span></p>
+<p data-ke-size="size16">가장 빠른 열차 기준으로 용산에서 약 <b>1시간 55분</b>, 광명에서 약 1시간 38분, 천안아산에서 약 1시간 26분 걸립니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">같은 출발역이라도 느린 열차는 1시간 가까이 더 걸리니 시간을 꼭 비교하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>남원역에 내리면 어디로 갈까요?</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">남원역에서 광한루원·지리산 가는 길</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>광한루원: 춘향 이야기의 무대, 남원 시내 중심</li>
+<li>지리산 뱀사골·바래봉: 버스나 택시로 이동</li>
+<li>남원 추어탕 거리: 광한루원 근처</li>
+</ul>
+<p data-ke-size="size16">남원역은 시내 중심에서 조금 떨어져 있어 버스나 택시로 갈아타는 경우가 많습니다. 버스 시간은 남원시 누리집이나 지도 앱에서 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>예매 방법이 바뀌었습니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">남원역 KTX 예매, 코레일+ 앱 하나로</h2>
+<p data-ke-size="size16"><b>2026년 9월 1일부터 SRT가 KTX로 통합 운행되고</b>, 예매도 새 앱인 <b>코레일+</b>에서 함께 할 수 있게 되었습니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>승차권은 출발 30일 전 오전 7시부터 예매</li>
+<li>주말·연휴 열차는 예매가 열리자마자 빨리 찹니다</li>
+<li>역 창구와 자동발매기에서도 살 수 있습니다</li>
+</ul>
+<p data-ke-size="size16">이 글의 운임은 공공데이터에 올라온 기본 운임입니다. 할인과 좌석 등급에 따라 실제 결제 금액은 달라집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>차를 가져간다면 주차도 챙겨야 합니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">남원역 주차장 이용 팁</h2>
+<p data-ke-size="size16">남원역 주차장 요금과 면수는 12월 현재 <b>공식 요금표로 확인하지 못해 숫자를 적지 않았습니다</b>. 예전 글에 있던 요금은 바뀌었을 수 있어 뺐습니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>주말·연휴에는 역과 가까운 주차장부터 찹니다</li>
+<li>열차 이용 할인이 되는지 출차 전 정산기 안내를 보세요</li>
+<li>1박 이상 세울 계획이면 1일 최대 요금을 미리 물어보세요</li>
+<li>문의: 철도고객센터 1544-7788</li>
+</ul>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>할인 받는 방법도 알아 두세요.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">KTX 요금 아끼는 코레일 할인</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li><b>어린이(6~13세 미만)</b>: 운임 50% 할인. 6세 미만 유아는 어른 1명당 1명 무료(좌석 지정 시 할인 요금)</li>
+<li><b>경로(65세 이상)</b>: KTX 30% 할인(토·일·공휴일 제외)</li>
+<li><b>다자녀 행복</b>: 2자녀 가정 30%, 3자녀 이상 50% 할인(어른 운임)</li>
+<li><b>맘편한 코레일</b>: 임산부와 동반 1명, 일반실 40% 할인</li>
+<li><b>4인 동반석</b>: 마주 보는 4좌석을 한 번에 사면 할인</li>
+</ul>
+<p data-ke-size="size16">할인은 대부분 서로 겹쳐 쓸 수 없고 운임에만 적용됩니다. 조건은 코레일+ 앱 할인 안내에서 출발 전에 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 받는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">남원역 KTX 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 남원역에 KTX가 하루 몇 번 가나요?</b><br />A. 12월 3일 기준 용산 출발 17편, 광명 출발 15편, 서울 출발 6편입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 용산에서 남원까지 얼마인가요?</b><br />A. 일반실 기본 운임 37,800원입니다. 할인과 좌석에 따라 달라집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 얼마나 걸리나요?</b><br />A. 용산 기준 약 1시간 55분~2시간 54분 걸립니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 남원역에 SRT도 서나요?</b><br />A. 9월부터 SRT가 KTX로 통합 운행되고 코레일+ 앱에서 함께 예매합니다. 실제 정차 열차는 예매 화면에서 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 주차장 요금은 얼마인가요?</b><br />A. 공식 요금표를 확인하지 못해 적지 않았습니다. 철도고객센터 1544-7788에 문의하세요.</p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 남원역 KTX 핵심 요약</h2>
+<div data-polished="1" style="background: #fff1f2; border-left: 5px solid #be123c; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 용산 출발이 가장 많아 하루 <b>17편</b>, 일반실 <b>37,800원</b>.<br />② 가장 빠른 열차 약 1시간 55분, 느린 열차와 1시간 가까이 차이.<br />③ 예매는 코레일+ 앱, 광한루원·지리산은 버스·택시로 갈아타기.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">시간표·운임은 한국철도공사 공공데이터(2026년 12월 3일 수요일 운행 기준, 12월 3일 조회)이며, 요일·임시열차·시간표 개정에 따라 바뀔 수 있습니다. 같은 시각에 함께 출발하는 복합 열차는 한 편으로 셌습니다. 주차 요금은 공식 요금표로 확인하지 못해 숫자를 적지 않았습니다. 승차권과 요금은 코레일+ 앱에서 출발일 기준으로 다시 확인하세요.</p>
