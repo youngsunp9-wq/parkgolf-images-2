@@ -1,0 +1,147 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 3일</p>
+<p data-ke-size="size16"><b>땅의 원래 테두리를 찾는 것은 경계복원측량, 땅을 둘로 나누는 것은 분할측량입니다.</b> 둘 다 한국국토정보공사(LX)에 신청하며, 수수료는 국토교통부가 매년 고시하는 기준으로 정해집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2026년 LX 안내를 기준으로 두 측량의 차이, 비용이 정해지는 방식, 감면받는 방법, 분할 뒤 꼭 해야 할 서류 절차까지 다시 정리했습니다.</p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">경계측량과 분할측량, 무엇이 다른가</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@c64193286e85a0b36d77592b44205ad090eb9248/tistory/upgrade/img/lx_vs.png" alt="경계복원측량 분할측량 목적 서류 변화 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">두 측량 비교</span></p>
+<p data-ke-size="size16"><b>경계복원측량</b>은 지적도에 이미 등록된 경계를 실제 땅 위에 찾아 표시하는 측량입니다. 측량을 해도 토지대장이나 면적은 바뀌지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>분할측량</b>은 한 필지를 두 필지 이상으로 나누는 측량입니다. 결과에 따라 지적도에 새 선이 그어지고 토지대장 면적도 나뉩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>어떤 상황에 어느 측량이 필요한지 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">경계복원측량이 필요한 경우</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>담장이나 건물을 새로 지을 때</li>
+<li>이웃과 땅 경계를 두고 다툼이 생겼을 때</li>
+<li>땅을 사기 전에 실제 경계를 확인하고 싶을 때</li>
+<li>오래된 시골 땅의 위치를 정확히 알고 싶을 때</li>
+</ul>
+<p data-ke-size="size16">측량이 끝나면 경계점에 표지를 설치하고 <b>측량성과도</b>를 받습니다. 이웃과 함께 현장을 보면 나중에 다툼을 줄일 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>분할측량은 서류가 바뀌는 만큼 조금 더 복잡합니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">분할측량이 필요한 경우</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>넓은 땅의 일부만 팔 때</li>
+<li>형제끼리 땅을 나눠 상속받을 때</li>
+<li>땅 일부를 자녀에게 증여할 때</li>
+<li>일부의 용도가 바뀌어 따로 관리해야 할 때</li>
+</ul>
+<p data-ke-size="size16">농지나 임야처럼 땅에 따라서는 측량 전에 시·군·구청의 <b>개발행위(토지분할) 허가</b>가 먼저 필요할 수 있습니다. 측량을 신청하기 전에 관할 관청에 꼭 물어보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청은 어디에 할까요?</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">지적공사는 지금 LX(한국국토정보공사)</h2>
+<p data-ke-size="size16">예전 이름인 대한지적공사는 2015년 <b>한국국토정보공사(LX)</b>로 바뀌었습니다. 국토교통부 산하 공공기관입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">민간 지적측량업자도 있지만 주로 경계점좌표등록부가 있는 지역이나 도시개발 같은 큰 사업 위주로 일합니다. 개인이 집이나 밭 때문에 하는 측량은 대부분 LX에 맡깁니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">신청은 LX 지사 방문, 전화(1588-7704), 지적측량 바로처리센터 누리집에서 할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청 순서도 간단히 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">LX 지적측량 신청 순서</h2>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>LX 지사 방문, 전화(1588-7704), 바로처리센터 누리집 중 하나로 신청</li>
+<li>직원이 수수료 산정 내역을 전화·문자로 안내</li>
+<li>수수료 납부 뒤 측량 날짜 확정</li>
+<li>현장 측량, 경계점 표지 설치</li>
+<li>측량성과도 받기</li>
+</ol>
+<p data-ke-size="size16">신청할 때는 땅의 지번, 소유자 신분증, 대리 신청이면 위임장이 필요합니다. 이웃 땅과 맞닿은 경계라면 측량 날 이웃에게 미리 알려 함께 보는 것이 좋습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">봄과 가을에는 신청이 몰려 일정이 밀릴 수 있으니 공사나 거래 날짜가 정해졌다면 여유 있게 신청하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이제 가장 궁금한 비용입니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">지적측량 수수료, 이렇게 정해집니다</h2>
+<p data-ke-size="size16">지적측량 수수료는 LX가 마음대로 정하는 값이 아니라 <b>국토교통부 고시</b>를 따릅니다. 2026년 1월 1일부터 2026년 단가가 적용되고 있습니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>측량 종목: 경계복원, 분할, 현황측량 등</li>
+<li>측량 면적과 필지 수</li>
+<li>개별공시지가 구간 (땅값이 높을수록 단가 상승)</li>
+<li>도해(대부분의 땅)인지 수치 지역인지</li>
+</ul>
+<p data-ke-size="size16">LX 안내에 나온 예시로 <b>경계복원측량 토지(도해) 1필지 기본단가는 436,000원</b>입니다. 땅값 구간과 면적에 따라 실제 금액은 이보다 높거나 낮아집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>내야 하는 방식도 알아 두세요.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">수수료 납부와 정산 방법</h2>
+<p data-ke-size="size16">신청하면 LX 직원이 산정 내역과 금액을 전화나 문자로 알려 줍니다. 수수료는 <b>선납하거나 의뢰 때 50%를 내고 측량 전날까지 완납</b>하면 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">현장에서 측량 내용이 신청 때와 달라지면 금액이 늘거나 줄 수 있고, 측량 뒤 정산해 안내합니다. 계좌 입금이나 신용카드로 낼 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>조건이 맞으면 수수료를 깎을 수 있습니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">지적측량 수수료 감면 받는 법</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@949a2e6958d5b10067a6270c246abf5dc877b061/tistory/upgrade/img/lx_cut.png" alt="지적측량 수수료 감면 패키지 국가유공자 장애인 자연재해 재의뢰 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">수수료 감면</span></p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>같은 땅에 2종목 이상 한 번에 측량: 추가 종목 기본단가 30% 감면</li>
+<li>국가유공자·독립유공자 유족, 장애 정도가 심한 장애인 본인 땅: 기본단가 30%</li>
+<li>자연재해 복구용: 수수료 50% (재난 뒤 2년 이내)</li>
+<li>경계복원·등록전환·현황측량 뒤 12개월 안에 다시 의뢰: 기본단가 50~90%</li>
+</ul>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 감면은 측량이 끝난 뒤에는 <b>소급되지 않습니다</b>. 증빙 서류를 신청할 때 함께 내야 합니다. 분할측량은 재의뢰 감면 대상 종목이 아닙니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>분할측량은 측량 뒤 절차가 더 중요합니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">분할측량 뒤 꼭 해야 할 서류 절차</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@c2ab81b6cd359725780f7ee8288a7a09b1fc4f14/tistory/upgrade/img/lx_flow.png" alt="토지 분할 허가 분할측량 토지이동 신청 분할 등기 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">분할 순서</span></p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>측량성과도를 받아 시·군·구청 지적 부서에 <b>토지분할(토지이동) 신청</b></li>
+<li>토지대장·지적도가 정리되면 새 지번 확인</li>
+<li>분할된 날부터 <b>1개월 이내</b> 등기소에 분할 등기 신청 (부동산등기법)</li>
+<li>등기부까지 나뉘어야 따로 팔거나 상속 등기 가능</li>
+</ol>
+<p data-ke-size="size16">말뚝을 박았다고 끝난 것이 아닙니다. 등기까지 마쳐야 나눈 땅을 각각 사고팔 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그 밖에 드는 비용도 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">측량비 말고 드는 비용</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">단계</th>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">드는 비용</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">지적소관청 토지분할 신청</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">필지당 소액의 수수료</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">분할 등기</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">등록면허세·지방교육세·등기신청수수료 (필지당 소액)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">법무사에 맡길 때</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">보수와 부가세 별도, 견적 확인</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">전체 비용에서 가장 큰 부분은 보통 측량 수수료이고, 그다음이 법무사에 맡길 때의 보수입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">분할 등기는 매매처럼 집값의 몇 퍼센트를 내는 세금이 아니라 세금 부담은 크지 않습니다. 서류가 간단해 직접 신청하는 분도 많습니다. 정확한 금액은 관할 관청과 등기소에서 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 받는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">경계측량·분할측량 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 경계복원측량은 얼마인가요?</b><br />A. LX 안내 예시로 토지(도해) 1필지 기본단가가 436,000원입니다. 땅값 구간과 면적에 따라 달라지니 LX에 산정을 받아 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 분할측량은 누가 신청하나요?</b><br />A. 원칙적으로 토지 소유자가 신청합니다. 위임장을 갖춘 대리인도 신청할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 측량만 하면 땅이 나뉘나요?</b><br />A. 아닙니다. 시·군·구청 토지분할 신청과 등기소 분할 등기까지 마쳐야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 작년에 경계측량을 했는데 분할측량도 할인되나요?</b><br />A. 재의뢰 감면은 경계복원·등록전환·현황측량에만 적용되어 분할측량은 대상이 아닙니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 수수료는 언제 내나요?</b><br />A. 선납하거나 의뢰 때 50%를 내고 측량 전날까지 나머지를 냅니다.</p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 경계측량·분할측량 핵심 요약</h2>
+<div data-polished="1" style="background: #f7fee7; border-left: 5px solid #4d7c0f; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 경계 확인은 <b>경계복원측량</b>, 땅 나누기는 <b>분할측량</b>, 신청은 LX(1588-7704).<br />② 수수료는 국토부 2026년 고시 기준, 경계복원 토지 1필지 기본단가 <b>436,000원</b>.<br />③ 분할 뒤에는 토지분할 신청과 <b>1개월 이내 분할 등기</b>까지 마쳐야 합니다.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 한국국토정보공사 지적측량 바로처리센터 수수료·감면 안내(2026년 지적측량수수료 고시 기준), 부동산등기법 제35조(2026년 12월 3일 확인). 실제 수수료는 땅마다 다르니 LX 산정 결과를 따르세요.</p>
