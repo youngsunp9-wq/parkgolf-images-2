@@ -1,0 +1,170 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 3일</p>
+<p data-ke-size="size16"><b>월세 세액공제로 1년에 최대 170만 원까지 세금을 돌려받을 수 있습니다.</b> 지난 5년 안에 놓친 월세도 경정청구로 다시 받을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">월세 사는 자녀를 둔 부모님이라면 꼭 알려 주세요. 다가오는 연말정산 전에 조건과 신청 방법, 2027년부터 달라질 수 있는 내용까지 쉽게 정리했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">집주인 동의는 필요 없습니다. 계약서와 이체 내역만 있으면 되니 끝까지 읽고 자녀와 함께 챙겨 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="text-align: center; margin: 20px 0;"><a style="display: inline-block; background: #0369a1; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://dustm.tndlrs.com/291">국민임대주택 자격도 함께 보기</a></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">월세 세액공제, 모르면 그냥 사라집니다</h2>
+<p data-ke-size="size16">월세 세액공제는 신청하지 않으면 나라가 알아서 챙겨 주지 않습니다. 회사 연말정산 때 서류를 안 내면 그냥 지나갑니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">다행히 놓친 해가 있어도 <b>5년 안에는 경정청구</b>로 돌려받을 수 있습니다. 이사를 했어도, 집주인이 몰라도 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">💡 집주인 동의는 필요 없습니다. 계약서와 월세 이체 기록이면 충분합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>어떤 제도인지 먼저 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">월세 세액공제란</h2>
+<p data-ke-size="size16">1년 동안 낸 월세의 <b>15~17%</b>를 내야 할 세금에서 바로 빼 주는 제도입니다. 월세는 연 1,000만 원까지 인정됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">소득에서 빼 주는 소득공제보다 효과가 커서, 사실상 한두 달 치 월세를 돌려받는 셈입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">세액공제는 내야 할 세금에서 바로 빼는 방식이라, 같은 금액이라도 소득공제보다 손에 쥐는 돈이 많습니다. 월세가 높을수록 돌려받는 돈도 커집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>얼마나 돌려받는지 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">월세 세액공제, 얼마나 돌려받나</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@0175fd0483eda229735c5aaf09e2afcfd3e62971/tistory/upgrade/img/ms_rate.png" alt="월세 세액공제 총급여별 공제율 17% 15% 최대 공제액" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">최대 공제액</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #0369a1; color: #ffffff; padding: 10px; border: 1px solid #0369a1;">총급여</th>
+<th style="background: #0369a1; color: #ffffff; padding: 10px; border: 1px solid #0369a1;">공제율</th>
+<th style="background: #0369a1; color: #ffffff; padding: 10px; border: 1px solid #0369a1;">연 최대 공제액</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center;">5,500만 원 이하</td><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center;"><b>17%</b></td><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center;">170만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center; background: #f0f9ff;">5,500만~8,000만 원</td><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center; background: #f0f9ff;">15%</td><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center; background: #f0f9ff;">150만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">예를 들어 월세 60만 원(연 720만 원)을 내는 총급여 4,500만 원 직장인은 <b>약 122만 원</b>을 돌려받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">종합소득이 있는 분은 총급여 대신 종합소득금액 기준(4,500만 원·7,000만 원)을 봅니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>나도 대상인지 확인해 보세요.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">월세 세액공제 대상 조건</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@63c4903e99a4273fdda9021d802d9d8cd2ee8112/tistory/upgrade/img/ms_who.png" alt="월세 세액공제 소득 주택 전입신고 무주택 조건" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">대상 조건</span></p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>12월 31일 기준 <b>무주택 세대주</b> (세대주가 공제를 안 받으면 세대원도 가능)</li>
+<li>총급여 8,000만 원 이하 (종합소득금액 7,000만 원 이하)</li>
+<li>전용 85㎡ 이하 또는 기준시가 4억 원 이하 주택</li>
+<li>아파트·빌라·주거용 오피스텔·고시원 포함</li>
+<li>임대차계약서 주소와 주민등록 주소가 같아야 함</li>
+</ul>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 낸 세금이 없으면 돌려받을 세금도 없습니다. 결정세액이 0원인 분은 환급이 어렵습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>서류는 간단합니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">준비 서류 3가지</h2>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>주민등록등본 (전입 확인)</li>
+<li>임대차계약서 사본</li>
+<li>월세 이체 내역 (계좌이체 확인증 등)</li>
+</ol>
+<p data-ke-size="size16">현금으로 냈다면 증빙이 어려울 수 있으니 앞으로는 <b>계좌이체</b>로 내는 것이 좋습니다. 관리비는 공제 대상이 아닙니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청 방법은 세 가지입니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">월세 세액공제 신청 방법</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li><b>연말정산</b>: 1~2월 회사에 서류 제출</li>
+<li><b>종합소득세 신고</b>: 5월에 홈택스에서 직접</li>
+<li><b>경정청구</b>: 놓친 해는 5년 안에 홈택스에서</li>
+</ul>
+<p data-ke-size="size16">이번 겨울 연말정산 때 2026년에 낸 월세를 공제받을 수 있습니다. 회사에 서류를 늦지 않게 내세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>놓친 해가 있다면 이렇게 하세요.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">놓친 월세, 경정청구로 돌려받기</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@1137861e2ff02c4e008eb32ace8d6d632571bf6c/tistory/upgrade/img/ms_flow.png" alt="월세 세액공제 경정청구 서류 준비 홈택스 연도 선택 환급 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">경정청구 순서</span></p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>계약서와 그해 월세 이체 내역 준비</li>
+<li>홈택스 로그인 뒤 경정청구 메뉴 선택</li>
+<li>공제받지 못한 연도 선택 후 월세 입력</li>
+<li>심사 뒤 환급금 입금</li>
+</ol>
+<p data-ke-size="size16">법정신고기한부터 <b>5년 안</b>에만 신청하면 됩니다. 사회초년생 자녀가 몇 년째 월세를 냈다면 한꺼번에 돌려받을 수도 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>2027년부터 달라질 수 있는 내용도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2027년부터 달라질 수 있는 점</h2>
+<p data-ke-size="size16">정부는 2026년 세제개편안에서 월세 공제 한도를 <b>연 1,000만 원에서 1,200만 원</b>으로 올리고, 15~34세 청년은 소득과 상관없이 17%를 적용하는 안을 냈습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이 안은 2027년 1월 1일 이후 낸 월세부터 적용하는 계획입니다. 다만 11월 말 기준 국회 심사 중이라 <b>아직 확정되지 않았습니다</b>.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이번 연말정산(2026년 월세)은 지금의 기준(1,000만 원 한도, 15~17%)으로 계산합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>부모님이 꼭 알아 둘 점도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">부모님이 자녀에게 알려 줄 점</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>전입신고를 꼭 하라고 알려 주세요</li>
+<li>월세는 계좌이체로 내라고 알려 주세요</li>
+<li>지난 5년 놓친 해가 있는지 함께 확인해 보세요</li>
+</ul>
+<p data-ke-size="size16">자녀 명의 계약이어야 하고, 부모님 명의로 계약한 집이면 자녀가 공제받기 어렵습니다. 계약할 때부터 <b>자녀 이름</b>으로 하는 것이 좋습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>연말정산 전에 할 일을 날짜별로 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">연말정산 전 체크리스트</h2>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>12월 31일 기준으로 전입신고가 되어 있는지 확인</li>
+<li>1년 치 월세 이체 내역을 은행 앱에서 내려받기</li>
+<li>임대차계약서 사본 준비</li>
+<li>1~2월 회사 연말정산 때 함께 제출</li>
+</ol>
+<p data-ke-size="size16">회사가 정한 제출 기한을 넘기면 5월 종합소득세 신고나 경정청구로 다시 챙겨야 합니다. 번거로우니 연말정산 때 한 번에 끝내는 것이 가장 쉽습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 헷갈리는 경우도 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">이런 경우는 어떻게 되나요</h2>
+<p data-ke-size="size16"><b>계약서 이름과 월세 내는 사람이 다를 때</b>: 원칙적으로 근로자 본인 이름의 계약이어야 합니다. 부모님 이름 계약이면 자녀가 공제받기 어렵습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>집이 오피스텔일 때</b>: 주거용으로 쓰고 전입신고가 되어 있으면 공제 대상입니다. 고시원도 주민등록 전입을 했다면 포함됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>중간에 이사했을 때</b>: 두 집 모두 조건을 맞췄다면 각 기간의 월세를 합쳐 공제받을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 받는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">월세 세액공제 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 전입신고를 안 했는데 받을 수 있나요?</b><br />A. 안 됩니다. 주민등록 주소가 계약서 주소와 같아야 합니다. 지금 전입하면 그 뒤 월세부터 공제됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 집주인 동의가 필요한가요?</b><br />A. 필요 없습니다. 계약서와 이체 내역만 있으면 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 관리비도 포함되나요?</b><br />A. 아닙니다. 순수 월세만 공제 대상입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 이사 간 집 월세도 되나요?</b><br />A. 네. 5년 안이면 예전 집 월세도 경정청구로 받을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 한도 1,200만 원은 확정인가요?</b><br />A. 아직 아닙니다. 정부안이 국회 심사 중이며, 통과되면 2027년 월세부터 적용됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 세대원도 받을 수 있나요?</b><br />A. 세대주가 주택 관련 공제를 받지 않으면 세대원도 받을 수 있는 경우가 있습니다. 국세청 안내에서 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 경정청구는 돈이 드나요?</b><br />A. 홈택스에서 직접 하면 수수료가 없습니다.</p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 월세 세액공제 핵심 요약</h2>
+<div data-polished="1" style="background: #f0f9ff; border-left: 5px solid #0369a1; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 낸 월세의 <b>15~17%</b>, 연 최대 <b>170만 원</b>을 세금에서 돌려받습니다.<br />② 총급여 8,000만 원 이하 무주택 세대주, 전입신고 필수, 집주인 동의 불필요.<br />③ 놓친 해는 <b>5년 안에 경정청구</b>, 2027년 한도 확대는 국회 심사 중.</p>
+</div>
+<p style="text-align: center; margin: 24px 0;"><a style="display: inline-block; background: #0369a1; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://www.hometax.go.kr">국세청 홈택스 바로가기</a></p>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 조세특례제한법 월세액 세액공제, 국세청 연말정산 안내, 정책브리핑 2026년 세제개편안 보도와 11월 국회 심사 보도(2026년 12월 3일 확인). 세법은 바뀔 수 있으니 홈택스와 국세청 상담센터(126)에서 최종 확인하세요.</p>
