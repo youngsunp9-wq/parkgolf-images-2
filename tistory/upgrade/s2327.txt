@@ -1,0 +1,147 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 3일</p>
+<p data-ke-size="size16"><b>CES 2027 혁신상 392건 가운데 226건(57.7%)을 한국 제품이 받았다는 집계가 나왔습니다.</b> 최고혁신상 38개 중에서도 23~24개가 한국 몫으로 집계됐습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">11월 9일 발표 직후 정리했던 내용을 12월 3일까지 나온 집계로 다시 채웠습니다. 혁신상이 어떤 상인지부터 수상 기업, 주가와의 관계까지 차례로 봅니다.</p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">CES 혁신상이란 무엇인가</h2>
+<p data-ke-size="size16">CES 혁신상은 CES를 여는 미국 소비자기술협회(CTA)가 개막 약 두 달 전에 미리 뽑는 제품 상입니다. 외부 심사위원이 세 가지 기준으로 점수를 매깁니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>엔지니어링과 기능: 기술적으로 얼마나 잘 만들었나</li>
+<li>디자인: 쓰기 편하고 보기 좋은가</li>
+<li>독창성: 기존 제품과 무엇이 다른가</li>
+</ul>
+<p data-ke-size="size16">출품 대상은 2026년 4월부터 2027년 3월 사이에 처음 나오는 제품입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>같은 혁신상이라도 등급이 나뉩니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">혁신상과 최고혁신상의 차이</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">구분</th>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">혁신상 (Honoree)</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">부문별 기준 점수를 넘은 제품, 여러 개 나옴</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">최고혁신상 (Best of Innovation)</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">부문에서 가장 높은 점수, 그만큼 귀함</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">그래서 "혁신상 몇 개"보다 <b>어느 부문에서 최고혁신상을 받았는지</b>가 더 의미 있습니다. 기사를 볼 때 "최고"가 붙었는지 꼭 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>올해는 출품 자체가 역대 최대였습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">CES 2027 혁신상, 숫자로 본 결과</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@2b5117d040c85d9492a91cbf1e3c0757969511bb/tistory/upgrade/img/ci_up.png" alt="CES 2027 혁신상 로보틱스 엔터프라이즈 AI 출품 증가율 그래프" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">출품 증가율</span></p>
+<p data-ke-size="size16">CTA는 11월 9일(현지) 수상작을 발표하면서 출품작이 약 <b>4,000개로 역대 최대</b>였다고 밝혔습니다. 작년보다 약 10% 늘었습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">로보틱스와 엔터프라이즈 테크 출품이 각각 74% 늘었고, AI 부문은 15% 늘었습니다. 올해 주인공이 로봇과 AI라는 신호입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그럼 한국은 얼마나 받았을까요?</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">한국 비중, 392건 중 226건</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@001655fbdbb093feb153d42d0d20fd0d0497409e/tistory/upgrade/img/ci_kr.png" alt="CES 2027 혁신상 전체 392건 중 한국 226건 비중 그래프" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">한국 비중</span></p>
+<p data-ke-size="size16">킴벤처러스 집계로는 349개 제품이 받은 혁신상 392건 가운데 <b>226건(57.7%)</b>이 한국 몫이었습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">최고혁신상은 38개 중 한국 제품이 24개(테크수다 집계), 23개(K엔터테크허브 집계)로 집계 기관마다 조금 다릅니다. 기준이 제품 수인지 수상 건수인지에 따라 숫자가 달라집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>대표적인 한국 최고혁신상을 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">한국 기업의 CES 2027 최고혁신상</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@dcb3b212beda2fce613a1dbfb1721cab152c6092/tistory/upgrade/img/ci_best.png" alt="LG전자 삼성전자 현대모비스 한국콜마 CES 2027 최고혁신상 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">대표 최고혁신상</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">기업</th>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">제품</th>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">부문</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">LG전자</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">시그니처 올레드 T6</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">아트테크</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">삼성전자</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">갤럭시 Z 폴드8 / 폴드8 울트라</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">모바일</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">현대모비스</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">M-Moving Display</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">차량 엔터테인먼트</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">한국콜마</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">ChromaFlow</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">뷰티테크</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">최고혁신상 수상작 가운데는 대기업뿐 아니라 <b>스타트업과 대학 창업팀</b> 제품도 많았다는 분석이 나왔습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>상장사 기준으로 다시 보면 이렇습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">혁신상 받은 한국 상장사</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>삼성전자: 혁신상 19개, 최고혁신상 4개 포함 (킴벤처러스 집계)</li>
+<li>LG전자: 8개 제품 수상, 최고혁신상 1개 (테크수다 집계)</li>
+<li>삼성SDI: AI 데이터센터용 UPS 배터리, 3년 연속</li>
+<li>LG디스플레이: 휴머노이드 얼굴용 디스플레이, 로봇 부문</li>
+<li>LG이노텍·LG에너지솔루션: 각각 혁신상</li>
+</ul>
+<p data-ke-size="size16">삼성전자 숫자는 1월 4일 추가 발표 뒤 달라질 수 있습니다. 기사마다 수상 개수가 조금씩 다른 이유입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>지자체 지원을 받은 스타트업도 많았습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">스타트업과 지자체 지원 기업</h2>
+<p data-ke-size="size16">서울시 지원 기업 27곳이 혁신상 <b>34개</b>를 받았고, 서울경제진흥원 지원 기업에서만 20개사가 나왔습니다. 부산에서도 11곳이 수상해 2곳이 최고혁신상을 받았습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">로봇·AI 칩 분야에서는 딥엑스, 고레로보틱스, 에프디테크 같은 이름이 눈에 띄었습니다. 대부분 비상장사라 이름만 비슷한 상장사로 관심이 옮겨 가는 일이 있으니 조심하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">로보틱스 부문 최고혁신상은 중국 기업의 휴머노이드가 받아, 로봇 경쟁에서 중국이 바짝 따라오고 있다는 평가도 나옵니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>작년과 비교하면 흐름이 더 잘 보입니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">작년 CES 2026 혁신상과 비교</h2>
+<p data-ke-size="size16">CES 2026 1차 발표 때는 수상 기업 284곳 중 한국 기업이 168곳(59.2%)으로 역대 최대였습니다. 그 전 해(131곳, 45%)보다 크게 늘었습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">올해도 절반을 넘는 비중이 이어졌습니다. 다만 작년은 기업 수, 올해 집계는 수상 건수 기준이라 숫자를 그대로 비교하기는 어렵습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>1월에 한 번 더 발표가 남아 있습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">1월 4일 추가 발표에서 볼 점</h2>
+<p data-ke-size="size16">CTA는 개막 직전인 <b>1월 4일(현지)</b>에 추가 수상작을 공개합니다. 한국 시간으로는 1월 5일입니다. 이때 기업별 수상 개수가 최종으로 정리됩니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>삼성전자·LG전자 수상 개수가 늘어나는지</li>
+<li>휴머노이드 관련 제품이 로보틱스 부문에 추가되는지</li>
+<li>스타트업 수상 소식이 이어지는지</li>
+</ul>
+<p data-ke-size="size16">추가 발표는 개막 직전이라 관심이 크지만, 이미 알려진 기대감이 주가에 먼저 반영돼 있을 때가 많습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>가장 궁금한 질문입니다. 상을 받으면 주가가 오를까요?</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">CES 혁신상 관련주, 주가와의 관계</h2>
+<p data-ke-size="size16">과거 사례를 보면 결과는 제각각이었습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">CES 참가 뒤 한 달 새 크게 오른 종목도 있었지만, 올해 혁신상 발표 직전 주에는 시장 전체가 흔들리며 단골 수상 기업 주가도 대부분 내렸습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">혁신상은 주가를 움직이는 여러 재료 가운데 하나일 뿐입니다. <b>실적과 시장 흐름</b>이 더 큰 힘을 가질 때가 많습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 이 글은 공개된 발표와 보도를 정리한 정보이며 특정 종목의 매수·매도를 권하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 받는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">CES 2027 혁신상 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. CES 2027 혁신상은 언제 발표됐나요?</b><br />A. 2026년 11월 9일(현지)에 1차로 공개됐고, 추가 수상작은 2027년 1월 4일에 공개됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 한국은 몇 개를 받았나요?</b><br />A. 킴벤처러스 집계로 전체 392건 중 226건(57.7%)입니다. 최고혁신상은 38개 중 23~24개로 집계됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 삼성전자는 몇 개를 받았나요?</b><br />A. 킴벤처러스 집계로 혁신상 19개, 그중 최고혁신상 4개입니다. 1월 추가 발표 뒤 바뀔 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 가장 많이 늘어난 분야는 어디인가요?</b><br />A. 로보틱스와 엔터프라이즈 테크 출품이 각각 74% 늘었습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 혁신상 받은 회사 주식을 사면 오르나요?</b><br />A. 꼭 그렇지 않습니다. 오른 종목과 내린 종목이 섞여 있었고 시장 흐름의 영향이 컸습니다.</p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 CES 2027 혁신상 핵심 요약</h2>
+<div data-polished="1" style="background: #fffbeb; border-left: 5px solid #b45309; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 한국이 <b>392건 중 226건(57.7%)</b>, 최고혁신상도 절반 넘게 받았습니다.<br />② LG 올레드 T6, 삼성 Z 폴드8, 현대모비스, 한국콜마가 대표 최고혁신상입니다.<br />③ 추가 수상작은 <b>1월 4일</b> 공개, 수상과 주가는 따로 보세요.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: CTA 발표(2026년 11월 9일), 킴벤처러스·테크수다·K엔터테크허브 집계 보도, 서울시·부산 지원기업 수상 보도(2026년 12월 3일 확인). 집계 기준에 따라 숫자가 다를 수 있습니다. 투자 권유가 아닙니다.</p>
