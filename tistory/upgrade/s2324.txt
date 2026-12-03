@@ -1,0 +1,162 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 3일</p>
+<p data-ke-size="size16"><b>CES 2027은 2027년 1월 6일(수)부터 9일(토)까지 미국 라스베이거스에서 열립니다.</b> 12월 3일 기준으로 개막까지 34일 남았습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">12월 1일부터 참관 등록 가격이 두 배 넘게 올랐고, 삼성전자와 LG전자의 전시 계획도 새로 나왔습니다. 11월에 정리했던 일정과 참관 방법을 12월 기준으로 다시 손봤습니다.</p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">CES 2027 일정, 날짜별로 보기</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">현지 날짜</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">주요 일정</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">1월 4일 무렵</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">혁신상 추가 수상작 공개, 미디어 데이 시작</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">1월 5일(화)</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">LG 월드 프리미어 등 기업 발표</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">1월 6일(수)</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">본 전시 개막, 기조연설</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">1월 9일(토)</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">본 전시 마지막 날</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">올해는 CES가 시작된 지 60주년이 되는 해입니다. 본 전시는 4일이지만 기업 발표는 개막 이틀 전부터 몰려 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">스타트업과 신기술을 모은 CES 파운드리는 작년보다 하루 늘어 3일 동안 열린다고 주최 측이 밝혔습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그런데 이 날짜는 모두 현지 시각입니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">한국 시간으로는 언제 볼 수 있나</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@6ae53b03f9ab210cb9c9b08e2d74dfc047659316/tistory/upgrade/img/ce_time.png" alt="CES 2027 일정 한국 시간 기준 미디어 데이 개막 폐막 타임라인" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">CES 2027 일정 (한국 시간)</span></p>
+<p data-ke-size="size16">라스베이거스는 한국보다 <b>17시간 늦습니다</b>. 그래서 현지 날짜에 하루를 더하고 시각을 새벽으로 옮겨 보면 됩니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>LG 월드 프리미어: 현지 1월 5일 오전 8시 → 한국 1월 6일 새벽 1시</li>
+<li>개막 첫 기조연설: 현지 1월 6일 오전 → 한국 1월 7일 새벽</li>
+<li>폐막: 현지 1월 9일 → 한국 1월 10일</li>
+</ul>
+<p data-ke-size="size16">큰 발표는 대부분 한국 시간 새벽에 나오고, 아침 뉴스에 정리됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>다음은 전시장 위치입니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">CES 2027 장소, 라스베이거스 어디로 가나</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@01566f7ae8fb03d3cbd5013414b4c6c4f72fe28d/tistory/upgrade/img/ce_hall.png" alt="CES 2027 전시장 LVCC 사우스홀 웨스트홀 윈 호텔 유레카파크 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">주요 전시장</span></p>
+<p data-ke-size="size16">메인 전시장은 <b>라스베이거스 컨벤션 센터(LVCC)</b>입니다. 올해는 사우스홀에 휴머노이드 전용관이 새로 생겼습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">삼성전자는 2년 연속 LVCC가 아닌 <b>윈 호텔</b>에 단독 전시관을 꾸린다고 보도됐습니다. 기아는 LVCC 웨스트홀에 단독 부스를 엽니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">스타트업은 베네시안 엑스포의 유레카파크에 많이 모이고, 한국 스타트업도 대부분 이곳에 자리합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그럼 이 전시장에 누구나 들어갈 수 있을까요?</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">CES 2027 참관 자격, 일반인도 갈 수 있나</h2>
+<p data-ke-size="size16">⚠️ CES는 <b>업계 관계자 전용(trade-only)</b> 행사입니다. 만 18세 이상이면서 IT·전자 관련 업계 소속을 보여 줄 수 있어야 등록됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">회사 명함이나 재직 증빙이 있으면 개인도 공식 홈페이지(ces.tech)에서 등록할 수 있습니다. 학생은 따로 조건이 있어 공식 안내를 확인해야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">여행사나 개인이 파는 "CES 입장권"은 조심하세요. 등록은 공식 홈페이지와 공식 대행사에서만 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자격이 된다면 이제 비용을 볼 차례입니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">CES 2027 참관 비용, 12월부터 349달러</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@0a4e158105eb0a8cc7f766b0cebe4fac89695b33/tistory/upgrade/img/ce_pass.png" alt="CES 2027 참관 등록 스탠다드 패스 349달러 자격 환불 마감 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">참관 등록 한눈에</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">패스</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">11월 30일까지</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">12월 1일 ~ 1월 9일</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">스탠다드 (전시 관람)</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">149달러</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;"><b>349달러</b></td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">프리미엄 (콘퍼런스 포함)</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">1,450달러</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">1,750달러</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">11월까지 받던 할인 가격은 끝났습니다. 지금 등록하면 스탠다드 패스가 <b>349달러</b>입니다. 항공권과 숙박비는 따로 듭니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이미 등록했다가 못 가게 됐다면 <b>12월 9일까지 서면으로 취소</b>하면 수수료 50달러를 빼고 돌려받을 수 있습니다. 그 뒤에는 환불이 안 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>현장에 가려면 준비물도 챙겨야 합니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">CES 참관 준비물과 숙소 팁</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>본인 이메일과 얼굴 사진이 있는 신분증(여권)</li>
+<li>업계 소속을 보여 주는 명함·재직 증빙</li>
+<li>미국 입국용 전자여행허가(ESTA) 등 입국 서류</li>
+<li>전시장 사이 이동이 길어 편한 신발과 보조배터리</li>
+</ul>
+<p data-ke-size="size16">CES 주간은 라스베이거스 호텔 값이 1년 중 가장 비싼 때입니다. 지금 숙소를 잡는다면 전시장과의 거리, 셔틀 정류장을 먼저 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">전시장끼리 거리가 멀어 하루에 다 보기 어렵습니다. 관심 분야 홀을 미리 정해 동선을 짜 두는 것이 좋습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>현장에 못 가는 사람이 훨씬 많습니다. 집에서 보는 방법도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">현장에 못 가도 CES 2027 보는 법</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>기조연설: CES 공식 홈페이지와 공식 유튜브에서 온라인 공개</li>
+<li>기업 발표: 삼성전자·LG전자 뉴스룸과 유튜브 생중계</li>
+<li>국내 언론: 새벽 발표가 아침 뉴스로 바로 정리</li>
+</ul>
+<p data-ke-size="size16">특히 개막 하루 이틀 전 미디어 데이에 신제품이 먼저 나옵니다. <b>한국 시간 1월 5~6일</b> 뉴스를 눈여겨보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">현장 사진과 체험 후기는 행사 둘째 날부터 많이 올라옵니다. 실제 반응은 그때 확인하는 편이 정확합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그럼 올해 CES에서는 무엇을 봐야 할까요?</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">CES 2027 주제, 일하는 AI와 휴머노이드</h2>
+<p data-ke-size="size16">주최 측인 미국 소비자기술협회(CTA)는 올해 AI가 실제로 <b>매출과 비용에 어떤 성과</b>를 내는지 보여 주는 자리가 될 것이라고 밝혔습니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>에이전틱 AI: 스스로 일을 처리하는 AI, 전용 구역 신설</li>
+<li>로봇의 손: 물건을 얼마나 잘 집고 다루는지가 경쟁 포인트</li>
+<li>AI 칩: 연산 칩에서 메모리·전송 칩까지 확대</li>
+<li>AI 전력: 데이터센터 전기 문제를 푸는 에너지 기술</li>
+</ul>
+<p data-ke-size="size16">삼성과 LG가 나란히 자체 휴머노이드를 들고 나온다는 보도가 이어지면서 국내에서는 <b>로봇 대전</b>이라는 말까지 나옵니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>삼성과 LG는 구체적으로 무엇을 준비할까요?</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">삼성·LG의 CES 2027 전시 계획</h2>
+<p data-ke-size="size16">삼성전자는 제조·물류용 <b>HR</b>과 연구·엔터테인먼트용 <b>HE</b> 등 자체 휴머노이드 2종의 첫 공개를 준비 중이라고 12월 1일 보도됐습니다. 회사는 세부 사양을 공식 발표하지 않았습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">LG전자는 현지 1월 5일 만달레이베이 컨벤션센터에서 <b>LG 월드 프리미어</b>를 열고, 두 다리로 걷는 가정용 로봇 클로이드를 선보일 계획이라고 밝혔습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">두 회사 모두 AI 가전과 TV도 함께 전시합니다. 다만 공개 제품은 행사 직전까지 바뀔 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>많이 묻는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">CES 2027 더 알아 두면 좋은 점</h2>
+<p data-ke-size="size16"><b>혁신상</b>은 11월 9일(현지) 1차 발표가 끝났고, 추가 수상작은 1월 4일에 공개됩니다. 한국 기업이 절반 넘게 받았다는 집계가 나왔습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>현대차</b>는 격년 참가 일정에 따라 이번에는 부스를 열지 않고, 기아와 현대모비스가 나섭니다. SK그룹도 별도 그룹관 없이 SK하이닉스가 고객사 중심 부스를 운영합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 받는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">CES 2027 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. CES 2027은 언제, 어디서 열리나요?</b><br />A. 2027년 1월 6일(수)부터 9일(토)까지 미국 라스베이거스에서 열립니다. 메인 전시장은 LVCC입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 일반인도 갈 수 있나요?</b><br />A. 아닙니다. 만 18세 이상 업계 관계자만 등록할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 지금 등록하면 얼마인가요?</b><br />A. 12월 1일부터 스탠다드 패스는 349달러입니다. 항공·숙박비는 따로 듭니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 등록을 취소하면 환불되나요?</b><br />A. 12월 9일까지 서면으로 취소하면 수수료 50달러를 빼고 환불됩니다. 그 뒤에는 환불되지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 한국에서는 언제 소식을 볼 수 있나요?</b><br />A. 현지보다 17시간 빨라 개막 소식은 한국 시간 1월 7일 새벽부터 나옵니다. LG 발표는 1월 6일 새벽입니다.</p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 CES 2027 일정 핵심 요약</h2>
+<div data-polished="1" style="background: #eff6ff; border-left: 5px solid #1d4ed8; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 일정: <b>2027년 1월 6~9일</b>(현지), 한국 시간으로는 하루씩 늦게 보면 됩니다.<br />② 참관: 업계 관계자 전용, 12월부터 스탠다드 <b>349달러</b>, 환불은 12월 9일까지.<br />③ 볼거리: 삼성·LG 휴머노이드, 일하는 AI, AI 칩·전력.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: CES 공식 홈페이지 등록 안내, CTA 발표, 아시아경제·아시아투데이·인더스트리뉴스 등 언론 보도(2026년 12월 3일 확인). 일정·가격·전시 계획은 바뀔 수 있으니 공식 홈페이지에서 최종 확인하세요.</p>
