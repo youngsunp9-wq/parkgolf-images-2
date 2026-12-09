@@ -1,0 +1,151 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 9일</p>
+<p data-ke-size="size16"><b>2026년 육아기 근로시간 단축 급여는 처음 줄인 주 10시간에 대해 통상임금의 100%를 채워 주고, 계산에 쓰는 월급 상한은 250만 원입니다.</b> 자녀가 만 12세 이하면 최대 3년까지 쓸 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">"월 250만 원을 받는다"는 말이 많이 퍼졌지만, 250만 원은 받는 돈이 아니라 계산 기준 월급의 상한입니다. 실제 받는 금액을 예시로 계산하고 신청 순서까지 정리했습니다.</p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">육아기 근로시간 단축이란</h2>
+<p data-ke-size="size16">자녀를 키우는 직장인이 일하는 시간을 <b>주 15~35시간</b>으로 줄이고, 줄어든 월급 일부를 고용보험에서 채워 주는 제도입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">회사를 쉬지 않아 경력이 이어진다는 점이 육아휴직과 가장 다릅니다. 하루 2시간 일찍 퇴근하는 식으로 많이 씁니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>누가 쓸 수 있는지 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">대상 자녀와 신청 조건</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>만 12세 이하 또는 초등학교 6학년 이하 자녀를 둔 근로자</li>
+<li>고용보험 피보험단위기간 180일 이상</li>
+<li>같은 자녀로 30일 이상 단축 근무</li>
+<li>엄마·아빠 각각 사용 가능</li>
+</ul>
+<p data-ke-size="size16">대상 자녀 나이는 2025년 2월 23일부터 만 8세에서 만 12세로 넓어졌습니다. 예전 자료를 볼 때 기준 연도를 꼭 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>얼마나 오래 쓸 수 있을까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">최대 3년까지 쓰는 방법</h2>
+<p data-ke-size="size16">기본 기간은 <b>1년</b>입니다. 여기에 쓰지 않은 육아휴직 기간의 2배를 더해 <b>최대 3년</b>까지 늘릴 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">기간은 나눠 쓸 수 있고, 한 번 쓸 때 최소 1개월 이상이어야 합니다. 아이가 초등학교에 들어갈 때처럼 손이 많이 가는 시기에 맞춰 나눠 쓰는 가정이 많습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>가장 헷갈리는 돈 이야기입니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2026년 급여, 250만 원의 진짜 뜻</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@3de475a1023f490d2aea58cc2a85c47fea9b9d49/tistory/upgrade/img/yg_fact.png" alt="육아기 근로시간 단축 급여 2026 처음 10시간 100% 상한 250만원 나머지 80% 상한 160만원" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">2026년 기준</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">줄인 시간</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">보전 비율</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">계산 기준 상한</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">처음 주 10시간</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">통상임금 100%</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">월 250만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">10시간 넘는 부분</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">통상임금 80%</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">월 160만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">250만 원과 160만 원은 <b>계산할 때 쓰는 월급의 상한</b>입니다. 여기에 줄인 시간의 비율을 곱해 실제 급여가 정해집니다. 하한은 월 50만 원 기준입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>예시로 직접 계산해 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">실제 받는 돈 계산 예시</h2>
+<p data-ke-size="size16">통상임금 300만 원인 직장인이 주 40시간에서 30시간으로 10시간 줄였다고 해 보겠습니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>회사 월급: 300만 원 × 30/40 = 약 225만 원</li>
+<li>단축 급여: 상한 250만 원 × 10/40 = 약 62.5만 원</li>
+<li>합계: 약 287.5만 원</li>
+</ul>
+<p data-ke-size="size16">일하는 시간은 25% 줄었지만 받는 돈은 원래의 96% 정도입니다. 실제 금액은 개인 통상임금에 따라 다르니 고용24 모의계산을 이용하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청은 회사부터 시작합니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신청 방법과 순서</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@c6b4ff6619b4d161a291f7e6c104de47db23d4cc/tistory/upgrade/img/yg_flow.png" alt="육아기 근로시간 단축 급여 회사 신청 확인서 고용24 신청 입금 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">신청 순서</span></p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>단축 시작 30일 전까지 회사에 신청</li>
+<li>회사가 고용센터에 단축 확인서 제출</li>
+<li>단축 시작 1개월 뒤부터 고용24에서 급여 신청</li>
+<li>심사 뒤 본인 계좌로 입금</li>
+</ol>
+<p data-ke-size="size16">급여는 회사가 주는 돈이 아니라 고용보험에서 본인에게 직접 들어옵니다. 매달 신청해도 되고 몇 달 치를 한 번에 신청해도 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>회사가 거절할 수 있을까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">회사가 거절할 수 있는 경우</h2>
+<p data-ke-size="size16">회사는 정당한 이유 없이 단축 신청을 거절할 수 없습니다. 계속 근로 6개월 미만이거나, 14일 이상 대체인력을 구했는데도 못 뽑은 경우처럼 법에서 정한 사유가 있을 때만 가능합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">거절하려면 서면으로 이유를 알려야 하고, 단축을 이유로 불이익을 주는 것도 금지됩니다. 중소기업은 단축을 허용하면 고용안정장려금도 받을 수 있어 회사와 이야기하기가 한결 쉽습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청 기한도 꼭 지켜야 합니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">놓치면 안 되는 신청 기한</h2>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 단축이 끝난 날부터 12개월 안에 급여를 신청하지 않으면 받을 권리가 사라집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">단축 중 퇴사하면 그 뒤 기간의 급여는 받을 수 없습니다. 이직을 생각 중이라면 일정부터 따져 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>육아휴직과 어느 쪽이 나을까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">육아휴직 vs 근로시간 단축</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@7512854f36e9124203434c43cfb83154153613c8/tistory/upgrade/img/yg_vs.png" alt="육아휴직과 육아기 근로시간 단축 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">무엇이 나을까</span></p>
+<p data-ke-size="size16">수입이 크게 줄면 곤란한 집이라면 단축이, 아이가 아주 어려 손이 많이 가는 시기라면 휴직이 맞을 수 있습니다. 둘을 나눠 쓰는 것도 가능합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">엄마와 아빠가 같은 자녀로 동시에 단축을 쓸 수도 있습니다. 한 명은 늦게 출근하고 한 명은 일찍 퇴근하면 하루 돌봄 시간을 나눠 맡을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>단축 중 권리도 알아 두세요.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">단축 중에도 지켜지는 권리</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>단축한 기간도 근속기간에 그대로 들어갑니다</li>
+<li>회사는 단축 근로자에게 연장근로를 시킬 수 없습니다 (본인이 명시적으로 원하면 주 12시간 이내)</li>
+<li>단축이 끝나면 전과 같은 업무나 같은 수준 임금의 일로 돌아갑니다</li>
+<li>단축을 이유로 해고나 불리한 처우를 하면 법 위반</li>
+</ul>
+<p data-ke-size="size16">남녀고용평등과 일·가정 양립 지원에 관한 법률에 정해진 내용입니다. 회사와 의견이 다르면 지방고용노동관서나 고객상담센터 1350에 상담할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">단축 근무 중에도 연차휴가는 일한 시간 비율에 맞춰 생기고, 퇴직금 계산 때도 불리하지 않도록 보호 규정이 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">궁금한 점은 단축을 시작하기 전에 회사 인사 담당자와 문서로 확인해 두면 나중에 다툼을 줄일 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>다음 내용도 이어서 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">단축 시간 정하는 요령</h2>
+<p data-ke-size="size16">처음 줄이는 <b>주 10시간까지</b>는 통상임금 100% 기준으로 채워 주기 때문에, 하루 2시간씩 주 10시간을 줄이는 방식이 수입 감소가 가장 적습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">10시간을 넘게 줄이면 그 부분은 80% 기준과 낮은 상한이 적용됩니다. 등하원 시간, 학원 일정처럼 실제로 필요한 돌봄 시간을 먼저 적어 보고 그에 맞춰 줄일 시간을 정하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예를 들어 통상임금 300만 원인 사람이 주 15시간을 줄이면, 처음 10시간은 상한 250만 원 기준으로, 나머지 5시간은 상한 160만 원의 80% 기준으로 따로 계산합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">줄이는 시간이 늘수록 시간당 보전액은 작아집니다. 정확한 금액은 고용24 모의계산으로 미리 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">💡 근무 시간은 회사와 협의해 정하니, 원하는 출퇴근 시각을 구체적으로 적어 신청하면 이야기가 빨라집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 받는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">육아기 근로시간 단축 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 정말 월 250만 원을 받나요?</b><br />A. 아닙니다. 250만 원은 계산 기준 월급의 상한이고, 실제 급여는 줄인 시간 비율만큼입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 몇 시간까지 줄일 수 있나요?</b><br />A. 주 15시간 이상 35시간 이하로 일해야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 육아휴직을 다 썼어도 쓸 수 있나요?</b><br />A. 네. 기본 1년은 육아휴직과 상관없이 쓸 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 급여는 언제 신청하나요?</b><br />A. 단축 시작 1개월 뒤부터, 끝난 날부터 12개월 안에 고용24에서 신청합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 엄마·아빠가 동시에 쓸 수 있나요?</b><br />A. 네. 같은 자녀라도 각각 쓸 수 있습니다.</p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 육아기 근로시간 단축 핵심 요약</h2>
+<div data-polished="1" style="background: #f5f3ff; border-left: 5px solid #7c3aed; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 처음 주 10시간은 통상임금 100%(계산 상한 <b>250만 원</b>), 나머지는 80%(상한 160만 원).<br />② 만 12세 이하 자녀, 주 15~35시간 근무, <b>최대 3년</b>.<br />③ 회사 신청 뒤 고용24에서 급여 신청, 끝난 날부터 12개월 안에.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 고용노동부 2026년 달라지는 제도, 고용24 육아기 근로시간 단축 급여 안내(2026년 12월 6일 확인). 계산 예시는 이해를 돕기 위한 단순 계산이며 실제 금액은 고용센터 심사 결과를 따릅니다.</p>
