@@ -1,0 +1,163 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 9일</p>
+<p data-ke-size="size16"><b>신생아 특례 버팀목대출은 2년 안에 아이를 낳은 무주택 가구가 부부 연소득 1.3억 원(맞벌이 2억 원) 이하이면 최대 2.4억 원을 연 1.30~4.30%로 빌릴 수 있는 전세자금 대출입니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">일반 버팀목이나 신혼부부 전용보다 소득 기준이 훨씬 넓어 맞벌이 부부가 가장 먼저 볼 상품입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">주택도시기금 공식 안내로 자격과 금리를 다시 확인하고, 원래 글의 신청 기한 설명을 바로잡았습니다.</p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신생아 특례 버팀목대출이란</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@28201929f2791f04dbc3a55e97466881d0e44b03/tistory/upgrade/img/bt_fact.png" alt="신생아 특례 버팀목대출 대상 소득 한도 금리 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">한눈에 보기</span></p>
+<p data-ke-size="size16">2023년 1월 1일 이후 태어난 아이를 키우는 무주택 가구가 대상인 <b>주택도시기금 특례 전세자금 대출</b>입니다. 대출을 신청하는 날 기준으로 2년 안에 출산하거나 입양해야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">혼인신고를 하지 않은 가구도 출산 요건을 채우면 대상이 될 수 있습니다. 배 속의 태아는 아직 대상이 아닙니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>가장 중요한 소득 기준부터 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">소득 기준, 맞벌이 2억 원까지</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@c5c61b18e7718942123bb99ae213c470cb1d9a11/tistory/upgrade/img/bt_vs.png" alt="신생아 특례 버팀목과 일반 버팀목 소득 기준 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">소득 기준 비교</span></p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>부부 합산 연소득 <b>1.3억 원 이하</b></li>
+<li>맞벌이는 <b>2억 원 이하</b> (부부 각자 소득이 1.3억 원 이하)</li>
+<li>부부 합산 순자산 <b>3.45억 원 이하</b> (2026년도 기준)</li>
+</ul>
+<p data-ke-size="size16">일반 버팀목 전세자금(5천만 원 이하)이나 신혼부부 전용(7,500만 원 이하)보다 문이 훨씬 넓습니다. 그래서 맞벌이 부부라면 이 상품이 가장 유리한 경우가 많습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>빌릴 수 있는 돈은 얼마일까요?</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">대출 한도와 보증금 조건</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">항목</th>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">기준</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">대출 한도</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">최대 2.4억 원 (보증금의 80% 이내)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">2025년 6월 27일 이전 계약</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">3억 원 한도 적용</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">임차보증금</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">수도권 5억 원, 그 밖의 지역 4억 원 이하</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">집 크기</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">전용 85㎡ 이하 (수도권 밖 읍·면은 100㎡)</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">새로 계약하면 전세금의 80% 안에서, 갱신 계약이면 올려 준 금액 안에서 빌릴 수 있습니다. 보증 기관의 한도까지 따져 가장 작은 금액으로 정해집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>금리는 소득과 보증금에 따라 달라집니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신생아 특례 버팀목 금리표</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">보증금 \ 부부 소득</th>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">5천만 이하</th>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">5천만~1억</th>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">1억~1.5억</th>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">1.5억 초과</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">2천만 원 이하</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">1.30%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">1.40%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">1.50%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">1.60%</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">4천만~6천만 원</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">1.90%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">2.00%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">2.10%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">2.20%</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">1억~1.3억 원</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">2.90%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">3.00%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">3.10%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">3.20%</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">(맞벌이) 1.7억~2억 원</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">4.00%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">4.10%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">4.20%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">4.30%</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">표는 공식 금리표 일부를 옮긴 것입니다. 집이 <b>지방</b>에 있으면 0.2%p 더 내려갑니다. 내 구간 금리는 기금e든든 모의계산으로 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>금리를 더 낮추는 방법도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">우대금리 받는 방법</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>부동산 전자계약: 연 0.1%p (2026년 12월 31일 신규 접수분까지)</li>
+<li>대출 뒤 2년 안에 아이를 더 낳으면: 1명당 연 0.2%p</li>
+<li>출생 2년이 지난 미성년 자녀: 1명당 연 0.1%p</li>
+<li>신청금액이 산정 한도의 30% 이하: 연 0.2%p</li>
+</ul>
+<p data-ke-size="size16">우대를 다 받아도 최종 금리가 연 1.0%보다 낮아지지는 않습니다. 전자계약 우대는 12월 31일까지 접수분이라 지금 계약한다면 챙겨 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>특례 금리가 얼마나 오래 가는지도 중요합니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">특례 금리 기간과 대출 기간</h2>
+<p data-ke-size="size16">특례 금리는 <b>기본 4년</b> 적용되고, 2년 안에 아이를 더 낳으면 1명당 4년씩 늘어 <b>최장 12년</b>까지 갈 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">대출 기간은 2년 단위로 연장해 최장 12년까지 쓸 수 있습니다. 다만 임대차 계약이 끝나는 날을 넘길 수는 없습니다. 특례 기간이 끝나면 일반 버팀목 금리로 바뀌는 점도 알아 두세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청 기한은 놓치면 안 됩니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신청 방법과 기한</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@e69edb46deefdb50aa604701856cefd54a26f191/tistory/upgrade/img/bt_flow.png" alt="신생아 특례 버팀목대출 전세 계약 자격 확인 은행 신청 보증 실행 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">신청 순서</span></p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>전세 계약서 쓰기 (보증금·면적 조건 확인)</li>
+<li>기금e든든에서 자격 확인과 모의 심사</li>
+<li>수탁은행에 대출 신청</li>
+<li>보증 신청까지 함께 마친 뒤 잔금일에 실행</li>
+</ol>
+<p data-ke-size="size16">신청은 <b>잔금 지급일과 전입일 중 빠른 날부터 3개월 안</b>에 해야 합니다. 원래 글에 있던 "소득 5천만 원 이하는 6개월"이라는 설명은 공식 안내에서 확인되지 않아 뺐습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>같이 비교해 볼 상품도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">디딤돌·신혼부부 전용과 비교</h2>
+<p data-ke-size="size16">집을 살 계획이라면 같은 출산 가구 혜택이 있는 <b>신생아 특례 디딤돌대출</b>을 함께 보세요. 전세 대신 내 집 마련 쪽으로 방향을 정하는 가구도 많습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">신혼부부 전용 버팀목은 소득 기준이 좁지만 아이가 없어도 이용할 수 있습니다. 조건이 둘 다 맞으면 금리와 한도를 비교해 하나를 고르면 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청 전에 꼭 확인할 점입니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신청 전 주의할 점</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>세대원 전원이 무주택이어야 합니다</li>
+<li>다른 주택도시기금 대출을 이미 쓰고 있으면 제한될 수 있습니다</li>
+<li>보증보험(HF·HUG) 기한도 함께 맞춰야 합니다</li>
+<li>가계부채 대책에 따라 한도·조건이 바뀔 수 있습니다</li>
+</ul>
+<p data-ke-size="size16">정책 대출 조건은 해마다 바뀝니다. 계약 직전에 기금e든든과 은행에서 다시 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>서류와 집 점검도 미리 해 두세요.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신청 서류 미리 준비하기</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>주민등록등본과 가족관계증명서 (출생·입양 확인)</li>
+<li>부부 소득 증빙: 원천징수영수증 또는 소득금액증명원</li>
+<li>확정일자를 받은 임대차계약서와 계약금 영수증</li>
+<li>재직 증빙이나 사업자 서류 (은행 안내에 따름)</li>
+</ul>
+<p data-ke-size="size16">필요한 서류는 소득 형태와 은행에 따라 조금씩 다릅니다. 은행 방문 전에 전화로 목록을 받아 두면 두 번 걸음하지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">서류 발급일 기준이 정해진 경우가 많으니 너무 일찍 떼지 말고 신청 직전 한 달 안에 발급받으세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>다음 내용도 이어서 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">전세 계약 전 집 점검</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>등기부등본으로 집주인과 근저당 금액 확인</li>
+<li>보증금과 선순위 채권을 더해 집값에 비해 과하지 않은지 보기</li>
+<li>전세보증금 반환보증 가입이 가능한 집인지 확인</li>
+<li>잔금일에 전입신고와 확정일자를 바로 받기</li>
+</ul>
+<p data-ke-size="size16">대출 심사를 통과해도 보증금을 돌려받지 못하면 소용이 없습니다. 아이와 살 집인 만큼 계약 전에 한 번 더 꼼꼼히 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 받는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신생아 특례 버팀목 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 맞벌이 소득이 1.8억 원인데 가능한가요?</b><br />A. 부부 각자 소득이 1.3억 원 이하이고 합산 2억 원 이하라면 대상입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 최대 얼마까지 빌릴 수 있나요?</b><br />A. 최대 2.4억 원이고 보증금의 80%를 넘을 수 없습니다. 2025년 6월 27일 이전 계약은 3억 원입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 금리는 얼마인가요?</b><br />A. 소득과 보증금에 따라 연 1.30~4.30%이고, 지방은 0.2%p 낮습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 신청 기한은 언제까지인가요?</b><br />A. 잔금 지급일과 전입일 중 빠른 날부터 3개월 안입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 신혼부부 전용과 동시에 받을 수 있나요?</b><br />A. 아닙니다. 조건을 비교해 하나를 선택합니다.</p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 신생아 특례 버팀목 핵심 요약</h2>
+<div data-polished="1" style="background: #fdf2f8; border-left: 5px solid #be185d; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 2년 내 출산 무주택 가구, 부부 <b>1.3억 원(맞벌이 2억 원)</b> 이하, 순자산 3.45억 원 이하.<br />② 최대 <b>2.4억 원</b>, 연 <b>1.30~4.30%</b>, 특례 금리 4년부터 최장 12년.<br />③ 잔금일·전입일 중 빠른 날부터 <b>3개월 안</b>에 신청.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 마이홈포털 신생아 특례 버팀목 전세자금 안내(2026년도 자산 기준), 주택도시기금 기금e든든(2026년 12월 6일 확인). 이 글은 일반 정보이며 실제 대출 가능 여부와 금리는 심사 결과를 따릅니다.</p>
