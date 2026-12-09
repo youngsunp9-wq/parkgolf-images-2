@@ -1,0 +1,187 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 6일 (2026년 12월 6일 운행 시간표 기준)</p>
+<p data-ke-size="size16"><b>논산역 KTX는 용산역에서 하루 9편</b>이 출발하고, 일반실 기본 운임은 28,100원입니다. 소요시간은 약 1시간 35분~1시간 45분입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">논산역은 육군훈련소 입영과 수료식 면회로 오가는 사람이 많은 호남선 역입니다. 8월에 썼던 시간표를 12월 운행 자료로 다시 확인하고, 확인되지 않은 주차 요금은 뺐습니다.</p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">논산역 KTX 시간표 한눈에 보기</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@fbf0531240c6837122e573cd03297440cd588e8f/tistory/upgrade/img/ns_daily.png" alt="논산역 KTX 구간별 하루 편수 그래프" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">구간별 하루 편수</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">구간</th>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">하루 편수</th>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">첫차</th>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">막차</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">용산 → 논산</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">9편</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">06:10</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">21:09</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">광명 → 논산</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">9편</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">06:27</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">21:27</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">천안아산 → 논산</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">7편</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">06:50</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">21:49</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">논산 → 용산</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">9편</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">06:50</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">21:00</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">논산역에 서는 KTX는 모두 <b>용산역에서 출발</b>합니다. 12월 6일 자료에서 서울역이나 행신역에서 바로 오는 KTX는 없었습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>용산 출발 시간을 자세히 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">용산역 출발 논산 KTX 시간표</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@33e6f281a8fb3db33b996f8450b1045f1e6037cf/tistory/upgrade/img/ns_first.png" alt="용산역 출발 논산행 KTX 출발 시각" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">용산 출발 시각</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">시간대</th>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">용산 출발</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">새벽·오전</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">06:10, 07:43, 09:44, 10:04</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">낮</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">12:11, 13:15, 14:38</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">저녁·밤</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">17:10, 21:09</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">첫차는 <b>06:10</b>, 막차는 <b>21:09</b>입니다. 열차 사이 간격이 2시간 넘게 벌어지는 때도 있어 미리 시간을 맞춰 두는 편이 좋습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">훈련소 수료식 날 아침에는 첫 열차와 두 번째 열차가 특히 빨리 찹니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>서울 남쪽에 산다면 광명역이 편합니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">광명역·천안아산역 출발 논산 KTX</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">시간대</th>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">광명 출발</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">새벽·오전</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">06:27, 08:01, 10:02, 10:22</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">낮</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">12:29, 13:32, 14:56</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">저녁·밤</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">17:28, 21:27</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">광명에서는 하루 <b>9편</b>, 운임 26,000원, 약 1시간 17분~1시간 28분 걸립니다. 용산에서 출발한 같은 열차가 광명을 거쳐 내려갑니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">천안아산에서는 하루 7편, 운임 14,400원로 1시간 안팎이면 닿습니다. 충청권에서 면회 가는 가족이 많이 이용합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>돌아오는 열차도 확인해야 합니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">논산역에서 서울 가는 KTX 시간표</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">시간대</th>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">논산 출발 (용산행)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">새벽·오전</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">06:50, 07:36, 09:30</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">낮</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">13:35, 14:09, 15:39</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">저녁·밤</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">17:06, 18:32, 21:00</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">논산에서 용산으로 가는 KTX는 하루 9편, 마지막 열차는 <b>21:00</b>입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">면회나 수료식을 마치고 오후에 올라오는 사람이 몰리니, 돌아오는 표도 내려갈 때 함께 예매해 두세요. KTX가 없으면 같은 노선의 ITX-새마을과 무궁화호도 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>요금을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">논산역 KTX 요금</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@f07f030d29e9c1cda35586e42c6d389cc45ef95d/tistory/upgrade/img/ns_fare.png" alt="논산역 KTX 용산 광명 천안아산 일반실 운임" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">일반실 운임</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">구간</th>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">일반실 기본 운임</th>
+<th style="background: #4d7c0f; color: #ffffff; padding: 10px; border: 1px solid #4d7c0f;">소요시간</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">용산 ↔ 논산</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">28,100원</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">약 1시간 35분~1시간 45분</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">광명 → 논산</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">26,000원</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center; background: #f7fee7;">약 1시간 17분~1시간 28분</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">천안아산 → 논산</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">14,400원</td><td style="padding: 10px; border: 1px solid #d9f99d; text-align: center;">약 58분~1시간 5분</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">예전 글은 요금을 앱에서 보라고만 했는데, 이번에는 공공데이터의 기본 운임을 함께 적었습니다. 특실은 더 비쌉니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>호남 쪽으로 가는 열차도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">논산역에서 광주송정·목포 가는 KTX</h2>
+<p data-ke-size="size16">논산에서 광주송정까지 가는 KTX는 12월 6일 기준 하루 <b>4편</b>, 광주송정에서 논산으로 오는 열차는 4편입니다. 운임은 14,000원입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">하행 열차는 익산·정읍·장성을 거쳐 광주송정과 목포까지 이어집니다. 호남 지역에서 훈련소로 오는 가족도 KTX로 바로 올 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>훈련소 가는 길도 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">논산역에서 육군훈련소 가는 길</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>논산역 앞에서 시내버스나 택시로 연무읍 훈련소 방향 이동</li>
+<li>입영일·수료식 날에는 역 앞 택시 줄이 길어집니다</li>
+<li>가족 여러 명이면 택시를 함께 타는 편이 빠릅니다</li>
+</ul>
+<p data-ke-size="size16">훈련소는 논산역에서 차로 20~30분쯤 떨어진 연무읍에 있습니다. 버스 노선과 시간은 논산시 버스정보나 지도 앱에서 출발 전에 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">💡 입영일 오후 행사 시간이 정해져 있으니 열차 시간을 넉넉하게 잡으세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>예매 방법이 바뀌었습니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">논산역 KTX 예매, 코레일+ 앱 하나로</h2>
+<p data-ke-size="size16"><b>2026년 9월 1일부터 SRT가 KTX로 통합 운행되고</b>, 예매도 새 앱인 <b>코레일+</b>에서 함께 할 수 있게 되었습니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>승차권은 출발 30일 전 오전 7시부터 예매</li>
+<li>주말·연휴 열차는 예매가 열리자마자 빨리 찹니다</li>
+<li>역 창구와 자동발매기에서도 살 수 있습니다</li>
+</ul>
+<p data-ke-size="size16">이 글의 운임은 공공데이터에 올라온 기본 운임입니다. 할인과 좌석 등급에 따라 실제 결제 금액은 달라집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>차를 가져간다면 주차도 챙겨야 합니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">논산역 주차장 이용 팁</h2>
+<p data-ke-size="size16">논산역 주차장 요금과 면수는 12월 현재 <b>공식 요금표로 확인하지 못해 숫자를 적지 않았습니다</b>. 예전 글에 있던 요금은 바뀌었을 수 있어 뺐습니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>주말·연휴에는 역과 가까운 주차장부터 찹니다</li>
+<li>열차 이용 할인이 되는지 출차 전 정산기 안내를 보세요</li>
+<li>1박 이상 세울 계획이면 1일 최대 요금을 미리 물어보세요</li>
+<li>문의: 철도고객센터 1544-7788</li>
+<li>입영일·수료식 날에는 역 주변 도로가 붐빕니다</li>
+</ul>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>할인 받는 방법도 알아 두세요.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">KTX 요금 아끼는 코레일 할인</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li><b>어린이(6~13세 미만)</b>: 운임 50% 할인. 6세 미만 유아는 어른 1명당 1명 무료(좌석 지정 시 할인 요금)</li>
+<li><b>경로(65세 이상)</b>: KTX 30% 할인(토·일·공휴일 제외)</li>
+<li><b>다자녀 행복</b>: 2자녀 가정 30%, 3자녀 이상 50% 할인(어른 운임)</li>
+<li><b>맘편한 코레일</b>: 임산부와 동반 1명, 일반실 40% 할인</li>
+<li><b>4인 동반석</b>: 마주 보는 4좌석을 한 번에 사면 할인</li>
+</ul>
+<p data-ke-size="size16">할인은 대부분 서로 겹쳐 쓸 수 없고 운임에만 적용됩니다. 조건은 코레일+ 앱 할인 안내에서 출발 전에 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 받는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">논산역 KTX 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 논산역에 KTX가 하루 몇 번 서나요?</b><br />A. 12월 6일(토) 기준 용산 출발 9편, 논산에서 용산으로 9편입니다. 요일에 따라 달라질 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 용산에서 논산까지 얼마인가요?</b><br />A. 일반실 기본 운임 28,100원, 약 1시간 35분~1시간 45분 걸립니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 서울역에서 바로 가는 KTX가 있나요?</b><br />A. 12월 6일 자료에는 없었습니다. 용산이나 광명에서 타세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 논산역 주차장 요금은 얼마인가요?</b><br />A. 공식 요금표를 확인하지 못해 적지 않았습니다. 철도고객센터 1544-7788에 문의하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 예매는 어디서 하나요?</b><br />A. 코레일+ 앱이나 홈페이지에서 출발 30일 전 오전 7시부터 할 수 있습니다.</p>
+<h2 style="border-left: 6px solid #4d7c0f; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 논산역 KTX 핵심 요약</h2>
+<div data-polished="1" style="background: #f7fee7; border-left: 5px solid #4d7c0f; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 용산 출발 하루 <b>9편</b>, 일반실 <b>28,100원</b>, 약 1시간 35분~1시간 45분.<br />② 광명 9편·천안아산 7편, 서울역 직행은 없습니다.<br />③ 훈련소 행사 날엔 왕복 표를 함께 예매하고, 예매는 코레일+ 앱으로.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">시간표·운임은 한국철도공사 공공데이터(2026년 12월 6일 토요일 운행 기준, 12월 6일 조회)이며, 요일·임시열차·시간표 개정에 따라 바뀔 수 있습니다. 같은 시각에 함께 출발하는 복합 열차는 한 편으로 셌습니다. 주차 요금은 공식 요금표로 확인하지 못해 숫자를 적지 않았습니다. 승차권과 요금은 코레일+ 앱에서 출발일 기준으로 다시 확인하세요.</p>
