@@ -1,0 +1,230 @@
+<div data-polished="1" style="font-size: 18px; line-height: 1.85; color: #222;">
+
+<div style="background: #f1f5ff; border-left: 6px solid #2f5bea; padding: 16px 18px; margin: 0 0 20px; border-radius: 8px;">
+<b>이 글 핵심 3줄</b><br>
+· CES 2027의 중심 키워드는 대답하는 AI가 아니라 일을 끝내는 에이전틱 AI입니다<br>
+· 스타트업관 유레카파크에 한국 기업 108곳이 나가고, 서울에서만 71곳 중 20곳이 혁신상을 받았습니다<br>
+· AI 전문관 CES 파운드리는 사흘로 늘었고, AI 에이전트 기업 전용 구역이 새로 생깁니다
+</div>
+
+<p>__THUMB__</p>
+
+<p>요즘 AI 뉴스에서 가장 자주 보이는 단어가 '에이전트'입니다. 챗봇에게 물어보고 답을 받는 데서 한 걸음 더 나아가, AI가 직접 예약하고 주문하고 보고서를 만드는 단계를 말합니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>내년 1월 라스베이거스에서 열리는 CES 2027도 이 흐름을 정면으로 다룹니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p>이번 글에서는 에이전틱 AI가 무엇인지, CES 현장 어디에서 볼 수 있는지, 한국 스타트업은 얼마나 나가는지 차근차근 정리해 보겠습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>먼저 에이전틱 AI라는 말부터 쉽게 풀어 보겠습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">에이전틱 AI, 한 문장으로 정리하면</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@425c82ba5d14a8216e914f40f6ff4c1f44928a44/sunnyonul/img2/t08_agentic.png" alt="챗봇과 에이전틱 AI 차이 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">챗봇과 에이전틱 AI 비교 · 자료: CTA · 파인더스 경제인사이트 작성</span></p>
+
+
+<p>에이전틱 AI는 <b>목표를 주면 스스로 계획을 세우고, 필요한 도구를 골라 쓰고, 여러 단계를 거쳐 일을 끝내는 AI</b>입니다.</p>
+
+<ul>
+<li><b>챗봇</b>: "부산 맛집 알려줘"라고 하면 목록을 보여줌</li>
+<li><b>에이전트</b>: "토요일 저녁 부산 4인 예약해 줘"라고 하면 검색, 비교, 예약까지 처리</li>
+<li><b>차이</b>: 답을 주는 것과 일을 끝내는 것의 차이</li>
+</ul>
+
+<p>그래서 에이전틱 AI는 '얼마나 똑똑한가'보다 <b>'실제로 얼마나 일을 덜어 주는가'</b>로 평가받습니다. CES 2027이 내건 '돈 버는 AI'라는 큰 주제와도 맞닿아 있습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그렇다면 주최 측은 이번 CES에서 에이전틱 AI를 얼마나 비중 있게 다룰까요?</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CTA가 꼽은 CES 2027 AI 3대 분야</h2>
+
+<p>CES를 여는 미국소비자기술협회(CTA)는 10월 서울 간담회에서 CES 2027의 주요 AI 분야로 세 가지를 꼽았습니다.</p>
+
+<table style="width: 100%; border-collapse: collapse; font-size: 16px; margin: 12px 0 20px;">
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>에이전틱 AI</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">사람의 지시를 받아 여러 단계 업무를 스스로 수행</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>버티컬 AI</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">제조, 신약 개발처럼 한 산업에 특화된 AI</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>AI 칩</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">메모리, 연결 칩, 맞춤형 반도체 등 AI를 돌리는 하드웨어</td></tr>
+</tbody>
+</table>
+
+<p>CTA 관계자는 기업들이 AI 에이전트를 시범으로 써 보는 단계를 넘어 <b>실제 업무 전반으로 넓히고 있다</b>고 설명했습니다. 보여주기용 시연보다 현장 성과가 중요해졌다는 뜻입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이 에이전틱 AI를 가장 집중해서 볼 수 있는 장소가 따로 있습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 파운드리, AI 에이전트 구역이 새로 생긴다</h2>
+
+<p>CES 파운드리는 CES 2026에서 처음 선보인 AI·양자 기술 전문관입니다. 2027년에는 규모를 키웁니다.</p>
+
+<ul>
+<li><b>기간</b>: 현지 2027년 1월 6일부터 8일까지, 이틀에서 사흘로 하루 늘어남</li>
+<li><b>장소</b>: 퐁텐블로 라스베이거스</li>
+<li><b>새 구역</b>: CTA 발표로 AI 에이전트 기업 전용 구역 신설</li>
+<li><b>한국 시간</b>: 현지보다 17시간 빠르므로 1월 7일 새벽부터</li>
+</ul>
+
+<p>다만 12월 초 기준으로 AI 에이전트 구역의 정확한 위치와 참가 기업 명단은 아직 공개되지 않았습니다. 명단이 나오면 어떤 한국 기업이 이름을 올렸는지가 관심거리가 될 것입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>대기업 전시관이 아닌 곳에서 한국 기업이 가장 많이 모이는 곳은 어디일까요?</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">유레카파크란? 스타트업만 모이는 전시관</h2>
+
+<p>유레카파크는 CES의 <b>스타트업 전용 전시관</b>입니다. 라스베이거스 베네치안 엑스포에 자리하며, 갓 시작한 회사들이 투자자와 바이어를 만나는 무대입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>대기업 부스처럼 화려하지는 않지만, 몇 년 뒤 큰 회사로 자랄 기술을 미리 볼 수 있어 투자자와 기자들이 꼭 들르는 곳으로 꼽힙니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>한국은 이곳에서 존재감이 큰 나라입니다. 10월 말 집계에서 유레카파크 등록 기업 수가 한국과 미국이 126곳씩으로 <b>공동 1위</b>였다는 보도도 있었습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그럼 올해 한국 기업은 정확히 몇 곳이 나갈까요?</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">통합한국관 184곳, 유레카파크에만 108곳</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@f3a6e5568a0a196039bd381168e97e0ca915deb6/sunnyonul/img2/t08_korea.png" alt="CES 2027 통합한국관 유레카파크 한국 기업 수" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">CES 2027 통합한국관 · 자료: 코트라, SBA · 파인더스 경제인사이트 작성</span></p>
+
+
+<p>코트라는 12월 7일 CES 2027 통합한국관 운영 계획을 발표했습니다.</p>
+
+<table style="width: 100%; border-collapse: collapse; font-size: 16px; margin: 12px 0 20px;">
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>유레카파크</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">21개 기관, 108개 기업</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>글로벌 파빌리온</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">17개 기관, 76개 기업</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>합계</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">184개 기업, 'KOREA' 하나의 브랜드</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>분야</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">AI, 디지털헬스, 모빌리티, 로봇, 지능형 주거, 에너지</td></tr>
+</tbody>
+</table>
+
+<p>달라진 점은 전시 방식입니다. 예전에는 지원 기관별로 부스를 따로 꾸렸다면, 이번에는 <b>기술 분야별로 묶어서</b> 보여줍니다. 해외 바이어가 한국 AI 기업만 골라 보기 쉬워졌습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이 가운데 서울에서만 70곳이 넘는 스타트업이 함께 나갑니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">서울통합관 71곳, 혁신상만 20곳</h2>
+
+<p>서울경제진흥원(SBA)은 유레카파크에 18개 기관과 71개 스타트업이 참여하는 서울통합관을 꾸립니다. 그중 <b>20개사가 CES 2027 혁신상</b>을 받았고, 지난해보다 3곳 늘었습니다.</p>
+
+<ul>
+<li><b>레비오사에이아이</b>: 작은 화장품·생활 브랜드의 온라인 판매 업무를 AI 에이전트가 대신 처리하는 'AI 실행팀'</li>
+<li><b>업폴</b>: 관계 지수를 결합한 AI 에이전트 'voidX AI'</li>
+<li><b>강남구 참가 4개사</b>: 최고혁신상 1개, 혁신상 2개</li>
+<li><b>현지 지원</b>: 행사 기간 중 사흘 동안 해외 투자자·바이어 상담과 투자 설명회 연결</li>
+</ul>
+
+<p>이름만 봐도 'AI가 대신 일해 준다'는 에이전틱 AI 흐름이 스타트업 쪽에서 이미 상품이 되고 있다는 점이 느껴집니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>스타트업만 에이전트를 들고 가는 것은 아닙니다. 대기업은 가전에 에이전트를 넣었습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">LG 에이전틱 AI TV, 집 안으로 들어온 에이전트</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@2ae20478ca6eb97b7acbaa8bca3486c1d64d914e/sunnyonul/img2/t08_week.png" alt="CES 2027 에이전틱 AI 일정 LG 더 프리뷰 CES 파운드리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">CES 2027 에이전틱 AI 일정 · 자료: CTA, LG전자 · 파인더스 경제인사이트 작성</span></p>
+
+
+<p>LG전자는 CES 개막 전인 현지 1월 4일부터 8일까지 퐁텐블로 라스베이거스에서 단독 행사 '더 프리뷰'를 엽니다. 여기서 공개할 2027년형 TV에 처음으로 <b>에이전틱 AI</b>가 들어갑니다.</p>
+
+<ul>
+<li><b>대화</b>: 사람에게 말하듯 TV에 말을 걸 수 있음</li>
+<li><b>먼저 제안</b>: 시청 상황을 읽고 필요할 것 같은 기능을 먼저 추천</li>
+<li><b>보안</b>: 자체 보안 시스템 'LG 쉴드'로 개인정보 보호</li>
+</ul>
+
+<p>삼성전자도 AI 가전을 바탕으로 한 'AI 홈'을 선보일 예정이라는 보도가 나왔습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p>집 안의 기기들이 서로 연결돼 사람 대신 판단하는 모습이 CES 2027 가전 전시의 큰 줄기가 될 전망입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>화면 속 에이전트가 아니라 기계를 직접 움직이는 AI도 있습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">일하는 AI: 생각에서 행동으로</h2>
+
+<p>국내 AI 기업 마음AI는 CES 2027에 라스베이거스 컨벤션센터 노스홀 부스로 참가합니다. 주제는 <b>'생각하는 AI에서 일하는 AI로'</b>입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>건설 장비 자율 작업, 선박 블록 자율 용접, 양팔 로봇 물체 조작, 순찰 로봇까지 여섯 개 산업 현장 사례를 보여주고, 현장 기기 안에서 바로 판단하는 엣지 AI 박스도 처음 공개한다고 밝혔습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>에이전틱 AI가 화면 안에서 일을 끝낸다면, 이런 피지컬 AI는 <b>현장에서 기계를 움직여 일을 끝냅니다.</b> 두 흐름이 CES 2027에서 만나는 셈입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이런 소식이 나오면 주식시장에서는 곧바로 관련주 이야기가 따라붙습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 에이전틱 AI 관련주, 이렇게 나눠 보면 쉽다</h2>
+
+<ul>
+<li><b>AI 소프트웨어</b>: CES 참가를 밝힌 상장 AI 기업 마음AI</li>
+<li><b>에이전트 가전</b>: 에이전틱 AI TV를 공개하는 LG전자, AI 홈을 보여줄 삼성전자</li>
+<li><b>현장 파트너</b>: 마음AI 전시 사례에 등장하는 두산밥캣, 한화오션</li>
+</ul>
+
+<p>종목별 최근 주가 흐름과 종가 표는 에셋파킹의 <a href="https://assetparking.tndlrs.com/2026/12/ces-2027-agentic-ai-stocks-1209.html" style="color: #2f5bea; font-weight: 700;">CES 2027 시리즈 9편</a>에 정리해 두었습니다.</p>
+
+<div style="background: #fff7ed; border-left: 6px solid #f97316; padding: 16px 18px; margin: 20px 0; border-radius: 8px;">
+⚠️ 이 글은 공개된 발표와 보도를 정리한 정보이며 특정 종목의 매수·매도를 권하지 않습니다. 유레카파크 스타트업 대부분은 비상장이라 이름이 비슷한 상장사와 직접 관계가 없을 수 있습니다. 투자 판단과 책임은 본인에게 있습니다.
+</div>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>관련주를 봤다면 투자 전에 꼭 짚어야 할 점도 함께 봐야 합니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">에이전틱 AI 관련주, 투자 전 체크포인트</h2>
+
+<ol>
+<li><b>AI 수익성 논란에 약합니다</b>: 12월 초 미국 AI 기업 실적 우려 보도 하나에 국내 증시가 하루 5% 넘게 빠진 날도 있었습니다</li>
+<li><b>작은 종목은 더 크게 흔들립니다</b>: 거래가 적은 AI 소프트웨어주는 뉴스 하루에 큰 폭으로 오르내릴 수 있습니다</li>
+<li><b>전시는 계약이 아닙니다</b>: CES 전시가 실제 공급 계약이나 매출로 이어졌는지는 전자공시(DART)와 실적으로 확인해야 합니다</li>
+<li><b>행사 전후 차익 매물</b>: 기대감으로 미리 오른 뒤 행사 당일이나 직후 매물이 나오는 흐름이 자주 거론됩니다</li>
+</ol>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>끝으로 자주 받는 질문을 모았습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 에이전틱 AI 자주 묻는 질문</h2>
+
+<p><b>Q. 에이전틱 AI와 생성형 AI는 다른가요?</b><br>
+A. 생성형 AI는 글이나 그림을 만들어 답하는 데 초점이 있고, 에이전틱 AI는 그 능력을 바탕으로 여러 단계 작업을 스스로 끝내는 데 초점이 있습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p><b>Q. 유레카파크는 일반인도 들어갈 수 있나요?</b><br>
+A. CES는 업계 관계자 전용 행사이고 만 18세 이상만 등록할 수 있습니다. 유레카파크도 CES 등록자만 입장할 수 있습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p><b>Q. 한국 기업은 몇 곳이나 참가하나요?</b><br>
+A. 코트라 통합한국관 기준 184개 기업이고, 이 중 108곳이 스타트업관 유레카파크에 나갑니다. 삼성전자, LG전자 같은 대기업은 별도 전시관을 운영합니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p><b>Q. CES 2027 기간과 장소는요?</b><br>
+A. 현지 시각 2027년 1월 6일부터 9일까지, 미국 라스베이거스 컨벤션센터(LVCC)와 베네치안 엑스포 등에서 열립니다. AI 전문관 CES 파운드리는 1월 6일부터 8일까지입니다.</p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">📌 CES 2027 에이전틱 AI 핵심 요약</h2>
+
+<div style="background: #f1f5ff; border-left: 6px solid #2f5bea; padding: 16px 18px; margin: 20px 0; border-radius: 8px;">
+· 에이전틱 AI: 목표를 주면 여러 단계 일을 스스로 끝내는 AI, CES 2027 핵심 분야<br>
+· CES 파운드리 1월 6~8일로 하루 연장, AI 에이전트 전용 구역 신설<br>
+· 통합한국관 184곳, 그중 유레카파크 108곳<br>
+· 서울통합관 71곳 중 20곳 혁신상, AI 에이전트 스타트업 다수<br>
+· LG 에이전틱 AI TV(더 프리뷰), 마음AI '일하는 AI' 부스
+</div>
+
+<p style="font-size: 14px; color: #777; margin-top: 30px;">※ CES 공식 자료와 CTA 발표, 2026년 12월 8일까지의 국내외 언론 보도 기준입니다. 전시 계획과 일정은 바뀔 수 있습니다.</p>
+
+</div>
