@@ -1,0 +1,152 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 9일</p>
+<p data-ke-size="size16"><b>지역주도형 청년일자리사업은 만 39세 이하 미취업 청년이 지역 기업에 새로 취업하면 지자체가 인건비를 최대 2년까지 지원하는 사업입니다.</b> 이름은 하나지만 금액과 모집 시기는 시·군·구마다 다릅니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2026년 사업은 대부분 모집이 끝났고, 2027년 공고는 보통 연초에 나옵니다. 지금부터 무엇을 보면 되는지, 유형과 공고 찾는 법, 다른 지원금과의 관계까지 정리했습니다.</p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">지역주도형 청년일자리사업이란</h2>
+<p data-ke-size="size16">행정안전부가 예산을 대고 시·도와 시·군·구가 직접 사업을 설계해 운영하는 청년 일자리 사업입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">지역 기업이 청년을 새로 뽑으면 인건비를 지원하고, 지역에 따라 청년에게 정착지원금이나 교육비를 더해 줍니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">그래서 같은 이름이라도 "월 얼마"라고 한마디로 말할 수 없습니다. 내가 일할 지역의 공고문이 가장 정확한 안내서입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>지금 운영되는 유형부터 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2026년 사업 유형 2가지</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@2a4fb0a53684b8b253dc2d564fc1ab7e80beef05/tistory/upgrade/img/jy_type.png" alt="지역주도형 청년일자리 2026 지역혁신형 상생기반대응형 유형 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">사업 유형</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">유형</th>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">내용</th>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">인건비 지원</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">지역혁신형</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">미래 신산업 등 지역 혁신 분야 기업이 청년을 새로 채용</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">최대 2년</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">상생기반대응형</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">지역 기업·단체가 청년 직원을 새로 채용</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">최대 1년</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">예전 글에서 소개한 지역정착지원형·창업투자생태계조성형·민간취업연계형 세 가지는 이전 구분입니다. 2026년에는 위 두 유형을 중심으로 운영됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>누가 참여할 수 있을까요?</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">지원 대상과 조건</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>만 39세 이하 미취업 청년 (실업자·취업준비생 포함)</li>
+<li>사업 기간 동안 해당 지자체에 주민등록을 두는 조건이 많음</li>
+<li>참여 기업에 새로 채용되는 형태, 이미 다니던 회사는 보통 제외</li>
+<li>지자체에 따라 연 16시간 이상 역량강화 교육 조건</li>
+</ul>
+<p data-ke-size="size16">소득이나 재산 기준, 거주 기간 조건은 지자체마다 다릅니다. 다른 지역 사업에 지원하려면 전입이 필요할 수 있으니 공고문의 거주 조건을 먼저 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>실제 금액은 지역마다 얼마나 다를까요?</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">지역별 지원 금액 예시</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">지역 (공고 기준)</th>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">지원 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">충북 옥천군 (2025년 사업)</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">인건비 월 200만 원(기업 부담 10% 포함), 최대 2년, 정착지원금 월 20만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">경북 청년창업 지역정착 (2026)</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">500만 원 한도, 연 16시간 이상 교육 이수</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">전북 청년 지역정착 (2026)</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">월 30만 원씩 최대 12개월</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">경기 남양주시 (2026)</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">신규 모집 없이 기존 참여자만 지원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">이처럼 같은 사업 이름 아래 금액도, 그해 모집 여부도 다릅니다. 위 숫자는 각 지자체 공고 기준 예시이며 2027년에는 바뀔 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그럼 우리 지역 공고는 어디서 찾을까요?</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">우리 지역 공고 찾는 법</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@4593865ecacc5ad4223f4fd2454b34686d4017e3/tistory/upgrade/img/jy_find.png" alt="지역주도형 청년일자리 공고 찾는 순서 시군구청 시도청 온통청년 청년센터" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">공고 찾는 순서</span></p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>시·군·구청 홈페이지 청년정책 또는 일자리지원 메뉴</li>
+<li>시·도청 고시공고 게시판 (도 단위 통합 모집 공고)</li>
+<li>정부 청년정책 포털 온통청년에서 지역과 일자리로 검색</li>
+<li>지역 청년센터나 일자리 담당 부서에 전화 문의</li>
+</ol>
+<p data-ke-size="size16">검색창에 "지자체 이름 + 지역주도형 청년일자리"를 함께 넣으면 공고문을 찾기 쉽습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>공고가 나오는 시기도 알아 두면 좋습니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2027년 공고, 언제 나올까</h2>
+<p data-ke-size="size16">지자체 공고는 보통 <b>연초부터 상반기</b>에 몰리고, 하반기에 추가 모집이 나오기도 합니다. 2027년 사업을 노린다면 <b>12월부터 2월까지</b> 공고를 자주 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2027년 지자체별 구체적인 금액과 인원은 아직 공고 전입니다. 지난해 공고를 미리 읽어 두면 조건이 크게 바뀌지 않는 경우가 많아 준비에 도움이 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>다른 지원금과 같이 받을 수 있는지도 중요합니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">청년일자리도약장려금과 같이 받을 수 있나</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@57fb71b5b05b7c46c648dbeff0938dde2e70c3c7/tistory/upgrade/img/jy_vs.png" alt="지역주도형 청년일자리와 청년일자리도약장려금 중복 여부 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">중복 여부</span></p>
+<p data-ke-size="size16">고용노동부의 2026년 청년일자리도약장려금 지침은 <b>중앙부처나 지자체 예산으로 인건비를 지원받는 청년</b>을 대상에서 뺍니다. 그래서 같은 일자리로 두 가지를 함께 받기는 어렵습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">어느 쪽이 유리한지는 기업과 지역 조건에 따라 다릅니다. 채용 전에 회사 담당자와 함께 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>돈은 누구에게 들어갈까요?</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">인건비는 누구에게 지급되나</h2>
+<p data-ke-size="size16">인건비 지원금은 <b>청년을 채용한 기업</b>에 들어갑니다. 청년은 회사와 근로계약을 맺고 회사에서 월급을 받는 구조입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">정착지원금이나 교육비가 있는 지역은 청년에게 따로 지급하기도 합니다. 근로계약서에 월급과 근무 기간이 제대로 적혔는지 꼭 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>창업을 준비하는 청년이라면 다르게 봐야 합니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">창업 준비 청년을 위한 지역 사업</h2>
+<p data-ke-size="size16">경북 청년창업 지역정착 사업처럼 창업 청년에게 사업 자금을 따로 주는 지역도 있습니다. 공동 창업 공간이나 교육을 함께 주는 곳도 많습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">창업 지원은 사업계획서 심사가 있는 경우가 많습니다. 공고가 나오기 전에 사업 아이디어와 예산을 미리 정리해 두면 마감에 쫓기지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청 전 마지막으로 점검할 것이 있습니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신청 전 체크리스트</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>나이: 공고 기준일에 만 39세 이하인지</li>
+<li>주소: 사업 기간 동안 그 지역 주민등록이 가능한지</li>
+<li>취업 상태: 미취업 조건을 채우는지</li>
+<li>중복: 다른 인건비 지원 사업에 참여 중인지</li>
+<li>교육: 의무 교육 시간을 낼 수 있는지</li>
+</ul>
+<p data-ke-size="size16">하나라도 걸리면 담당 부서에 먼저 물어보세요. 공고문 맨 아래 문의처가 가장 빠른 답을 줍니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>합격한 뒤에도 챙길 것이 있습니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">합격 뒤 근무하며 챙길 것</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>근로계약서에 월급·근무 기간·근무 시간이 적혔는지 확인</li>
+<li>4대 보험에 가입됐는지 건강보험·고용보험 앱으로 확인</li>
+<li>지자체가 정한 교육이나 보고서 제출 일정 메모</li>
+<li>중도에 그만두면 지원이 끊기거나 조건이 달라질 수 있어 공고문 확인</li>
+</ul>
+<p data-ke-size="size16">지원 기간이 끝난 뒤 정규직으로 이어지는지도 중요합니다. 면접 때 지원 기간 이후 고용 계획을 물어보는 것도 좋은 방법입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 받는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">지역주도형 청년일자리 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 지금 신청할 수 있나요?</b><br />A. 2026년 사업은 대부분 모집이 끝났습니다. 2027년 공고는 보통 연초에 나오니 12월~2월에 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 다른 지역 사업에도 참여할 수 있나요?</b><br />A. 대부분 사업 기간 동안 그 지역 주민등록이 필요해 전입해야 할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 월 얼마를 받나요?</b><br />A. 지자체마다 다릅니다. 인건비는 기업에 지원되고 청년은 회사 월급을 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 청년일자리도약장려금과 같이 받을 수 있나요?</b><br />A. 지자체 인건비를 지원받는 청년은 도약장려금 대상에서 빠져 함께 받기 어렵습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 어디서 공고를 보나요?</b><br />A. 시·군·구청과 시·도청 홈페이지, 온통청년, 지역 청년센터에서 확인하세요.</p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 지역주도형 청년일자리 핵심 요약</h2>
+<div data-polished="1" style="background: #f0fdfa; border-left: 5px solid #0f766e; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 만 39세 이하 미취업 청년, 지역 기업에 새로 취업하면 인건비 <b>최대 2년</b> 지원.<br />② 금액·모집 시기는 <b>지자체마다 달라</b> 지역 공고가 기준입니다.<br />③ 2027년 공고는 연초에 몰리니 <b>12월~2월</b>에 미리 확인하세요.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 행정안전부 지역주도형 청년일자리사업 안내, 대구광역시 사업 현황(2026년 9월), 옥천군·남양주시·경상북도·전북 공고, 고용노동부 2026년 청년일자리도약장려금 지침(2026년 12월 6일 확인). 금액과 일정은 지자체 공고에 따라 다릅니다.</p>
