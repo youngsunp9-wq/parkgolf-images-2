@@ -1,0 +1,156 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 13일</p>
+<p data-ke-size="size16"><b>인스타그램 릴스 위주라면 에딧츠, 틱톡·유튜브까지 세밀하게 편집한다면 캡컷</b>이 맞습니다. 두 앱 모두 무료로 시작할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2025년 6월에 쓴 비교 글을 2026년 12월 기준으로 고쳤습니다. 그 사이 에딧츠는 Mac 데스크톱판을 내놓았고 4K 무료 내보내기를 지원하면서 두 앱의 차이가 꽤 달라졌습니다.</p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">에딧츠 vs 캡컷 한눈에 비교</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@2d23530d3e7ac523bfd85e654fb4a9f734716eb5/tistory/upgrade/img/ed_vs.png" alt="에딧츠와 캡컷 장단점 비교 인포그래픽" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">두 앱 비교</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">항목</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">에딧츠 (Edits)</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">캡컷 (CapCut)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">만든 곳</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">메타 (인스타그램)</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">바이트댄스 (틱톡)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">가격</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">무료</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">무료 + 유료 구독</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">워터마크</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">없음 (4K 내보내기)</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">무료판도 기본 없음</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">PC</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">Mac (2026년 11월)</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">Windows·Mac (2021년부터)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">강점</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">인스타 연동, 쉬움</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">템플릿·효과·AI 도구</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">한 줄로 줄이면 <b>에딧츠는 쉽고 빠른 인스타그램 전용 도구</b>, <b>캡컷은 기능이 많은 만능 편집기</b>입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>먼저 에딧츠가 어떤 앱인지 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">에딧츠(Edits)는 어떤 앱인가</h2>
+<p data-ke-size="size16">에딧츠는 인스타그램을 만든 메타가 <b>2025년 4월</b> 내놓은 무료 동영상 편집 앱입니다. 캡컷을 겨냥해 만들었고, 아이폰과 안드로이드에서 쓸 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">인스타그램에 따르면 모바일 에딧츠를 쓰는 크리에이터는 <b>5천만 명이 넘습니다</b>. 촬영, 편집, 릴스 업로드까지 한 앱에서 끝낼 수 있다는 점이 가장 큰 장점입니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>자르기·분할·텍스트·필터·음악 같은 기본 편집</li>
+<li>자동 자막과 배경 제거</li>
+<li>아이디어 저장과 게시물 성과 확인</li>
+</ul>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>2026년에 가장 크게 달라진 점이 있습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">에딧츠 Mac 데스크톱 출시 (2026년 11월)</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@cfde95e0b5cfa2fa23669cfc9225fac0243ae105/tistory/upgrade/img/ed_desk.png" alt="에딧츠 Mac 데스크톱 주요 기능 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">데스크톱 기능</span></p>
+<p data-ke-size="size16">2026년 11월, 인스타그램은 <b>에딧츠를 Mac 데스크톱</b>에도 내놓았습니다. 휴대폰 화면이 좁아 불편했던 사람에게 반가운 소식입니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>멀티트랙 타임라인과 키프레임, 오디오 파형</li>
+<li>단축키 설정 또는 다른 편집 프로그램 단축키 가져오기</li>
+<li>내 글꼴 파일 가져오기</li>
+<li>가로·세로 영상 모두 지원</li>
+<li>데스크톱에서 인스타그램으로 바로 게시 (태그·위치 포함)</li>
+</ul>
+<p data-ke-size="size16">휴대폰에서 저장한 오디오·텍스트 스타일이 데스크톱에도 이어집니다. 다만 <b>Windows판 출시 계획은 아직 발표되지 않았습니다</b>.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>캡컷은 어떤 앱일까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">캡컷(CapCut)은 어떤 앱인가</h2>
+<p data-ke-size="size16">캡컷은 틱톡을 만든 바이트댄스의 편집 앱입니다. 휴대폰은 물론 <b>2021년부터 Windows·Mac 데스크톱</b>과 웹에서도 쓸 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">원래 글 기준으로 구글 플레이 다운로드가 10억 건을 넘었고, 월간 사용자도 2억 명 이상으로 알려진 대표 숏폼 편집기입니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>방대한 템플릿·효과·음악</li>
+<li>키프레임, 멀티레이어, 색 보정</li>
+<li>AI 음성, 자동 자막, 손떨림 보정</li>
+</ul>
+<p data-ke-size="size16">다만 일부 고급 기능은 유료 구독으로 옮겨졌습니다. 쓰려는 효과에 유료 표시가 있는지 먼저 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>기능을 하나씩 비교해 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">편집 기능 비교, 누가 더 세밀할까</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">기능</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">에딧츠</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">캡컷</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">기본 자르기·자막</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">○</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">○</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">키프레임</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">○ (데스크톱 강화)</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">○</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">템플릿 양</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">릴스 중심</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">매우 많음</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">AI 도구</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">자막·애니메이션 등</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">음성·트래킹 등 다양</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">협업·아이디어 관리</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">○</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">제한적</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16"><b>세밀한 효과와 템플릿은 여전히 캡컷이 앞섭니다</b>. 에딧츠는 기능 수보다 쉽게 빨리 만드는 쪽에 집중했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">처음 편집을 배우는 사람에게는 에딧츠가 덜 복잡하고, 이미 편집에 익숙하다면 캡컷이 표현할 수 있는 폭이 넓습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>돈 문제도 중요합니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">무료와 유료, 워터마크 차이</h2>
+<p data-ke-size="size16">에딧츠는 2026년 12월 현재 <b>무료이고 워터마크 없이 4K로 내보낼 수 있습니다</b>. 앞으로 일부 기능이 유료가 될 가능성은 있으니 업데이트 공지를 지켜보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">캡컷은 무료판으로도 충분히 편집할 수 있지만, 고급 효과·클라우드 저장·일부 AI 도구는 <b>유료 구독(Pro)</b>이 필요합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">요금은 나라와 결제 방법에 따라 달라 앱 안에서 확인하는 것이 정확합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 캡컷 무료판에서 유료 표시가 붙은 템플릿이나 효과를 쓰면 내보낼 때 결제를 요구할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>2026년에 더해진 기능도 짚어 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2026년 에딧츠 새 기능</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>2개 언어 자막: 화면 자막을 다른 언어로 자동 번역해 함께 표시 (15개 언어)</li>
+<li>오버레이 템플릿과 클립 잠금</li>
+<li>Mac 데스크톱판과 주간 업데이트 예고</li>
+</ul>
+<p data-ke-size="size16">인스타그램은 같은 프로젝트를 휴대폰과 데스크톱에서 이어서 편집하는 기능도 준비 중이라고 밝혔습니다. 외국 팔로워가 많은 계정이라면 2개 언어 자막이 특히 쓸모 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그럼 나에게 맞는 앱은 무엇일까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">나에게 맞는 앱 고르는 법</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@a4d1eef9148673d0bbe217104b1c5b58841d2503/tistory/upgrade/img/ed_pick.png" alt="에딧츠 캡컷 중 나에게 맞는 앱 고르는 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">고르는 순서</span></p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li><b>에딧츠 추천</b>: 인스타그램 릴스 위주, 편집 초보, 휴대폰이나 Mac으로 빠르게 올리고 싶은 사람</li>
+<li><b>캡컷 추천</b>: 틱톡·유튜브 쇼츠까지 올리는 사람, 화려한 템플릿과 효과가 필요한 사람, Windows PC 사용자</li>
+</ul>
+<p data-ke-size="size16">두 앱 모두 무료로 시작할 수 있으니 같은 영상을 한 번씩 만들어 보고 손에 맞는 쪽을 고르는 것이 가장 확실합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>두 앱을 함께 쓰는 방법도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">에딧츠와 캡컷 함께 쓰는 팁</h2>
+<p data-ke-size="size16">많은 크리에이터가 <b>캡컷으로 꾸미고 에딧츠로 마무리</b>하는 방식을 씁니다. 화려한 효과는 캡컷에서 넣고, 인스타그램 음원과 업로드는 에딧츠에서 처리하는 식입니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>영상 원본은 휴대폰 사진첩에 따로 보관</li>
+<li>한 앱에서 내보낸 뒤 다른 앱에서 불러오기</li>
+<li>인스타그램 음원은 업로드 직전에 넣어야 저작권 문제가 적음</li>
+</ul>
+<p data-ke-size="size16">앱마다 내보내기 화질 설정이 다르니, 마지막에 4K 또는 1080p로 맞춰 화질이 떨어지지 않게 하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 받는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">에딧츠 캡컷 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 에딧츠는 무료인가요?</b><br />A. 2026년 12월 현재 무료이고 워터마크 없이 4K로 내보낼 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 에딧츠를 PC에서 쓸 수 있나요?</b><br />A. 2026년 11월 Mac 데스크톱판이 나왔습니다. Windows판은 아직 발표되지 않았습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 캡컷은 유료인가요?</b><br />A. 기본 편집은 무료이고, 고급 효과와 일부 AI 도구, 클라우드 저장은 유료 구독이 필요합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 초보에게는 어느 쪽이 쉬운가요?</b><br />A. 인스타그램 위주라면 에딧츠가 더 단순해 배우기 쉽습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 틱톡·유튜브에 올릴 영상은요?</b><br />A. 여러 플랫폼 템플릿이 많은 캡컷이 편합니다. 에딧츠로 만든 영상도 저장해서 올릴 수는 있습니다.</p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 에딧츠 vs 캡컷 핵심 요약</h2>
+<div data-polished="1" style="background: #f5f3ff; border-left: 5px solid #7c3aed; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 에딧츠: 메타의 <b>무료</b> 편집 앱, 4K 워터마크 없음, 2026년 11월 <b>Mac판</b> 출시.<br />② 캡컷: 템플릿·효과·AI 도구가 가장 많고 Windows·Mac·웹 지원, 일부 기능 유료.<br />③ 인스타 릴스 위주면 <b>에딧츠</b>, 여러 플랫폼·세밀한 편집이면 <b>캡컷</b>.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: TechCrunch(2026-11-05) 인스타그램 에딧츠 데스크톱 출시 보도, 앱 리뷰 종합(2026년 7월), 원글 캡컷 이용자 수(2025년 1월 기준). 앱 기능과 요금은 업데이트에 따라 바뀔 수 있으니 앱스토어 안내를 확인하세요.</p>
