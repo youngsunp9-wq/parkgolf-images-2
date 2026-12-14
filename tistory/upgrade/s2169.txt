@@ -1,0 +1,152 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 14일</p>
+<p data-ke-size="size16"><b>뉴홈 공공분양은 시세 70%에 사고 차익을 나누는 나눔형, 6년 살아보고 고르는 선택형, 시세 80%에 사는 일반형</b> 세 가지입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">9월에 쓴 글을 12월 기준으로 고쳤습니다. 11월 4일 정부가 분양가 25%나 30%만 내고 입주하는 새 공공분양 모델을 발표했고, 12월에 첫 공급이 시작돼 함께 정리했습니다.</p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">뉴홈 공공분양 3가지 유형 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@0a84baa58f87a4eb4d01df3f2577bb999e1af89d/tistory/upgrade/img/nw_type.png" alt="뉴홈 공공분양 나눔형 선택형 일반형 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">유형별 특징</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">구분</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">분양가</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">시세차익</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">나눔형</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">시세 약 70%</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">공공 환매 때 70% 내 몫</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">선택형</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">입주·분양 시 감정가 평균</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">분양 전환 뒤 전부 내 몫</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">일반형</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">시세 약 80%</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">전부 내 몫</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">세 유형은 분양가와 나중에 집값이 올랐을 때 차익을 누가 갖는지가 다릅니다. 내 자금 사정과 계획에 맞춰 골라야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>먼저 나눔형부터 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">나눔형, 싸게 사고 차익은 나누기</h2>
+<p data-ke-size="size16">나눔형은 <b>시세의 약 70%</b>로 분양받습니다. 대신 의무거주기간(약 5년)이 지나 집을 팔 때는 LH 같은 공공기관에 되팔아야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이때 오른 값의 <b>70%는 내 몫, 30%는 공공 몫</b>입니다. 반대로 값이 떨어지면 손실도 같은 비율로 나눕니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">💡 초기 자금이 적고 오래 살 집이 필요한 신혼부부에게 많이 추천되는 유형입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>살아보고 결정하고 싶다면 선택형이 있습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">선택형, 6년 살아보고 결정</h2>
+<p data-ke-size="size16">선택형은 처음 <b>6년 동안 임대로 살고</b>, 그 뒤에 분양받을지 결정합니다. 사고 싶지 않으면 계속 임대로 살거나 나갈 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">분양 전환 가격은 <b>입주할 때 감정가와 분양 전환할 때 감정가의 평균</b>입니다. 분양받은 뒤 오른 값은 모두 내 몫입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">집값 흐름을 지켜본 뒤 결정할 수 있다는 점이 가장 큰 장점입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>가장 익숙한 방식은 일반형입니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">일반형, 기존 공공분양과 같은 방식</h2>
+<p data-ke-size="size16">일반형은 <b>시세의 약 80%</b>로 분양받고 입주하면 바로 내 집이 됩니다. 의무 기간이 지나면 일반 아파트처럼 팔 수 있고 차익도 모두 내 것입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">나눔형보다 분양가는 높지만 나중에 되팔 때 공공과 나눌 필요가 없습니다. 자금 여유가 있다면 일반형이 더 단순합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>2026년에는 새로운 모델이 나왔습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2026년 새 모델, 지분적립형과 이익공유형Ⅱ</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@fc4aae7858f195725a812b1452e152466262f509/tistory/upgrade/img/nw_new.png" alt="지분적립형 이익공유형2 공공분양 새 모델 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">새 공공분양 모델</span></p>
+<p data-ke-size="size16">국토교통부는 11월 4일 LH 공공분양 일부를 <b>지분적립형</b>과 <b>이익공유형Ⅱ</b>로 공급하겠다고 발표했습니다. 처음 내는 돈을 확 줄인 것이 핵심입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">두 모델 모두 집값을 한 번에 다 내지 않고 나눠서 내는 방식이라, 목돈이 부족한 무주택자를 겨냥했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>하나씩 자세히 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">지분적립형, 25%만 내고 입주</h2>
+<p data-ke-size="size16">지분적립형은 처음에 <b>분양가의 25%만 내고</b> 입주합니다. 나머지 지분은 <b>4년마다 15%씩, 5번</b>에 걸쳐 사들여 20년 뒤 집 전체를 갖게 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">아직 사지 않은 지분에는 임대료를 냅니다. 첫 공급은 <b>12월 경기 고양창릉 S-2BL</b> 1,057세대 가운데 284세대입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 실제 분양가는 단지마다 다릅니다. 모집공고의 분양가와 임대료를 꼭 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이익공유형Ⅱ는 조금 다릅니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">이익공유형Ⅱ, 분양가 30%로 시작</h2>
+<p data-ke-size="size16">이익공유형Ⅱ는 <b>분양가의 30%만 내 돈</b>으로 내고, 나머지 70%(한도 5억 원)는 주택도시기금에서 낮은 금리로 빌리는 방식입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">나중에 집을 팔거나 대출을 갚을 때 차익을 기금과 나눕니다. 나눔형을 손본 모델이지만 아직 법적 근거가 없어 <b>공공주택 특별법령 개정 뒤</b> 시행됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>청약하려면 무엇을 준비해야 할까요?</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">공공분양 청약 준비 순서</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@52b18dd6ae6f832e5cd42ab8df258ca8e2c520eb/tistory/upgrade/img/nw_flow.png" alt="공공분양 청약 준비 순서 무주택 청약통장 소득 자산" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">청약 준비 순서</span></p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>세대 전체가 무주택인지 확인</li>
+<li>청약통장 가입 기간과 납입 인정액 확인</li>
+<li>소득·자산 기준 확인(공고마다 다름)</li>
+<li>청약홈·LH 청약플러스에서 모집공고 확인</li>
+</ol>
+<p data-ke-size="size16">소득과 자산 기준은 공급 유형과 공고마다 달라 블로그 숫자보다 <b>모집공고 원문</b>을 보는 것이 가장 정확합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자금 계획도 미리 세워야 합니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">나눔형 대출과 자금 계획</h2>
+<p data-ke-size="size16">공공분양은 분양가가 싸도 계약금과 중도금, 잔금을 차례로 내야 합니다. 그래서 청약 전에 <b>내가 마련할 수 있는 돈</b>과 정책 대출을 함께 따져 보는 것이 순서입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">나눔형은 전용 정책 모기지를 쓸 수 있고, 일반형은 디딤돌대출 같은 일반 정책 대출을 씁니다. 새 모델인 이익공유형Ⅱ는 분양가 70%를 기금 융자로 받는 것이 아예 조건입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">대출 한도와 금리는 정부 발표와 금융 상황에 따라 자주 바뀝니다. 공고가 나오면 공고문에 적힌 대출 안내를 먼저 보고, 은행 상담으로 실제 한도를 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 당첨 뒤 자금이 부족해 계약을 포기하면 일정 기간 청약 제한을 받을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>청약 경쟁은 얼마나 치열할까요?</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">공공분양 경쟁률과 당첨 전략</h2>
+<p data-ke-size="size16">수도권 인기 지역 공공분양은 수십 대 일, 많게는 수백 대 일의 경쟁률을 보이기도 합니다. 시세보다 싸게 나오는 만큼 관심이 몰리기 때문입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">특별공급(신혼부부·생애최초·다자녀 등)은 일반공급보다 경쟁이 덜한 경우가 많습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">내가 해당하는 특별공급이 있는지 먼저 확인하고, 청약통장 납입 인정액을 꾸준히 채워 두는 것이 가장 확실한 준비입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">당첨 뒤에는 입주까지 몇 년이 걸리는 경우가 많습니다. 그사이 전세 계약 기간과 이사 시점을 맞춰 두면 주거 공백 없이 입주할 수 있습니다. 공고문의 입주 예정 시기를 꼭 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>어떤 유형이 나에게 맞을까요?</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">나에게 맞는 유형 고르기</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>초기 자금이 적고 오래 살 집: <b>나눔형·지분적립형</b></li>
+<li>집값 흐름을 보고 결정: <b>선택형</b></li>
+<li>차익을 온전히 갖고 싶음: <b>일반형</b></li>
+</ul>
+<p data-ke-size="size16">같은 지역이라도 유형마다 경쟁률이 크게 다릅니다. 관심 단지가 생기면 지난 공고의 경쟁률과 당첨 점수를 함께 살펴보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">뉴홈 공공분양 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 나눔형은 집을 마음대로 팔 수 없나요?</b><br />A. 의무거주기간 뒤 공공기관에 되파는 환매 방식입니다. 차익의 70%를 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 선택형은 꼭 분양받아야 하나요?</b><br />A. 아닙니다. 6년 임대 뒤 분양받을지 스스로 고릅니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 지분적립형은 언제 청약하나요?</b><br />A. 첫 공급은 12월 고양창릉 S-2BL 284세대입니다. LH 청약플러스 모집공고를 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 이익공유형Ⅱ는 지금 신청할 수 있나요?</b><br />A. 법령 개정이 필요해 아직 시행 전입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 어디서 공고를 보나요?</b><br />A. 청약홈, LH 청약플러스, 마이홈포털에서 볼 수 있습니다.</p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 뉴홈 공공분양 핵심 요약</h2>
+<div data-polished="1" style="background: #eff6ff; border-left: 5px solid #1d4ed8; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 나눔형 시세 70%·차익 70% 내 몫, 선택형 6년 임대 뒤 선택, 일반형 시세 80%.<br />② 2026년 새 모델: <b>지분적립형</b>(25%로 입주, 4년마다 15%) · <b>이익공유형Ⅱ</b>(30%로 시작).<br />③ 지분적립형 첫 공급은 <b>12월 고양창릉 284세대</b>, 조건은 모집공고 원문 확인.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 국토교통부 발표(2026-11-04, 정책브리핑), 비즈워치(2026-11-06), 마이홈포털 뉴홈 안내. 분양가·소득 기준·임대료는 단지별 모집공고에 따라 다르니 청약 전 원문을 확인하세요.</p>
