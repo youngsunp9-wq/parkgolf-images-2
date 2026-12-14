@@ -1,0 +1,148 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 14일</p>
+<p data-ke-size="size16"><b>군사용 드론은 오토바이만 한 작은 피스톤 엔진부터 제트 엔진, 램제트까지 쓰는 엔진에 따라 속도와 가격, 쓰임새가 완전히 달라집니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">7월에 쓴 글을 12월 기준으로 다듬었습니다. 엔진별 차이와 작은 엔진으로 멀리 나는 원리, 그리고 값싼 드론이 왜 전쟁의 계산법을 바꿨는지 쉽게 정리했습니다.</p>
+<h2 style="border-left: 6px solid #475569; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">드론 엔진 종류 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@76c02d72edadb7cbd6abfa39516d570da4f54458/tistory/upgrade/img/dn_eng.png" alt="드론 엔진 종류 피스톤 가스터빈 램제트 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">드론 엔진 3가지</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #475569; color: #ffffff; padding: 10px; border: 1px solid #475569;">엔진</th>
+<th style="background: #475569; color: #ffffff; padding: 10px; border: 1px solid #475569;">속도</th>
+<th style="background: #475569; color: #ffffff; padding: 10px; border: 1px solid #475569;">가격</th>
+<th style="background: #475569; color: #ffffff; padding: 10px; border: 1px solid #475569;">주로 쓰는 곳</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">소형 피스톤</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">느림</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">쌈</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">장거리 자폭 드론</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center; background: #f8fafc;">가스터빈</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center; background: #f8fafc;">빠름</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center; background: #f8fafc;">비쌈</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center; background: #f8fafc;">정찰·공격 무인기</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">램제트</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">매우 빠름</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">매우 비쌈</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">초고속 미사일</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">엔진 선택은 곧 전략 선택입니다. 많이 만들어 숫자로 밀어붙일지, 빠르고 정밀하게 한 번에 끝낼지가 엔진에서 갈립니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>가장 많이 쓰이는 소형 피스톤 엔진부터 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #475569; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">소형 피스톤 엔진, 오토바이 엔진의 변신</h2>
+<p data-ke-size="size16">이란의 <b>샤헤드-136</b> 같은 자폭 드론은 수백 cc 크기의 작은 가솔린 피스톤 엔진을 씁니다. 대표적으로 <b>MD-550</b> 엔진이 알려져 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">구조가 단순하고 부품을 구하기 쉬워 <b>값싸게 대량 생산</b>할 수 있습니다. 소리가 오토바이처럼 들려 우크라이나에서는 하늘의 오토바이라는 별명이 붙기도 했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>빠른 드론은 다른 엔진을 씁니다.</b></p>
+<h2 style="border-left: 6px solid #475569; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">가스터빈, 빠르지만 비싼 엔진</h2>
+<p data-ke-size="size16">터보제트·터보팬 같은 <b>가스터빈</b> 엔진은 시속 수백 km 이상으로 빠르게 날 수 있습니다. 미국의 MQ-9 리퍼, RQ-4 글로벌호크 같은 대형 무인기가 이 계열입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">대신 엔진 값이 비싸고 연료도 많이 먹습니다. 빠르게 침투하거나 높은 하늘에서 오래 정찰하는 임무에 주로 쓰입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>더 빠른 엔진도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #475569; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">램제트, 초고속 비행의 엔진</h2>
+<p data-ke-size="size16"><b>램제트</b>는 회전하는 압축기 없이, 아주 빠른 속도로 들어오는 공기를 그대로 압축해 연료를 태웁니다. 구조는 단순하지만 정지 상태에서는 스스로 출발할 수 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">그래서 로켓 부스터로 먼저 속도를 올린 뒤 램제트로 바꿔 날아갑니다. 주로 초고속 미사일에 쓰이고, 드론보다는 미사일 영역에 가깝습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>작은 엔진으로 어떻게 멀리 날까요?</b></p>
+<h2 style="border-left: 6px solid #475569; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">작은 엔진으로 수천 km를 나는 비결</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@3c5d1c49f4aa50e8dc1e205f3149e19baeb26cf4/tistory/upgrade/img/dn_far.png" alt="소형 엔진 드론 장거리 비행 원리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">장거리 비행의 비결</span></p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li><b>가벼운 기체</b>: 복합소재로 무게를 줄임</li>
+<li><b>넓은 삼각 날개</b>: 느린 속도에서도 양력이 큼</li>
+<li><b>저속 순항</b>: 시속 200km 안팎으로 연료를 아낌</li>
+<li><b>연료 탑재</b>: 동체 대부분을 연료와 탄두로 채움</li>
+</ul>
+<p data-ke-size="size16">보도에 따르면 이런 드론은 1천 km가 넘는 거리를 날 수 있습니다. 빠르지는 않지만 멀리, 오래 나는 데 맞춘 설계입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이 값싼 드론이 전쟁을 바꿨습니다.</b></p>
+<h2 style="border-left: 6px solid #475569; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">전쟁의 계산법을 바꾼 비대칭 무기</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@b06199fb6c4c8e3c82af1aee8c38d2931463992d/tistory/upgrade/img/dn_vs.png" alt="값싼 자폭 드론과 비싼 방어 미사일 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">공격과 방어의 비용 차이</span></p>
+<p data-ke-size="size16">값싼 드론 한 대를 막기 위해 훨씬 비싼 요격 미사일을 쏘아야 하는 상황이 생겼습니다. 공격하는 쪽은 적은 돈으로 상대에게 큰 비용을 치르게 할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">그래서 각국은 레이저, 전파 방해, 요격 드론처럼 <b>더 싼 방어 수단</b>을 찾는 데 힘을 쏟고 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>다른 나라들도 이 흐름을 따라가고 있습니다.</b></p>
+<h2 style="border-left: 6px solid #475569; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">미국·러시아의 저가 드론 경쟁</h2>
+<p data-ke-size="size16">러시아는 샤헤드 계열을 바탕으로 한 드론을 대량 생산하는 것으로 알려졌고, 미국도 비슷한 개념의 저가 장거리 드론을 공개했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이제는 비싸고 정교한 무기 몇 대보다 <b>값싸고 많은 무기</b>가 중요해졌다는 평가가 나옵니다. 각국 국방 예산에서도 드론 비중이 커지는 추세입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>드론은 섬 방어 전략에도 쓰입니다.</b></p>
+<h2 style="border-left: 6px solid #475569; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">대만해협과 고슴도치 전략</h2>
+<p data-ke-size="size16">대만은 바다를 건너오는 상륙 함대를 막기 위해 많은 수의 드론과 정밀 미사일로 침공 비용을 높이는 <b>고슴도치 전략</b>을 내세워 왔습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">드론만으로 전쟁이 끝나지는 않습니다. 결국 이를 운용할 사람과 지키려는 의지, 동맹의 지원이 함께 갖춰져야 한다는 분석이 많습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>전기 모터 드론도 함께 알아보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #475569; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">엔진 대신 전기 모터를 쓰는 드론</h2>
+<p data-ke-size="size16">전선에서 많이 보이는 소형 드론은 엔진이 아니라 <b>배터리와 전기 모터</b>로 납니다. 조용하고 정밀하게 움직일 수 있지만 배터리 한계 때문에 비행 거리와 시간이 짧습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이런 드론은 정찰이나 근거리 공격에 쓰이고, 수백 km를 날아가야 하는 장거리 임무는 여전히 연료 엔진이 맡습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">그래서 드론 전쟁은 짧은 거리의 전기 드론과 먼 거리의 엔진 드론이 함께 쓰이는 구조입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">배터리 기술이 좋아질수록 전기 드론의 활동 범위도 넓어질 것으로 보입니다. 배터리와 모터는 한국 기업이 강한 분야라 관심을 받는 이유이기도 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">최근에는 광섬유 케이블로 조종해 전파 방해를 피하는 드론도 등장했습니다. 이처럼 공격과 방어 기술이 서로를 따라잡으며 빠르게 바뀌는 것이 드론 전쟁의 특징입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">농업용·택배용 민간 드론도 같은 배터리와 모터 기술을 씁니다. 군사 기술과 민간 산업이 함께 발전하는 분야입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>드론을 막는 기술도 빠르게 발전하고 있습니다.</b></p>
+<h2 style="border-left: 6px solid #475569; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">대드론 방어 기술</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li><b>전파 방해</b>: 드론과 조종자 사이 신호를 끊음</li>
+<li><b>레이저</b>: 한 번 쏘는 비용이 매우 낮음</li>
+<li><b>요격 드론</b>: 드론으로 드론을 잡음</li>
+<li><b>기관포·대공포</b>: 가까운 거리에서 격추</li>
+</ul>
+<p data-ke-size="size16">값싼 드론이 많아질수록 한 발에 수억 원이 드는 미사일만으로는 버티기 어렵습니다. 그래서 각국은 한 번 쓰는 비용이 적은 방어 수단을 늘리는 쪽으로 움직이고 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">한국도 북한의 소형 무인기 침투를 겪은 뒤 대드론 방어 체계를 늘리고 있습니다. 공항과 발전소 같은 주요 시설을 지키는 민간 대드론 시장도 함께 커지는 추세입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">결국 드론 전쟁은 더 싸게 공격하는 쪽과 더 싸게 막는 쪽의 비용 싸움이라고 할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>한국 산업에는 어떤 의미가 있을까요?</b></p>
+<h2 style="border-left: 6px solid #475569; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">드론 산업, 한국에 주는 의미</h2>
+<p data-ke-size="size16">한국은 반도체, 배터리, 통신 기술을 갖춰 드론 부품과 체계 개발에 강점이 있습니다. 군과 방산 기업도 소형 드론과 대드론 방어 체계 개발을 늘리고 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">투자 관점에서는 테마성 급등보다 실제 수주와 매출로 이어지는지를 살펴보는 것이 중요합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #475569; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">드론 엔진 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 자폭 드론 엔진은 어디서 만드나요?</b><br />A. 구조가 단순한 소형 피스톤 엔진이라 여러 나라에서 복제나 자체 생산이 이뤄지는 것으로 알려져 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 드론이 있으면 전투기는 필요 없나요?</b><br />A. 아닙니다. 드론은 기존 무기를 보완하는 수단이며 전투기·방공망과 함께 운용됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 램제트 드론도 있나요?</b><br />A. 램제트는 주로 초고속 미사일에 쓰입니다. 일반 드론에는 피스톤이나 가스터빈 엔진이 더 많이 쓰입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 값싼 드론은 어떻게 막나요?</b><br />A. 요격 미사일 외에 전파 방해, 레이저, 요격 드론 등 비용이 적게 드는 방법이 연구되고 있습니다.</p>
+<h2 style="border-left: 6px solid #475569; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 드론 엔진 핵심 요약</h2>
+<div data-polished="1" style="background: #f8fafc; border-left: 5px solid #475569; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 드론 엔진은 <b>소형 피스톤·가스터빈·램제트</b>로 나뉘고 속도와 가격이 다릅니다.<br />② 작은 엔진 드론은 가벼운 기체와 넓은 날개, 저속 순항으로 <b>멀리</b> 납니다.<br />③ 값싼 드론이 비싼 방어를 부르는 <b>비대칭 구조</b>가 전쟁의 계산법을 바꿨습니다.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 공개된 군사 자료와 국내외 언론 보도 종합. 무기 성능 수치는 공식 발표가 아닌 보도 기준이며 기종과 개량형에 따라 다를 수 있습니다.</p>
