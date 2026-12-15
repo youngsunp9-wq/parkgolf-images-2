@@ -1,0 +1,233 @@
+<div data-polished="1" style="font-size: 18px; line-height: 1.85; color: #222;">
+
+<div style="background: #f1f5ff; border-left: 6px solid #2f5bea; padding: 16px 18px; margin: 0 0 20px; border-radius: 8px;">
+<b>이 글 핵심 3줄</b><br>
+· CES 2027은 차, 집, 몸이라는 생활 공간에 AI를 넣는 경쟁이 핵심입니다<br>
+· 현대모비스는 신기술 27종과 로봇 손을, LG전자는 차량용 혁신상 3개를 들고 갑니다<br>
+· 헬스케어는 첫 CES 헬스 허브가 생기고, 한국 헬스케어 기업도 110곳 넘게 참가합니다
+</div>
+
+<p>__THUMB__</p>
+
+<p>CES라고 하면 TV와 스마트폰을 먼저 떠올리는 분이 많습니다. 그런데 요즘 CES 전시장에서 가장 넓은 자리를 차지하는 것은 자동차이고, 가장 빠르게 커지는 분야는 건강관리입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>내년 1월 라스베이거스에서 열리는 CES 2027도 마찬가지입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p>이번 글에서는 모빌리티, 스마트홈, 헬스케어 세 무대에서 무엇이 나오는지, 한국 기업은 무엇을 준비했는지 차례로 정리해 보겠습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>먼저 세 분야를 왜 한데 묶어 보는지부터 짚어 보겠습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 5대 트렌드, 생활 공간으로 들어온 AI</h2>
+<p style="text-align: center;"><img src="https://raw.githubusercontent.com/youngsunp9-wq/parkgolf-images-2/013a0e3473b645a562e43f2b3a2c8fe23e673475/sunnyonul/img2/t09_trends.png" alt="CES 2027 5대 트렌드 피지컬 AI AI 홈 모빌리티 디지털 헬스" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">CES 2027 5대 트렌드 · 자료: 삼정KPMG · 파인더스 경제인사이트 작성</span></p>
+
+
+<p>삼정KPMG는 12월 7일 펴낸 CES 2027 프리뷰 보고서에서 올해 5대 트렌드로 다섯 가지를 꼽았습니다.</p>
+
+<ul>
+<li><b>피지컬 AI</b>: 로봇과 기계를 직접 움직이는 AI</li>
+<li><b>AI 홈</b>: 조리, 청소, 냉난방을 알아서 처리하는 집</li>
+<li><b>모빌리티</b>: 소프트웨어 중심 자동차와 로보택시</li>
+<li><b>디지털 헬스</b>: 센서와 AI로 하는 맞춤 건강관리</li>
+<li><b>XR</b>: 확장현실 기기와 콘텐츠</li>
+</ul>
+
+<p>이 가운데 모빌리티, AI 홈, 디지털 헬스는 각각 <b>차, 집, 몸</b>이라는 생활 공간에 AI를 넣는 이야기입니다. 그래서 한 기업이 세 분야를 함께 보여주는 경우도 많습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>세 무대 가운데 규모가 가장 큰 곳은 자동차 전시관입니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 모빌리티, 웨스트홀에서 무엇이 나오나</h2>
+
+<p>자동차 기술 전시는 라스베이거스 컨벤션센터(LVCC) 웨스트홀에 모입니다. 기조연설 무대에도 자율주행 회사 웨이모와 완성차 그룹 스텔란티스 대표가 오릅니다.</p>
+
+<table style="width: 100%; border-collapse: collapse; font-size: 16px; margin: 12px 0 20px;">
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>소프트웨어 중심 차</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">스마트폰처럼 업데이트로 기능이 바뀌는 자동차</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>로보택시</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">운전자 없이 손님을 태우는 자율주행 택시</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>차 안의 AI</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">대화형 비서, 앞 유리 디스플레이 같은 실내 경험</td></tr>
+</tbody>
+</table>
+
+<p>CES 자동차 전시의 특징은 완성차보다 <b>부품사와 소프트웨어 회사</b>가 주인공인 경우가 많다는 점입니다. 차 한 대를 보여주기보다 그 안에 들어갈 기술을 파는 자리이기 때문입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그 부품사 무대에서 한국 기업 중 가장 크게 나서는 곳이 있습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">현대모비스 CES 2027, 신기술 27종과 로봇 손</h2>
+<p style="text-align: center;"><img src="https://raw.githubusercontent.com/youngsunp9-wq/parkgolf-images-2/42a63afd64d660438b983795ce59813ecc74c399/sunnyonul/img2/t09_mobis.png" alt="현대모비스 CES 2027 전시 모빌리티 로보틱스" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">현대모비스 CES 2027 전시 구성 · 자료: 현대모비스 · 파인더스 경제인사이트 작성</span></p>
+
+
+<p>현대모비스는 12월 3일 CES 2027 참가 계획을 밝혔습니다. 웨스트홀에 전시장과 고객사 미팅룸을 따로 꾸립니다.</p>
+
+<ul>
+<li><b>모빌리티 공간</b>: 차세대 통합 칵핏 M.VICS 8.0, 셀투팩 배터리, 11kW 통합충전제어장치, AI 통합 소프트웨어</li>
+<li><b>로보틱스 공간</b>: 휴머노이드 아틀라스용 구동 장치에 이어 물건을 쥐는 로봇 손(핸드 그리퍼)</li>
+<li><b>혁신상</b>: 3건, 그중 스스로 자리를 옮기는 'M-Moving 디스플레이'가 최고혁신상</li>
+</ul>
+
+<p>눈길이 가는 부분은 방향입니다. 자동차 부품사가 <b>로봇 부품까지 사업을 넓히겠다</b>는 뜻을 전시로 보여주는 셈입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>같은 자동차 무대에 LG전자도 상을 들고 갑니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">LG전자 차량 혁신상 3개, 기아는 발표 대기</h2>
+
+<p>LG전자는 12월 10일 차량용 기술로 CES 2027 혁신상 3개를 받았다고 발표했습니다.</p>
+
+<ul>
+<li><b>스마트 텔레매틱스 2개</b>: 소프트웨어로 성능을 조절하는 안테나로 차량 통신 품질을 높이는 기술</li>
+<li><b>와이드 호버 HUD 1개</b>: 앞 유리 위에 넓게 정보를 띄우는 헤드업 디스플레이</li>
+</ul>
+
+<p>LG 계열사인 LG이노텍의 차량 조명 모듈과 LG디스플레이의 로봇 얼굴 디스플레이도 따로 혁신상을 받았습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>기아는 참가 기업으로 언급되고 있지만, 12월 중순까지 구체적인 전시 내용은 공식 발표되지 않았습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p>기아가 CES 2024에서 목적기반차량(PBV) 전략을 처음 공개했던 만큼 이번 발표 내용에도 관심이 쏠립니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이제 차에서 내려 집 안으로 들어가 보겠습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 스마트홈, 삼성 19개 혁신상의 의미</h2>
+
+<p>삼정KPMG는 AI 홈을 '가전을 넘어 집 전체의 생활 방식을 바꾸는 흐름'으로 설명했습니다. 사람이 손을 대는 일을 줄여 주는 가전이 늘어난다는 뜻입니다.</p>
+
+<table style="width: 100%; border-collapse: collapse; font-size: 16px; margin: 12px 0 20px;">
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>삼성전자</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">CES 2027 혁신상 19개, AI 가전 기반 AI 홈 소개 예정(보도)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>LG전자</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">AI 카메라 오븐 등 가전 혁신상, LVCC 센트럴홀 부스</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff;"><b>중국 업체</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">드리미 등 로봇청소기·스마트홈 업체도 센트럴홀 참가</td></tr>
+</tbody>
+</table>
+
+<p>스마트홈은 한국 가전과 중국 가전이 <b>가장 직접 맞붙는 자리</b>입니다. 기기 성능만큼이나, 여러 기기를 하나로 묶어 생활을 편하게 만드는 연결 서비스가 승부처로 꼽힙니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>올해 CES에서 가장 크게 판을 키운 분야는 따로 있습니다. 바로 건강입니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">첫 CES 헬스 허브, 무엇이 달라지나</h2>
+
+<p>CES 주최 측인 미국소비자기술협회(CTA)는 11월 12일 헬스 분야 계획을 발표했습니다. 가장 큰 변화는 <b>처음 생기는 CES 헬스 허브</b>입니다.</p>
+
+<ul>
+<li><b>장소</b>: 베네치안 엑스포, 의료기기 기업 애보트 후원</li>
+<li><b>규모</b>: 헬스 전시사 115곳 이상, 세션 19개 이상</li>
+<li><b>혁신상</b>: 디지털헬스 부문 33개</li>
+<li><b>새 기준</b>: 웨어러블 기기의 성능과 신뢰도에 대한 표준을 행사에서 발표 예정</li>
+</ul>
+
+<p>스마트워치나 반지형 기기로 잰 건강 수치를 얼마나 믿을 수 있는지에 대한 기준이 생긴다는 점은 소비자에게도 의미가 있습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그럼 이 무대에 한국 헬스케어 기업은 얼마나 나갈까요?</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">한국 헬스케어 기업 110곳, 눈에 띄는 기술</h2>
+
+<p>CES 2027에 참가하는 국내 헬스케어 기업은 110곳이 넘는 것으로 전해졌습니다.</p>
+
+<ul>
+<li><b>세라젬</b>: 8개 제품으로 혁신상 9개, 4년 연속 수상</li>
+<li><b>뉴브리즈</b>: 냄새에 대한 반응과 혈류 변화로 인지 기능을 평가하는 기술로 최고혁신상</li>
+<li><b>원주 기업 8곳</b>: 웨어러블 심전도 기기, 재활용 확장현실 기기, 수면 솔루션 등</li>
+<li><b>불스아이 바이오디바이시스</b>: 로봇 손가락, 로봇 내시경, 휴대용 조직 진단기 출품 예정(보도)</li>
+</ul>
+
+<p>흐름을 한 줄로 정리하면 <b>'병원에서 재던 것을 집에서, 진단에서 예방으로'</b>입니다. 대부분이 아직 비상장 기업이라는 점도 함께 알아 두면 좋습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이런 소식은 주식시장에서도 관련주 이야기로 이어집니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 모빌리티·헬스케어 관련주, 이렇게 나눠 보면 쉽다</h2>
+
+<ul>
+<li><b>모빌리티</b>: 신기술 27종을 들고 가는 현대모비스, 참가가 거론되는 기아, 차량 혁신상 3개의 LG전자</li>
+<li><b>스마트홈</b>: 혁신상 19개 삼성전자, AI 가전 LG전자</li>
+<li><b>헬스케어</b>: 미국 의료 AI 기업 불스아이 지분을 가진 앱코</li>
+</ul>
+
+<p>종목별 최근 주가 흐름과 종가 표는 에셋파킹의 <a href="https://assetparking.tndlrs.com/2026/12/ces-2027-mobility-home-health-stocks.html" style="color: #2f5bea; font-weight: 700;">CES 2027 시리즈 10편</a>에 정리해 두었습니다.</p>
+
+<div style="background: #fff7ed; border-left: 6px solid #f97316; padding: 16px 18px; margin: 20px 0; border-radius: 8px;">
+⚠️ 이 글은 공개된 발표와 보도를 정리한 정보이며 특정 종목의 매수·매도를 권하지 않습니다. 헬스케어 수상 기업 대부분은 비상장이라 상장사와 직접 관계가 없을 수 있습니다. 투자 판단과 책임은 본인에게 있습니다.
+</div>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>관련주를 봤다면 꼭 같이 짚어야 할 위험도 있습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 관련주 투자 전 체크포인트</h2>
+
+<ol>
+<li><b>시장 전체가 불안합니다</b>: 12월 중순 국내 증시는 AI 투자 우려로 하루 5% 넘게 빠진 날이 있었습니다</li>
+<li><b>먼저 오른 종목은 매물이 나오기 쉽습니다</b>: 행사 전 기대감으로 오른 종목은 발표가 기대에 못 미치면 차익 매물이 나옵니다</li>
+<li><b>작은 종목은 더 크게 흔들립니다</b>: 거래가 적은 종목은 뉴스 하루에 크게 오르내릴 수 있습니다</li>
+<li><b>전시는 계약이 아닙니다</b>: 실제 수주나 매출로 이어졌는지는 전자공시(DART)와 실적으로 확인해야 합니다</li>
+</ol>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>개막까지 남은 일정도 정리해 두겠습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 일정, 개막까지 남은 3주</h2>
+<p style="text-align: center;"><img src="https://raw.githubusercontent.com/youngsunp9-wq/parkgolf-images-2/67c87ea8211d4c62b340dea2215f9e06702ae244/sunnyonul/img2/t09_week.png" alt="CES 2027 일정 미디어데이 헬스 허브 개막" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">CES 2027 주요 일정 · 자료: CTA, LG전자 · 파인더스 경제인사이트 작성</span></p>
+
+
+<ul>
+<li><b>1월 4일(현지)</b>: 미디어데이, 혁신상 추가 수상작 공개</li>
+<li><b>1월 5일(현지)</b>: LG 월드 프리미어, 웨이모 기조연설</li>
+<li><b>1월 6일(현지)</b>: 개막, 헬스 허브와 웨스트홀 자동차 전시 시작 (한국 시간 7일 새벽)</li>
+<li><b>1월 9일(현지)</b>: 폐막</li>
+</ul>
+
+<p>한국은 현지보다 17시간 빠르기 때문에, 주요 발표는 대부분 한국 시간 새벽이나 오전에 나옵니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>끝으로 자주 받는 질문을 모았습니다.</b></p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 모빌리티·헬스케어 자주 묻는 질문</h2>
+
+<p><b>Q. CES 2027 기간과 장소는요?</b><br>
+A. 현지 시각 2027년 1월 6일부터 9일까지 미국 라스베이거스 컨벤션센터(LVCC)와 베네치안 엑스포 등에서 열립니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p><b>Q. 자동차 전시는 어디서 보나요?</b><br>
+A. 주로 LVCC 웨스트홀입니다. 현대모비스도 웨스트홀에 전시장을 꾸립니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p><b>Q. 헬스케어 전시는 어디서 보나요?</b><br>
+A. 베네치안 엑스포에 처음 생기는 CES 헬스 허브가 중심입니다. 애보트가 후원하고 헬스 스테이지도 운영됩니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p><b>Q. 일반인도 관람할 수 있나요?</b><br>
+A. CES는 업계 관계자 전용 행사이고 만 18세 이상만 등록할 수 있습니다.</p>
+
+<h2 style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">📌 CES 2027 모빌리티·스마트홈·헬스케어 핵심 요약</h2>
+
+<div style="background: #f1f5ff; border-left: 6px solid #2f5bea; padding: 16px 18px; margin: 20px 0; border-radius: 8px;">
+· 5대 트렌드: 피지컬 AI, AI 홈, 모빌리티, 디지털 헬스, XR<br>
+· 현대모비스 신기술 27종과 로봇 손, 혁신상 3건<br>
+· LG전자 차량 혁신상 3개, 삼성전자 혁신상 19개<br>
+· 첫 CES 헬스 허브, 한국 헬스케어 기업 110곳 이상<br>
+· 관련주는 행사 전 기대감과 행사 뒤 차익 매물을 함께 볼 것
+</div>
+
+<p style="font-size: 14px; color: #777; margin-top: 30px;">※ CES 공식 자료와 CTA 발표, 2026년 12월 15일까지의 국내외 언론 보도 기준입니다. 전시 계획과 일정은 바뀔 수 있습니다.</p>
+
+</div>
