@@ -1,0 +1,169 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 17일</p>
+<p data-ke-size="size16"><b>카드포인트 통합조회 서비스가 나온 첫 주에만 약 778억 원어치 포인트가 현금으로 바뀌어 사람들 계좌로 들어갔습니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">여러 카드에 흩어진 포인트를 한 번에 보고 내 통장으로 받는 서비스입니다. 쓰지 않으면 사라지는 돈이니, 연말에 한 번 꼭 확인해 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="text-align: center; margin: 20px 0;"><a style="display: inline-block; background: #b45309; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://dustm.tndlrs.com/228">잠든 통장 잔고도 찾아보기</a></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">카드포인트 통합조회 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@1bb0c51ee78c4f0b08b8eba9853b00d69463a4fe/tistory/upgrade/img/cp_key.png" alt="카드포인트 통합조회 계좌입금 서비스 핵심 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">핵심 정리</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">항목</th>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">운영</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">여신금융협회</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">이용 방법</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">카드포인트 통합조회 앱·누리집(cardpoint.or.kr), 어카운트인포 앱</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">할 수 있는 일</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">여러 카드사 포인트 조회, 현금으로 계좌입금</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">비용</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">무료</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">카드를 여러 장 쓰면 포인트가 카드사마다 조금씩 쌓입니다. 이 서비스는 그 포인트를 한 화면에 모아 보여 주고, 원하는 만큼 현금으로 바꿔 줍니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2021년 1월 5일에 시작된 서비스라 이제는 카드사 앱을 하나하나 열어 볼 필요가 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>얼마나 많은 사람이 쓰고 있을까요?</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">첫 주에만 778억 원, 숨은 포인트</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@df2a419232e7274570229b0ebef39d0723be7306/tistory/upgrade/img/cp_first.png" alt="카드포인트 통합조회 출시 첫 주 조회 신청 건수" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">첫 주 실적</span></p>
+<p data-ke-size="size16">금융위원회에 따르면 서비스 첫 주(2021년 1월 5일~12일)에만 조회가 약 <b>613만 건</b>, 현금화 신청이 약 <b>681만 건</b>이었고 바뀐 금액은 약 <b>778억 원</b>이었습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">그만큼 많은 사람이 포인트가 있는 줄도 모르고 지냈다는 뜻입니다. 한 사람에게는 몇천 원이라도 모이면 장보기 한 번 값이 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">💡 포인트는 유효기간이 지나면 사라집니다. 기간은 카드사마다 다르니 화면에서 꼭 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그럼 어떻게 현금으로 받을까요?</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">카드포인트 현금화 방법</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@75e595604ebaebf692b181ca8da5f100015b0a16/tistory/upgrade/img/cp_flow.png" alt="카드포인트 계좌입금 신청 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">현금화 순서</span></p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>카드포인트 통합조회 <b>앱이나 누리집</b>, 또는 어카운트인포 앱 접속</li>
+<li>휴대폰 등으로 <b>본인 인증</b></li>
+<li>카드사별 포인트와 <b>현금화할 수 있는 포인트</b> 확인</li>
+<li><b>계좌입금</b>을 눌러 은행과 계좌번호 입력</li>
+</ol>
+<p data-ke-size="size16">신청이 끝나면 포인트가 현금으로 바뀌어 입력한 계좌로 들어옵니다. 들어오는 날짜는 카드사마다 다릅니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">여러 카드사 포인트를 한 번에 골라 신청할 수 있어 카드사마다 따로 전화할 필요가 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청할 수 있는 시간이 정해져 있습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">이용 시간과 신청 횟수</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">구분</th>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">포인트 조회</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">하루 종일 가능</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">계좌입금 신청</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">새벽 0시 30분 ~ 밤 11시 30분</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">점검 시간</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">밤 11시 30분 ~ 다음 날 0시 30분</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">신청 횟수</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">카드사별 하루 1번</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">계좌입금은 <b>카드사마다 하루에 한 번</b>만 신청할 수 있습니다. 같은 카드사 포인트를 나눠서 여러 번 받을 수 없으니 한 번에 신청하는 것이 좋습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">밤늦은 시간에는 점검 때문에 신청이 안 될 수 있으니 낮 시간에 여유 있게 해 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">포인트 조회는 언제든 할 수 있으니, 먼저 조회만 해 보고 받을 금액과 계좌를 정한 뒤 낮에 다시 들어와 신청하는 방법도 좋습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">급하게 하다 보면 계좌번호를 잘못 넣는 실수가 생기기 쉽습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>현금으로 못 바꾸는 포인트도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">현금으로 못 바꾸는 포인트</h2>
+<p data-ke-size="size16">모든 포인트가 현금이 되지는 않습니다. 화면에는 <b>현금화할 수 있는 포인트</b>가 따로 표시되니 그 숫자를 보면 됩니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>제휴 가맹점에서만 쓰는 포인트</li>
+<li>항공 마일리지처럼 다른 곳으로 옮기는 포인트</li>
+<li>카드사가 따로 정한 제외 포인트</li>
+</ul>
+<p data-ke-size="size16">현금으로 못 바꾸는 포인트는 카드사 앱에서 결제할 때 쓰거나 다른 혜택으로 바꾸는 방법을 찾아보세요. 각 카드사 고객센터에 물으면 쓸 수 있는 곳을 알려 줍니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>소멸 예정 포인트부터 챙기세요.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">소멸 예정 포인트부터 챙기기</h2>
+<p data-ke-size="size16">조회 화면에서 곧 사라질 <b>소멸 예정 포인트</b>를 따로 볼 수 있습니다. 이 포인트부터 먼저 현금으로 받는 것이 이득입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">한 번 사라진 포인트는 원칙적으로 되살릴 수 없습니다. 연말이나 카드를 정리할 때 한 번씩 확인하는 습관을 들이면 손해를 막을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">📌 안 쓰는 카드를 해지하기 전에도 포인트부터 먼저 받아 두세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">포인트가 적다고 그냥 두면 해마다 조금씩 사라집니다. 몇백 원이라도 모아서 받아 두면 다음 달 통신비나 장보기에 보탤 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청 전에 꼭 확인할 점이 있습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">카드포인트 신청할 때 주의할 점</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>신청하면 <b>취소나 정정이 어렵습니다</b></li>
+<li>입금 계좌는 <b>본인 명의</b>인지 다시 확인</li>
+<li>카드사마다 입금되는 날짜가 다름</li>
+<li>문자나 전화로 포인트 현금화를 권하면 사기 의심</li>
+</ul>
+<p data-ke-size="size16">카드사나 협회는 문자로 링크를 보내 포인트를 바꿔 주겠다고 하지 않습니다. 이런 연락을 받으면 누르지 말고 직접 앱이나 누리집으로 들어가세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">헷갈리는 점은 여신금융협회 고객센터(02-2011-0700)나 각 카드사 고객센터에 물어보면 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>체크카드나 외국인도 쓸 수 있을까요?</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">누가 이용할 수 있나</h2>
+<p data-ke-size="size16">카드포인트 통합조회는 <b>내국인과 외국인 모두</b> 이용할 수 있습니다. 어카운트인포 앱으로 이용하려면 그 서비스의 이용 기준을 따릅니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">체크카드로 쌓인 포인트도 카드사에서 적립한 것이라면 조회 대상에 들어갈 수 있습니다. 정확한 대상은 조회 결과 화면에서 확인하는 것이 가장 확실합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">부모님 카드포인트를 자녀가 대신 받을 수는 없습니다. 본인 인증이 필요하니 부모님 휴대폰으로 함께 신청해 드리세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>통장 정리도 함께 하면 좋습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">통장 정리와 함께 하면 좋은 일</h2>
+<p data-ke-size="size16">포인트를 받을 통장을 고르는 김에 안 쓰는 통장도 정리해 보세요. 금융결제원 <b>어카운트인포</b>에서는 1년 넘게 거래 없는 50만 원 이하 계좌를 바로 해지하고 잔고를 옮길 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">포인트, 잠든 통장, 숨은 보험금까지 한 번씩 확인하면 생각보다 많은 돈을 찾을 수 있습니다. 새해를 맞기 전 가계 정리로 해 볼 만합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">안 쓰는 카드가 많다면 포인트를 다 받은 뒤 해지를 생각해 보세요. 카드가 줄면 연회비 부담도 줄고, 분실이나 도용 걱정도 덜 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">해지 전에는 그 카드에 걸린 자동결제가 있는지 꼭 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">카드포인트 통합조회 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 수수료가 드나요?</b><br />A. 무료 서비스입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 같은 날 여러 번 신청할 수 있나요?</b><br />A. 카드사별로 하루에 한 번만 신청할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 신청하면 바로 들어오나요?</b><br />A. 카드사마다 입금 처리 기간이 다릅니다. 신청 화면의 안내를 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 사라진 포인트는 되찾을 수 있나요?</b><br />A. 원칙적으로 소멸된 포인트는 되살리기 어렵습니다. 소멸 예정 포인트를 미리 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 어디에 물어보면 되나요?</b><br />A. 여신금융협회 고객센터(02-2011-0700)나 각 카드사 고객센터에 문의하면 됩니다.</p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 카드포인트 통합조회 핵심 요약</h2>
+<div data-polished="1" style="background: #fffbeb; border-left: 5px solid #b45309; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 여신금융협회 서비스로 <b>모든 카드사 포인트</b>를 한 번에 조회, 무료.<br />② 현금화할 수 있는 포인트는 <b>내 계좌로 입금</b>, 카드사별 하루 1번.<br />③ 계좌입금은 <b>새벽 0시 30분~밤 11시 30분</b>, 소멸 예정 포인트부터 받기.</p>
+</div>
+<p style="text-align: center; margin: 24px 0;"><a style="display: inline-block; background: #b45309; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://www.cardpoint.or.kr">카드포인트 통합조회 바로가기</a></p>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 금융위원회 카드포인트 통합조회·계좌이체 서비스 보도자료(2021년 1월), 여신금융협회 카드포인트 통합조회 안내. 현금화 대상과 입금 기간은 카드사마다 다르니 신청 화면과 카드사 고객센터에서 확인하세요.</p>
