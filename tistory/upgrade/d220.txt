@@ -1,0 +1,174 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 17일</p>
+<p data-ke-size="size16"><b>소득이 기준 중위소득 65% 이하인 한부모가족은 자녀 1명당 매달 23만 원의 아동양육비를 받고, 2026년부터 추가 양육비와 학용품비가 10만 원으로 올랐습니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">손주를 키우는 조부모 가정(조손가족)도 같은 기준으로 받을 수 있습니다. 성평등가족부 2026년 안내를 기준으로, 9월 글의 바뀐 금액을 바로잡아 쉽게 정리했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="text-align: center; margin: 20px 0;"><a style="display: inline-block; background: #7c3aed; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://dustm.tndlrs.com/287">다함께돌봄센터 이용 방법도 보기</a></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">한부모가족 지원 2026 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@2249564636a84e1a88c8b5edf10f3bde22eb8370/tistory/upgrade/img/hb_amt.png" alt="한부모가족 아동양육비 2026 지원 금액 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">지원 금액</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">지원</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">대상</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">금액</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">아동양육비</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">18세 미만 자녀 (고3은 22세 미만)</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">월 23만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">추가 아동양육비</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">조손·35세 이상 미혼 한부모의 5세 이하 자녀 등</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">월 10만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">학용품비</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">초·중·고 자녀</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">연 10만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">생활보조금</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">한부모가족복지시설 입소 가구</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">월 10만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">모두 기준 중위소득 65% 이하 가구가 대상입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">아동양육비는 자녀 수만큼 받습니다. 자녀가 둘이면 한 달 46만 원, 셋이면 69만 원입니다. 신청해서 결정되면 매달 정해진 날 통장으로 들어옵니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>누가 받을 수 있을까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">지원 대상, 한부모와 조손가족</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>이혼, 사별, 미혼 등으로 혼자 자녀를 키우는 부 또는 모</li>
+<li>18세 미만 자녀를 키우는 경우(고3 재학 중이면 22세 미만까지)</li>
+<li>부모가 키울 수 없는 손자녀를 키우는 조부모(조손가족)</li>
+</ul>
+<p data-ke-size="size16">배우자가 오래 연락이 끊겼거나 장애 등으로 일할 수 없는 경우도 한부모가족으로 인정될 수 있습니다. 내 경우가 해당하는지는 주민센터에서 상담받아 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">조부모가 손주를 키우는 경우 나이가 많아도 받을 수 있어 50~60대 조부모 가정이 꼭 확인해야 하는 제도입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>소득 기준은 얼마일까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">소득 기준, 기준 중위소득 65%</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@621feec1115b8ec2284b5d9e09b2363c7d280a45/tistory/upgrade/img/hb_inc.png" alt="한부모가족 지원 소득 기준 2026 가구원수별" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">가구별 소득 기준</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">가구원 수</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">2026년 소득 기준(월)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">2인</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">2,729,540원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">3인</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">3,483,373원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">4인</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">4,221,580원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">소득인정액은 월급만이 아니라 재산을 소득으로 바꾼 금액까지 합친 것입니다. 복지로 모의계산으로 미리 확인해 볼 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">재산에는 집, 자동차, 예금 등이 들어갑니다. 월급이 적어도 재산이 많으면 소득인정액이 높게 나올 수 있으니 복지로 모의계산으로 먼저 확인해 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>추가로 받는 돈도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">추가 아동양육비 월 10만 원</h2>
+<p data-ke-size="size16">2026년 1월부터 추가 아동양육비가 <b>월 10만 원</b>으로 올랐습니다. 9월 글에 적었던 월 5만 원대는 예전 기준입니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>조손가족과 35세 이상 미혼 한부모의 <b>5세 이하</b> 자녀</li>
+<li>25~34세 <b>청년 한부모</b>의 18세 미만 자녀</li>
+</ul>
+<p data-ke-size="size16">기본 아동양육비 23만 원에 더해 받으니, 해당하면 한 달 33만 원이 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>학교 다니는 자녀가 있다면 더 챙길 것이 있습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">학용품비 연 10만 원</h2>
+<p data-ke-size="size16">초등학생, 중학생, 고등학생 자녀 1명당 <b>한 해 10만 원</b>의 학용품비를 받습니다. 2026년부터 9만 원대에서 10만 원으로 올랐습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">다만 기초생활수급 가구가 교육급여를 받고 있다면 학용품비는 따로 받지 않습니다. 둘 중 하나만 받는다고 기억하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">한부모가족복지시설에 들어가 사는 가구는 <b>월 10만 원</b>의 생활보조금도 받을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>함께 받을 수 있는 지원도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">한부모가족이 함께 받을 수 있는 지원</h2>
+<p data-ke-size="size16">아동양육비 외에도 한부모가족이 함께 챙길 수 있는 지원이 있습니다. 소득 기준에 따라 받을 수 있는 것이 다르니 주민센터에서 한꺼번에 상담받는 것이 좋습니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>한부모가족증명서로 받는 각종 감면과 우대</li>
+<li>공공임대주택 입주 우선순위</li>
+<li>양육비 이행 지원과 양육비 선지급</li>
+<li>자녀 교육비와 방과후 돌봄 우선 이용</li>
+</ul>
+<p data-ke-size="size16">기초생활수급 가구라면 생계급여 등과 함께 받을 수 있는 항목과 겹치는 항목이 있습니다. 예를 들어 교육급여를 받으면 학용품비는 따로 받지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">지원은 신청한 달부터 받는 것이 원칙이라 늦게 신청하면 지난달 몫을 받지 못할 수 있습니다. 해당된다고 생각되면 바로 신청하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>부모 나이가 어리면 더 많이 받습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">청소년 한부모는 월 37만~40만 원</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">자녀 나이</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">월 아동양육비</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">0~1세</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">40만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">2세 이상</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">37만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">부 또는 모가 <b>만 24세 이하</b>인 청소년 한부모는 소득 기준 65% 이하일 때 더 많은 양육비를 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">만 25세가 되면 일반 한부모 기준으로 바뀌니 갱신할 때 금액이 달라지는지 확인하세요. 청년 한부모(25~34세)는 위의 추가 양육비 10만 원을 받을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">아동양육비와 추가 아동양육비, 학용품비는 따로 신청하는 것이 아니라 한부모가족 지원을 신청하면 조건에 맞는 항목이 함께 결정됩니다. 결정 통지서에서 받는 항목을 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청은 어떻게 할까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">한부모가족 지원 신청 방법</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@6fe6919c67962352762dcf7ffdf5bfe578de9821/tistory/upgrade/img/hb_flow.png" alt="한부모가족 지원 신청 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">신청 순서</span></p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>주소지 <b>행정복지센터(주민센터)</b> 방문 또는 <b>복지로</b> 온라인 신청</li>
+<li>시·군·구청에서 소득과 재산 조사</li>
+<li>지원 결정 뒤 매달 통장으로 지급</li>
+</ol>
+<p data-ke-size="size16">신청서, 소득·재산 서류, 금융정보 제공 동의서가 필요합니다. 연중 언제든 신청할 수 있고, 처리에는 보통 몇 주가 걸립니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>궁금한 점은 전화로도 물어볼 수 있습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">도움받을 수 있는 곳</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>가족상담전화 <b>1577-4206</b></li>
+<li>주소지 행정복지센터 복지 담당</li>
+<li>양육비를 못 받고 있다면 양육비이행관리원 상담</li>
+</ul>
+<p data-ke-size="size16">헤어진 배우자에게 양육비를 받지 못하고 있다면 나라가 먼저 일부를 지급하는 양육비 선지급 제도도 있습니다. 한부모 지원과 함께 상담받아 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">지자체에 따라 한부모 가정에 따로 주는 지원도 있으니 주민센터에서 함께 물어보는 것이 좋습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">갑작스러운 이혼이나 사별로 생계가 막막하다면 긴급복지지원 제도로 생계비를 먼저 받을 수 있는지도 주민센터에 함께 물어보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">한부모가족 지원 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 소득 기준을 조금 넘으면 못 받나요?</b><br />A. 원칙적으로 기준 중위소득 65%를 넘으면 대상이 아닙니다. 계산이 복잡하니 복지로 모의계산이나 주민센터에서 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 조부모가 손주를 키워도 되나요?</b><br />A. 네. 조손가족도 같은 기준으로 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 추가 아동양육비는 누구나 받나요?</b><br />A. 아닙니다. 조손·35세 이상 미혼 한부모의 5세 이하 자녀, 25~34세 청년 한부모 자녀가 대상입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 어디서 신청하나요?</b><br />A. 주소지 행정복지센터나 복지로에서 연중 신청할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 지원은 언제부터 받나요?</b><br />A. 신청한 달부터 받는 것이 원칙이라 해당되면 바로 신청하는 것이 좋습니다.</p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 한부모가족 지원 핵심 요약</h2>
+<div data-polished="1" style="background: #f5f3ff; border-left: 5px solid #7c3aed; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 기준 중위소득 <b>65% 이하</b> 한부모·조손가족, 자녀 1명당 <b>월 23만 원</b>.<br />② 2026년부터 추가 양육비 <b>월 10만 원</b>, 학용품비 <b>연 10만 원</b>.<br />③ 청소년 한부모는 월 37만~40만 원, 신청은 <b>주민센터·복지로</b>.</p>
+</div>
+<p style="text-align: center; margin: 24px 0;"><a style="display: inline-block; background: #7c3aed; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://www.bokjiro.go.kr">복지로 바로가기</a></p>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 성평등가족부 한부모가족 자녀양육 지원·청소년부모 아동양육비 지원 안내(2026년 1월 지급기준), 2026년 기준 중위소득. 개인별 지원 여부는 주민센터나 가족상담전화(1577-4206)에서 확인하세요.</p>
