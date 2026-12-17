@@ -1,0 +1,157 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 17일</p>
+<p data-ke-size="size16"><b>1년 넘게 쓰지 않은 잔고 50만 원 이하 통장은 어카운트인포에서 집에 앉아 바로 해지하고 남은 돈을 쓰는 통장으로 옮길 수 있습니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">어카운트인포는 금융결제원이 운영하는 계좌정보통합관리서비스입니다. 이사와 이직으로 통장이 여러 개 생겼다면, 잊고 지낸 돈이 남아 있는지 이번 기회에 한 번 확인해 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="text-align: center; margin: 20px 0;"><a style="display: inline-block; background: #0369a1; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://dustm.tndlrs.com/227">흩어진 카드포인트도 현금으로 받기</a></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">어카운트인포 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@b4a6edf9db997b2a9fe03b3f3641f94e94ce3540/tistory/upgrade/img/ai_key.png" alt="어카운트인포 계좌 조회와 비활동성 계좌 정리 핵심" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">핵심 정리</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #0369a1; color: #ffffff; padding: 10px; border: 1px solid #0369a1;">항목</th>
+<th style="background: #0369a1; color: #ffffff; padding: 10px; border: 1px solid #0369a1;">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center;">운영</td><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center;">금융결제원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center; background: #f0f9ff;">이용 방법</td><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center; background: #f0f9ff;">어카운트인포 앱 또는 누리집(payinfo.or.kr)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center;">할 수 있는 일</td><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center;">내 계좌 조회, 잠든 계좌 해지·잔고 이전</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center; background: #f0f9ff;">비용</td><td style="padding: 10px; border: 1px solid #bae6fd; text-align: center; background: #f0f9ff;">무료</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">은행과 증권사 등 여러 금융회사에 흩어진 내 명의 계좌를 한 화면에서 봅니다. 금융회사마다 따로 앱을 깔거나 전화할 필요가 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">계좌 목록과 함께 잔고, 마지막 거래 날짜가 나와서 어떤 통장을 정리하면 될지 한눈에 알 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그럼 어떤 계좌를 바로 정리할 수 있을까요?</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">잠든 계좌, 비활동성 계좌란</h2>
+<p data-ke-size="size16">마지막으로 돈을 넣거나 뺀 날부터 <b>1년 넘게 거래가 없는 계좌</b>를 비활동성 계좌라고 부릅니다. 잊고 있던 월급 통장이나 예전 적금 통장이 여기에 많이 해당합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">정기예금은 조금 다릅니다. 마지막 거래일이 아니라 <b>만기일부터 1년</b>이 지나야 비활동성 계좌로 봅니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">💡 은행이 먼저 알려 주는 경우가 드물어 내가 직접 찾아보는 것이 가장 확실합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">쓰지 않는 통장을 그대로 두면 잔고를 잊어버리기 쉽고, 명의 도용 같은 금융사기에 쓰일 위험도 생깁니다. 정리해 두는 것만으로도 안전해집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>금액에 따라 처리 방법이 달라집니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">50만 원 기준, 바로 정리되는 계좌</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@72371cc44bdd22b78f2c97bd908da4a2f7c16801/tistory/upgrade/img/ai_vs.png" alt="어카운트인포 50만원 이하 초과 계좌 처리 방법 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">50만 원 기준 비교</span></p>
+<p data-ke-size="size16">1년 넘게 거래가 없고 잔고가 <b>50만 원 이하</b>인 계좌는 어카운트인포에서 바로 <b>해지하거나 잔고를 다른 내 계좌로 옮길 수</b> 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이 50만 원 기준은 2017년 3월에 30만 원에서 늘어난 것입니다. 잔고가 50만 원을 넘으면 해당 금융회사의 창구나 앱에서 본인 확인을 거쳐 처리합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">조회는 금액과 상관없이 모두 할 수 있으니, 큰돈이 든 통장이 보이면 어느 은행인지 확인한 뒤 그 은행에 문의하면 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>실제로 어떻게 하는지 순서대로 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">어카운트인포 이용 방법</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@a7940cfec95657fb94109c536b67dac21047ade3/tistory/upgrade/img/ai_flow.png" alt="어카운트인포 잠든 계좌 정리 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">정리 순서</span></p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>스마트폰에서 <b>어카운트인포</b> 앱을 설치하거나 누리집 접속</li>
+<li>휴대폰이나 인증서로 <b>본인 인증</b></li>
+<li>내 계좌 전체 목록 확인</li>
+<li>비활동성 계좌를 골라 <b>해지 또는 잔고 이전</b> 신청</li>
+</ol>
+<p data-ke-size="size16">잔고를 옮길 계좌는 지금 쓰는 본인 명의 통장으로 고르면 됩니다. 신청을 마치면 잔고가 그 통장으로 들어오고 옛 계좌는 정리됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">휴대폰 화면이 작아 어렵다면 자녀와 함께 해 보세요. 한 번만 해 보면 다음부터는 혼자서도 금방 할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>계좌 말고 더 볼 수 있는 것도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">계좌 말고도 볼 수 있는 것</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>내 이름으로 된 <b>카드 목록</b></li>
+<li>여러 카드사의 <b>카드포인트</b> 통합 조회</li>
+<li>통신비·보험료 같은 <b>자동이체</b> 내역</li>
+<li>명의 도용이 걱정될 때 쓰는 <b>일괄 지급정지</b></li>
+</ul>
+<p data-ke-size="size16">카드포인트는 2021년 1월부터 어카운트인포 앱에서도 한 번에 조회하고 계좌로 받을 수 있게 됐습니다. 계좌를 정리하는 김에 포인트도 함께 확인해 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">안 쓰는 통장을 해지하기 전에 그 통장에 걸린 자동이체가 없는지 먼저 확인해야 요금이 밀리는 일이 생기지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>누가 이용할 수 있을까요?</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">이용 대상, 2026년 12월 바뀌는 점</h2>
+<p data-ke-size="size16">지금까지는 <b>만 19세 이상 내국인</b>만 쓸 수 있었습니다. 2026년 11월 보도에 따르면 금융결제원은 이용 나이를 <b>만 14세 이상</b>으로 낮추고 12월 시행을 목표로 하고 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">다만 만 14세에서 18세까지는 계좌와 카드 조회만 할 수 있고, <b>잔고 이전과 해지는 여전히 만 19세 이상</b>만 가능합니다. 만 19세 이상 외국인도 이용 대상에 들어갈 예정입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 12월 17일 현재 정확한 시행 날짜는 확인되지 않았습니다. 손자녀 계좌를 함께 보려면 시행 소식을 먼저 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>정리할 때 조심할 점도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">잠든 계좌 정리할 때 주의할 점</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>해지 전에 <b>자동이체</b>가 걸려 있는지 확인</li>
+<li>적금·예금은 만기 전 해지하면 이자가 줄 수 있음</li>
+<li>잔고 이전은 <b>본인 명의 계좌</b>로만 가능</li>
+<li>모르는 계좌가 보이면 바로 해당 은행에 문의</li>
+</ul>
+<p data-ke-size="size16">내가 만든 기억이 없는 계좌가 목록에 있다면 명의 도용일 수 있습니다. 바로 해당 금융회사나 금융결제원 고객센터(1577-5500)에 문의하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">정리는 한 번에 다 하지 않아도 됩니다. 잔고가 있는 계좌부터 옮기고, 남은 빈 계좌는 천천히 해지해도 늦지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>은행 말고 다른 곳에 잠든 돈도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">휴면예금, 다른 곳에 잠든 돈 찾기</h2>
+<p data-ke-size="size16">오래 방치돼 은행이 서민금융진흥원으로 넘긴 <b>휴면예금</b>은 어카운트인포와 다른 곳에서 찾습니다. 서민금융진흥원의 휴면예금 찾아줌 서비스를 함께 써 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">보험금은 생명보험협회·손해보험협회의 내 보험 찾아줌에서 확인합니다. 계좌, 카드포인트, 보험금까지 한 번씩 보면 잊고 있던 돈을 꽤 찾을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">연말은 이런 숨은 돈을 정리하기 좋은 때입니다. 새해 가계부를 쓰기 전에 통장 수부터 줄여 두면 관리가 훨씬 쉬워집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">어카운트인포 이렇게 활용하세요</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>1년에 한 번, 연말에 계좌 목록 점검</li>
+<li>잔고 있는 잠든 계좌는 쓰는 통장으로 모으기</li>
+<li>자동이체는 쓰는 통장 하나로 정리</li>
+<li>모르는 계좌는 바로 신고</li>
+</ul>
+<p data-ke-size="size16">통장이 적을수록 돈 관리가 쉬워집니다. 생활비 통장, 저축 통장처럼 쓰임새별로 두세 개만 남겨 두면 가족에게 알려 주기도 편합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">부모님 계좌를 자녀가 대신 정리할 수는 없습니다. 본인 인증이 필요한 서비스라 부모님 휴대폰으로 함께 진행해야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>마지막으로 많이 묻는 질문입니다.</b></p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">어카운트인포 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 어카운트인포는 돈이 드나요?</b><br />A. 무료입니다. 앱이나 누리집에서 본인 인증만 하면 쓸 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 50만 원이 넘는 계좌도 해지되나요?</b><br />A. 어카운트인포에서는 조회만 됩니다. 해지와 잔고 이전은 해당 금융회사 창구나 앱에서 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 정기예금도 비활동성 계좌가 되나요?</b><br />A. 만기일부터 1년이 지나면 비활동성 계좌로 봅니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 중고생 손자녀도 쓸 수 있나요?</b><br />A. 만 14세 이상으로 넓히는 개편이 12월 시행 목표로 추진 중입니다. 조회만 되고 잔고 이전·해지는 만 19세 이상입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 모르는 계좌가 나오면 어떻게 하나요?</b><br />A. 명의 도용일 수 있으니 해당 금융회사나 금융결제원(1577-5500)에 바로 문의하세요.</p>
+<h2 style="border-left: 6px solid #0369a1; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 어카운트인포 핵심 요약</h2>
+<div data-polished="1" style="background: #f0f9ff; border-left: 5px solid #0369a1; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 금융결제원 어카운트인포에서 내 명의 계좌를 <b>한 번에 조회</b>, 무료.<br />② <b>1년 넘게 거래 없고 50만 원 이하</b>인 계좌는 바로 해지·잔고 이전.<br />③ 이용 나이 <b>만 14세 이상</b>으로 넓히는 개편 12월 시행 목표(이전·해지는 만 19세 이상).</p>
+</div>
+<p style="text-align: center; margin: 24px 0;"><a style="display: inline-block; background: #0369a1; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://www.payinfo.or.kr">어카운트인포 바로가기</a></p>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 금융위원회 계좌정보통합관리서비스 보도자료(비활동성 계좌 50만 원 기준), 금융결제원 어카운트인포 안내, 이용 연령 하향 보도(2026년 11월). 시행 날짜와 세부 기준은 금융결제원 고객센터(1577-5500)에서 확인하세요.</p>
