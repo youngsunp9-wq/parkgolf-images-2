@@ -1,0 +1,183 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 17일</p>
+<p data-ke-size="size16"><b>2026년 기준 육아휴직급여는 처음 3개월 동안 월 최대 250만 원, 출산전후휴가급여는 월 최대 220만 원입니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">자녀나 며느리, 사위가 출산을 앞두고 있다면 꼭 알려 주세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">8월 글에서 틀렸던 금액(출산휴가 상한 200만 원, 6+6 첫 달 200만 원)을 바로잡고 2026년 12월 기준으로 쉽게 정리했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="text-align: center; margin: 20px 0;"><a style="display: inline-block; background: #be185d; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://dustm.tndlrs.com/310">육아기 근로시간 단축 급여도 보기</a></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">출산·육아 급여 2026 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@86012d0ccaa3be5188d42938f4bc547020c3d478/tistory/upgrade/img/mb_key.png" alt="출산휴가 육아휴직급여 2026 금액 핵심 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">핵심 정리</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">급여</th>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">기간</th>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">월 상한(2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">출산전후휴가급여</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">90일 (쌍둥이 이상 120일)</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">220만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">배우자 출산휴가급여</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">20일</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">20일 168만 4,210원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">육아휴직급여</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">1년 (조건 충족 시 1년 6개월)</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">250만 원 → 200만 원 → 160만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">세 가지 모두 고용보험에서 주는 돈이라 고용보험 가입 기간이 <b>180일 이상</b>이어야 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">자영업자나 프리랜서처럼 고용보험에 가입하지 않은 분은 이 급여 대신 출산급여 같은 다른 지원을 알아봐야 합니다. 예술인과 노무제공자는 별도 기준으로 출산전후급여를 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>출산휴가급여부터 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">출산전후휴가급여, 월 최대 220만 원</h2>
+<p data-ke-size="size16">출산한 엄마는 <b>90일</b>(쌍둥이 이상 120일)의 출산전후휴가를 쓰고 통상임금 100%를 받습니다. 2026년 정부 지원 상한은 월 <b>220만 원</b>으로 210만 원에서 올랐습니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>중소기업(우선지원대상기업): 90일 모두 정부 지원</li>
+<li>대기업: 처음 60일은 회사, 마지막 30일은 정부 지원</li>
+<li>상한보다 월급이 많으면 회사가 차액을 줄 수 있음</li>
+</ul>
+<p data-ke-size="size16">원래 글에 적었던 상한 200만 원은 예전 기준입니다. 2027년 상한은 고용노동부가 고시 개정을 예고한 상태라 확정되면 다시 알려 드리겠습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">출산전후휴가는 출산 뒤에 45일(쌍둥이 이상 60일) 이상이 남도록 나눠야 합니다. 출산 전에 너무 많이 쓰면 출산 뒤 쉬는 기간이 줄어드니 의사와 상의해 정하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>아빠가 받는 급여도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">배우자 출산휴가급여, 20일</h2>
+<p data-ke-size="size16">남편은 <b>20일</b>의 배우자 출산휴가를 쓰고, 중소기업 직원은 20일 급여를 나라가 지원합니다. 20일 기준 정부 지원 상한은 <b>1,684,210원</b>입니다(고용24 안내 인용 보도).</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">3번 나눠 최대 4번에 걸쳐 쓸 수 있고, 모두 출산일부터 120일 안에 써야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">대기업 직원은 회사가 20일 급여를 모두 줍니다. 휴가는 회사 규모와 관계없이 쓸 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>가장 큰 돈은 육아휴직급여입니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">육아휴직급여, 처음 3개월 월 250만 원</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@688f30b2b915e08369107f7e1e1982c34c5fbc4e/tistory/upgrade/img/mb_cap.png" alt="육아휴직급여 개월별 월 상한액" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">개월별 상한액</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">기간</th>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">지급률</th>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">월 상한</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">1~3개월</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">통상임금 100%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">250만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">4~6개월</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">통상임금 100%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">200만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">7개월부터</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">통상임금 80%</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">160만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">자녀가 <b>만 8세 이하</b>(초등학교 2학년 이하)이면 엄마, 아빠 각각 1년씩 쓸 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">육아휴직은 엄마와 아빠가 각각 쓸 수 있는 권리라 둘 다 쓰면 가족 전체 휴직 기간이 길어집니다. 아이 한 명당 쓰는 것이라 둘째가 태어나면 다시 쓸 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>2025년부터 달라진 점도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">사후지급금 폐지, 휴직 중 전액</h2>
+<p data-ke-size="size16">예전에는 육아휴직급여의 25%를 떼어 두었다가 복직 뒤 6개월을 일해야 줬습니다. 2025년부터 이 <b>사후지급금</b>이 없어져 휴직 중에 전액을 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">또 부모가 각각 3개월 이상 육아휴직을 쓰면 한 사람당 기간이 <b>1년에서 1년 6개월</b>로 늘어납니다. 한부모나 중증 장애아 부모도 1년 6개월까지 쓸 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">휴직 기간이 길어진 만큼 가계 계획을 세우기가 한결 쉬워졌습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>엄마 아빠가 함께 쓰면 더 받습니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">6+6 부모 함께 육아휴직, 최대 450만 원</h2>
+<p data-ke-size="size16">자녀 생후 18개월 안에 부모가 모두 육아휴직을 쓰면 첫 6개월은 통상임금 100%를 더 높은 상한으로 받습니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">개월차</th>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">부모 각각 월 상한</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">1~2개월</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">250만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">3개월</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">300만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">4개월</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">350만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">5개월</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">400만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">6개월</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">450만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">원래 글에 첫 달 200만 원이라고 적었던 부분은 <b>250만 원</b>이 맞습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>짧게 쓰는 육아휴직도 새로 생겼습니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">단기 육아휴직, 1~2주만 쓰기</h2>
+<p data-ke-size="size16">2026년 하반기부터 아이가 아프거나 방학, 휴원으로 돌봄이 급할 때 <b>1년에 한 번, 1~2주</b>만 짧게 쓰는 단기 육아휴직이 생겼습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">시행일은 보도마다 8월과 9월로 엇갈려, 쓰기 전에 회사 인사팀이나 고용센터에 조건을 확인하는 것이 좋습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">💡 단기 육아휴직도 육아휴직급여 기준으로 일한 날 수만큼 계산해 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>급여를 계산하는 기준도 알아 두세요.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">통상임금, 급여 계산의 기준</h2>
+<p data-ke-size="size16">출산휴가급여와 육아휴직급여는 모두 <b>통상임금</b>을 기준으로 계산합니다. 통상임금은 기본급과 매달 정해진 금액으로 받는 수당을 합친 것입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">성과급이나 실적에 따라 달라지는 수당은 빠질 수 있어 실제 받는 월급보다 적을 수 있습니다. 회사 인사팀에 내 통상임금을 물어보면 받을 금액을 미리 알 수 있습니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">통상임금(월)</th>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">육아휴직 1~3개월</th>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">4~6개월</th>
+<th style="background: #be185d; color: #ffffff; padding: 10px; border: 1px solid #be185d;">7개월부터</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">200만 원</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">200만 원</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">200만 원</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center;">160만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">300만 원</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">250만 원</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">200만 원</td><td style="padding: 10px; border: 1px solid #fbcfe8; text-align: center; background: #fdf2f8;">160만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">월급이 상한보다 많으면 상한까지만 받습니다. 고용24 모의계산에 통상임금을 넣어 보면 개월별 금액이 바로 나옵니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청은 어떻게 할까요?</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신청 방법과 기한</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@94120aed883c677bda9e0c6a8dcc111f75ba0806/tistory/upgrade/img/mb_flow.png" alt="출산휴가 육아휴직급여 신청 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">신청 순서</span></p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>회사에 휴가·휴직 신청</li>
+<li>출산휴가와 육아휴직을 <b>한 번에 통합 신청</b>할 수 있음</li>
+<li><b>고용24</b>에서 급여 신청</li>
+<li>심사 뒤 통장으로 지급</li>
+</ol>
+<p data-ke-size="size16">급여는 휴가·휴직이 끝난 뒤 <b>12개월 안</b>에 신청해야 합니다. 기한을 넘기면 받을 수 없으니 미루지 마세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">단기 육아휴직을 쓰면 남은 육아휴직 기간이 어떻게 계산되는지 회사 인사팀이나 고용센터에 먼저 확인하고 쓰세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">출산휴가·육아휴직급여 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 육아휴직 중 다른 회사에 취직하면요?</b><br />A. 급여가 끊깁니다. 휴직 중 이직이나 다른 곳 취업은 지원 대상이 아닙니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 사후지급금이 정말 없어졌나요?</b><br />A. 네. 2025년부터 휴직 중에 전액을 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 2026년 출산휴가급여 상한은 얼마인가요?</b><br />A. 월 220만 원입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 신청 기한은 언제까지인가요?</b><br />A. 휴가·휴직이 끝난 뒤 12개월 안입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 월급이 상한보다 많으면 어떻게 되나요?</b><br />A. 상한까지만 받습니다. 출산휴가급여는 회사가 차액을 줄 수 있습니다.</p>
+<h2 style="border-left: 6px solid #be185d; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 출산휴가·육아휴직급여 핵심 요약</h2>
+<div data-polished="1" style="background: #fdf2f8; border-left: 5px solid #be185d; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 출산전후휴가급여 월 최대 <b>220만 원</b>, 배우자 출산휴가 <b>20일</b>.<br />② 육아휴직급여 <b>250만 원 → 200만 원 → 160만 원</b>, 사후지급 없이 전액.<br />③ 부모 함께 쓰면 6개월째 <b>최대 450만 원</b>, 신청은 고용24에서 12개월 안.</p>
+</div>
+<p style="text-align: center; margin: 24px 0;"><a style="display: inline-block; background: #be185d; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://www.work24.go.kr">고용24 바로가기</a></p>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 고용노동부 모성보호 급여 안내(출산전후휴가 급여 상한액 고시, 2026년 220만 원), 2025년 육아휴직급여 개편 발표, 배우자 출산휴가 지원 상한 보도, 단기 육아휴직 신설 보도(2026 하반기). 개인별 금액은 고용24나 고객상담센터(국번 없이 1350)에서 확인하세요.</p>
