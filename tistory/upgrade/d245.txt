@@ -1,0 +1,163 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 17일</p>
+<p data-ke-size="size16"><b>기부금은 1천만 원까지 15%, 넘는 부분은 30%를 세금에서 돌려받고, 고향사랑기부 10만 원은 사실상 전액을 돌려받습니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">연말에 기부를 계획하는 분이 많아 2026년 12월 기준으로 공제율, 한도, 이월공제까지 쉽게 정리했습니다. 고향사랑기부 한도처럼 바뀐 내용도 바로잡았습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="text-align: center; margin: 20px 0;"><a style="display: inline-block; background: #be123c; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://dustm.tndlrs.com/439">고향사랑기부 세액공제·답례품 보기</a></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">기부금 세액공제 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@bdead694ba9adcafcdb23cb5fa7ea9383a50d95b/tistory/upgrade/img/dn_key.png" alt="기부금 세액공제 공제율 한도 핵심 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">핵심 정리</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">기부 금액</th>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">공제율(지방세 포함)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">1천만 원 이하</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">15% (16.5%)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">1천만 원 초과분</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">30% (33%)</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">기부금 공제는 낸 세금에서 일정 비율을 돌려주는 방식입니다. 기부할수록 넘는 부분의 공제율이 높아지는 구조입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">기부금 영수증만 있으면 직장인은 연말정산, 자영업자는 5월 종합소득세 신고 때 공제받을 수 있습니다. 공제율은 지방소득세까지 합치면 1천만 원 이하 16.5%, 넘는 부분 33%가 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>예전에 있던 40% 공제는 어떻게 됐을까요?</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">고액 기부 40% 공제, 지금은</h2>
+<p data-ke-size="size16">3천만 원을 넘는 고액 기부에 40%를 적용하던 규정은 <b>2024년 기부분에 한해</b> 한시로 적용된 것으로 알려져 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2026년 기부분에 이 규정이 다시 적용되는지는 <b>확인되지 않았습니다.</b> 큰 금액을 기부할 계획이라면 국세청 상담센터에 먼저 물어보는 것이 안전합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">일반적인 기부라면 1천만 원 이하 15%, 넘는 부분 30% 두 가지만 기억하면 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>기부 종류마다 한도가 다릅니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">기부 종류별 공제 한도</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@ceb294615e8a9ff5095dfcc869e3c33ec69807cb/tistory/upgrade/img/dn_vs.png" alt="특례기부금 일반기부금 공제 한도 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">기부 종류별 한도</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">종류</th>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">예시</th>
+<th style="background: #be123c; color: #ffffff; padding: 10px; border: 1px solid #be123c;">한도(소득금액 기준)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">특례기부금</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">국가·지자체, 재난 성금</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">100%</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">일반기부금(종교 외)</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">사회복지법인, 공익단체</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center; background: #fff1f2;">30%</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">일반기부금(종교)</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">교회·절 등 종교단체</td><td style="padding: 10px; border: 1px solid #fecdd3; text-align: center;">10%</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">종교단체와 다른 단체에 함께 기부했다면 한도를 각각 따로 계산합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">종교단체 기부금이 있으면 한도 계산이 조금 복잡해집니다. 홈택스 연말정산 미리보기에 금액을 넣으면 한도와 이월 금액을 자동으로 계산해 주니 큰 금액을 기부했다면 꼭 확인해 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>고향사랑기부는 따로 계산합니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">고향사랑기부금은 따로</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>10만 원까지: 110분의 100 공제, 사실상 <b>전액</b> 돌려받음</li>
+<li>10만 원 넘는 부분: 2026년 기부분부터 20만 원까지 <b>40%</b>로 올랐다는 보도</li>
+<li>그 이상: 15%</li>
+<li>한 해 기부 한도: <b>2,000만 원</b>(2025년부터)</li>
+</ul>
+<p data-ke-size="size16">여기에 기부액의 30% 안에서 지역 특산품 같은 답례품도 받습니다. 원래 글에 적었던 연간 한도 500만 원은 예전 기준입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 내가 사는 지역(주민등록 주소지)에 기부하면 공제와 답례품을 받을 수 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>한도를 넘긴 기부금은 버려질까요?</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">한도 넘긴 기부금, 10년 이월공제</h2>
+<p data-ke-size="size16">한 해 한도를 넘어 공제받지 못한 기부금은 <b>최대 10년</b> 동안 다음 해로 넘겨 공제받을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">큰돈을 한 번에 기부했더라도 여러 해에 걸쳐 혜택을 모두 받을 수 있는 구조입니다. 이월된 금액은 연말정산 때 회사에 알려 주면 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">정치후원금은 따로 10만 원까지 110분의 100을 공제합니다. 기부금과 구분해서 챙기세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이월된 기부금은 다음 해에 먼저 공제하고 그해 기부금을 나중에 공제합니다. 회사에 연말정산 서류를 낼 때 지난해 원천징수영수증의 이월 금액을 함께 알려 주면 빠짐없이 반영됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>공제는 어떻게 받을까요?</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">기부금 공제 받는 방법</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@0d1720b7366c2270dac01610c93dc9fb6ab01547/tistory/upgrade/img/dn_flow.png" alt="기부금 세액공제 받는 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">공제 받는 순서</span></p>
+<p data-ke-size="size16">국세청에 영수증 내역을 내는 단체에 기부했다면 홈택스 <b>연말정산 간소화 자료</b>에 자동으로 나옵니다. 간소화 서비스는 보통 1월 중순에 열립니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">작은 단체나 교회 헌금처럼 간소화에 안 나오는 경우는 단체에서 <b>기부금 영수증</b>을 받아 회사에 내면 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>간소화 자료에서 확인하는 법도 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">연말정산에서 기부금 확인하는 법</h2>
+<p data-ke-size="size16">1월 중순 홈택스 연말정산 간소화 서비스가 열리면 <b>기부금</b> 항목에서 단체별 기부 금액을 볼 수 있습니다. 회사에 내기 전에 빠진 곳이 없는지 꼭 확인하세요.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>정기 후원 단체 금액이 맞는지 확인</li>
+<li>교회·절 헌금이 나오지 않으면 영수증 따로 받기</li>
+<li>고향사랑기부는 고향사랑e음 내역과 비교</li>
+<li>부양가족 기부금은 가족 동의 뒤 조회</li>
+</ul>
+<p data-ke-size="size16">간소화 자료에 안 보이는 기부금도 영수증만 있으면 공제받을 수 있습니다. 영수증에는 단체 고유번호와 기부 금액, 날짜가 적혀 있어야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>부양가족 기부금도 합칠 수 있습니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">부양가족 기부금도 공제</h2>
+<p data-ke-size="size16">배우자나 자녀, 부모님이 기부한 돈도 일정 조건을 채우면 내 연말정산에서 공제받을 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">나이 제한은 없고, 가족의 한 해 소득금액이 100만 원 이하(근로소득만 있으면 총급여 500만 원 이하)여야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예를 들어 소득이 없는 배우자가 교회에 낸 헌금이나 부모님이 낸 성금도 영수증이 있으면 합칠 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">다만 정치후원금과 고향사랑기부금은 기부한 본인만 공제받을 수 있으니 구분해서 챙기세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>기부 전에 확인할 점도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">기부 전에 확인할 것</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>기부할 단체가 국세청 등록 기부금 단체인지 확인</li>
+<li>종교 기부와 일반 기부는 한도가 다르니 나눠 계획</li>
+<li>부양가족(배우자·자녀)이 한 기부도 공제 가능한지 확인</li>
+<li>영수증은 1월 전에 미리 받아 두기</li>
+</ul>
+<p data-ke-size="size16">부양가족이 기부한 금액도 본인 공제로 합칠 수 있는 경우가 있습니다. 나이 제한은 없지만 소득 요건은 따져야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">12월 31일까지 낸 기부금이 올해 공제 대상입니다. 연말 기부를 생각하고 있다면 날짜를 꼭 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">기부금 세액공제 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 지금도 3천만 원 넘게 기부하면 40%인가요?</b><br />A. 2024년 기부분 한시 적용으로 알려져 있고, 2026년 적용 여부는 확인되지 않았습니다. 국세청에 먼저 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 종교 기부와 일반 기부 한도는 같나요?</b><br />A. 다릅니다. 종교단체는 소득금액의 10%, 일반 공익단체는 30%입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 한도를 넘긴 기부금은 사라지나요?</b><br />A. 아닙니다. 최대 10년 동안 이월해 공제받을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 고향사랑기부는 얼마까지 할 수 있나요?</b><br />A. 2025년부터 한 해 2,000만 원까지 할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 영수증을 못 받았으면 어떻게 하나요?</b><br />A. 기부한 단체에 요청해 기부금 영수증을 받아 회사에 내면 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 부모님이 낸 헌금도 공제되나요?</b><br />A. 부모님 한 해 소득금액이 100만 원 이하라면 영수증으로 내 연말정산에 합칠 수 있습니다.</p>
+<h2 style="border-left: 6px solid #be123c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 기부금 세액공제 핵심 요약</h2>
+<div data-polished="1" style="background: #fff1f2; border-left: 5px solid #be123c; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 1천만 원까지 <b>15%</b>, 넘는 부분 <b>30%</b> 공제.<br />② 고향사랑기부 <b>10만 원은 사실상 전액</b>, 한 해 2,000만 원까지.<br />③ 한도를 넘긴 기부금은 <b>10년 이월</b>, 12월 31일까지 낸 돈이 올해 공제.</p>
+</div>
+<p style="text-align: center; margin: 24px 0;"><a style="display: inline-block; background: #be123c; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://www.hometax.go.kr">국세청 홈택스 바로가기</a></p>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 국세청 연말정산 안내(기부금 세액공제), 소득세법, 고향사랑기부금에 관한 법률(2025년 연간 한도 2,000만 원), 2025년 세법개정 고향사랑기부금 공제율 상향 보도. 개인별 공제액은 국세청 상담센터(국번 없이 126)에서 확인하세요.</p>
