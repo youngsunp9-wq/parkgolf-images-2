@@ -1,0 +1,170 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 21일</p>
+<p data-ke-size="size16"><b>2026년 12월 기준 전월세 전환율 상한은 연 5.25%입니다. 전세 보증금 1억 원을 월세로 돌리면 월세는 최대 약 43만 7천 원까지만 올릴 수 있습니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">한국은행이 11월 26일 기준금리를 연 3.25%로 올리면서 이 상한도 함께 올라갔습니다. 9월에 쓴 서울 월세 글을 계산법 중심으로 다시 정리했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="text-align: center; margin: 20px 0;"><a style="display: inline-block; background: #b45309; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://dustm.tndlrs.com/293">월세 세액공제 받는 법도 보기</a></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">전월세 전환율 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@214a6c11dcc960c8009e0591f66ffa3f5100de67/tistory/upgrade/img/jw_key.png" alt="전월세 전환율 2026 상한 5.25% 핵심" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">핵심 정리</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">항목</th>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">법정 상한</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">기준금리 + 2%p (연 10%보다 낮은 쪽)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">현재 기준금리</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">연 3.25% (2026년 11월 26일)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">현재 상한</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">연 5.25%</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">적용</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">계약 중이거나 갱신할 때 보증금 일부를 월세로 바꿀 때</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">전월세 전환율은 전세 보증금을 월세로 바꿀 때 얼마로 바꿀지 정하는 비율입니다. 집주인이 마음대로 높게 정하지 못하도록 법으로 상한이 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>상한은 어떻게 정해질까요?</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">상한 5.25%, 이렇게 정해집니다</h2>
+<p data-ke-size="size16">주택임대차보호법 시행령은 전환율을 <b>연 10%</b>와 <b>한국은행 기준금리에 2%포인트를 더한 비율</b> 가운데 낮은 쪽을 넘지 못하게 정해 두었습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">한국은행은 10월까지 연 3.00%였던 기준금리를 11월 26일 <b>3.25%</b>로 올렸습니다. 그래서 상한은 5.00%에서 <b>5.25%</b>가 됐습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">💡 기준금리가 바뀌면 상한도 따라 바뀝니다. 계약하는 날 기준금리를 꼭 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>직접 계산해 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">계산법, 생각보다 간단합니다</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@899cf483336a81be2c4c8cbbf8d07cd039034833/tistory/upgrade/img/jw_flow.png" alt="전월세 전환 월세 계산 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">계산 순서</span></p>
+<p data-ke-size="size16"><b>(기존 전세금 - 새 보증금) × 전환율 ÷ 12</b> 를 하면 한 달 월세가 나옵니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예를 들어 전세 3억 원 집을 보증금 2억 원에 월세로 바꾸면 남는 1억 원에 5.25%를 곱해 525만 원, 이를 12로 나누면 <b>월 약 43만 7,500원</b>이 상한입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>금액별로 표로 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">보증금별 월세 상한표</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@5617b459b4b69debf91a7b63cfb2180cca858ef8/tistory/upgrade/img/jw_rent.png" alt="보증금 전환 금액별 월세 상한 5.25% 기준" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">금액별 월세 상한</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">월세로 바꾸는 금액</th>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">월세 상한 (5.25%)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">5천만 원</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">약 21만 9천 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">1억 원</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">약 43만 7천 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">1억 5천만 원</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">약 65만 6천 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">2억 원</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">약 87만 5천 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">집주인이 이보다 많은 월세를 요구한다면 계약서에 쓰기 전에 계산부터 다시 해 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그런데 모든 계약에 적용되지는 않습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">새 계약에는 적용되지 않습니다</h2>
+<p data-ke-size="size16">이 상한은 <b>살고 있는 집</b>에서 계약 기간 중이나 갱신할 때 보증금을 월세로 바꾸는 경우에 적용됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">다른 집으로 이사하며 새로 계약하는 경우에는 상한이 적용되지 않아 집주인과 협의한 금액으로 정해집니다. 그래서 같은 동네라도 새 계약 월세가 더 높게 나오는 경우가 많습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">갱신할 때는 계약갱신청구권을 쓰면 임대료 증액이 <b>5% 이내</b>로 묶입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>전세와 월세 중 무엇이 나은지도 따져 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">보증금 지키는 기본 수칙</h2>
+<p data-ke-size="size16">월세로 바꾸더라도 남아 있는 보증금은 소중한 재산입니다. 이사하는 날 바로 전입신고를 하고 계약서에 확정일자를 받아 두어야 나중에 돌려받을 권리가 생깁니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">계약 전에는 등기부등본을 떼어 집에 걸린 대출(근저당)이 얼마인지 확인하세요. 대출이 많은 집이라면 보증금을 낮추는 편이 안전합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">전세보증금 반환보증에 가입할 수 있는 집인지도 미리 알아 두면 좋습니다. 가입이 어려운 집이라면 그만큼 위험이 크다는 신호일 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>내 월세가 적정한지 확인하는 방법도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">전세와 월세, 무엇이 유리할까</h2>
+<p data-ke-size="size16">전세를 월세로 바꾸면 목돈 부담은 줄지만 매달 나가는 돈이 늘어납니다. 어느 쪽이 유리한지는 돌려받은 보증금을 어디에 쓰느냐에 따라 달라집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예를 들어 1억 원을 월세로 돌려 매달 약 43만 7천 원을 내면 1년에 약 525만 원입니다. 그 1억 원을 예금에 넣어 받는 이자가 이보다 적다면 전세를 유지하는 편이 유리합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">반대로 대출을 받아 전세금을 마련했다면 대출 이자와 월세를 비교해 봐야 합니다. 대출 금리가 전환율보다 높다면 월세가 오히려 나을 수도 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">월세는 세액공제로 일부를 돌려받을 수 있다는 점도 함께 계산에 넣으세요. 총급여 5,500만 원 이하라면 낸 월세의 17%를 돌려받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">어느 쪽이든 정답은 없으니 우리 집 형편에 맞춰 1년 기준으로 나가는 돈을 표로 적어 비교해 보는 것이 가장 확실합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">나이 드신 부모님이 집을 세놓는 입장이라면 반대로 계산하면 됩니다. 매달 들어오는 월세가 생활비에 도움이 되는지, 목돈을 갖고 있는 편이 나은지 함께 따져 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>내 월세가 적정한지 확인하는 방법도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">우리 동네 시세 확인하는 법</h2>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>국토교통부 실거래가 공개시스템 접속</li>
+<li>아파트·연립·단독 등 주택 유형 선택</li>
+<li>전월세 탭에서 같은 단지·같은 면적 거래 확인</li>
+<li>보증금과 월세를 함께 비교</li>
+</ol>
+<p data-ke-size="size16">최근 몇 달 거래를 보면 집주인이 부르는 가격이 적정한지 대략 알 수 있습니다. 공인중개사에게도 최근 거래 사례를 함께 물어보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>월세를 내고 있다면 돌려받을 돈도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">월세 세액공제로 돌려받기</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">총급여</th>
+<th style="background: #b45309; color: #ffffff; padding: 10px; border: 1px solid #b45309;">공제율</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">5,500만 원 이하</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center;">17%</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">5,500만~8,000만 원</td><td style="padding: 10px; border: 1px solid #fde68a; text-align: center; background: #fffbeb;">15%</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">무주택 세대주가 국민주택규모(85㎡) 이하 또는 기준시가 4억 원 이하 집에 살며 낸 월세는 연 <b>1,000만 원</b>까지 공제됩니다. 집 주소로 전입신고가 돼 있어야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">정부가 내놓은 한도 1,200만 원 상향안은 국회 최종 처리 결과를 확인하지 못했습니다. 지난 5년 동안 놓친 공제는 경정청구로 받을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>계약 전에 챙길 것을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">월세로 바꾸기 전 체크리스트</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>계약일 기준금리와 상한 5.25%로 직접 계산해 보기</li>
+<li>새 계약인지 갱신인지 확인</li>
+<li>확정일자와 전입신고로 남은 보증금 지키기</li>
+<li>월세 세액공제 받을 수 있는 집인지 확인</li>
+</ul>
+<p data-ke-size="size16">보증금을 줄이고 월세를 늘리면 목돈 부담은 줄지만 매달 나가는 돈이 늘어납니다. 생활비와 비교해 감당할 수 있는 수준인지 먼저 따져 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">전월세 전환율 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 지금 전월세 전환율 상한은 몇 %인가요?</b><br />A. 2026년 12월 기준 연 5.25%입니다(기준금리 3.25% + 2%p).</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 새로 이사 가는 집에도 적용되나요?</b><br />A. 아닙니다. 살고 있는 집의 계약 중이나 갱신 때만 적용됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 집주인이 상한보다 많이 달라고 하면요?</b><br />A. 법정 상한을 넘는 부분은 인정되지 않을 수 있습니다. 주택임대차분쟁조정위원회에 조정을 신청할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 월세 세액공제는 누가 받나요?</b><br />A. 총급여 8천만 원 이하 무주택 세대주 등 조건을 채운 사람입니다.</p>
+<h2 style="border-left: 6px solid #b45309; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 전월세 전환율 핵심 요약</h2>
+<div data-polished="1" style="background: #fffbeb; border-left: 5px solid #b45309; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 전환율 상한은 <b>기준금리 + 2%p</b>, 지금은 연 5.25%입니다.<br />② 1억 원을 월세로 바꾸면 <b>월 약 43만 7천 원</b>이 상한입니다.<br />③ 새 계약에는 적용되지 않고, <b>갱신·계약 중 전환</b>에만 적용됩니다.</p>
+</div>
+<p style="text-align: center; margin: 24px 0;"><a style="display: inline-block; background: #b45309; color: #ffffff; font-weight: bold; font-size: 17px; padding: 14px 26px; border-radius: 10px; text-decoration: none;" href="https://rt.molit.go.kr">실거래가 공개시스템 바로가기</a></p>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 주택임대차보호법 제7조의2·시행령 제9조, 한국은행 기준금리 결정(2026-11-26), 조세특례제한법 월세 세액공제. 개별 분쟁은 주택임대차분쟁조정위원회나 법률구조공단(132)에 상담하세요.</p>
