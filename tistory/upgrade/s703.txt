@@ -1,0 +1,153 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 21일</p>
+<p data-ke-size="size16"><b>타임(TIME)은 2026년 12월 10일 앤트로픽 CEO 다리오 아모데이를 2026년 올해의 인물로 발표했습니다. 2025년 "AI의 설계자들" 8인에 이어 2년 연속 AI가 주인공이 됐습니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">지난해 12월 2025년 선정 소식을 정리했던 글에 올해 발표를 더해 다시 썼습니다. 원글의 "98년 만에 처음으로 집단 선정"이라는 표현은 사실과 달라 바로잡았습니다.</p>
+<h2 style="border-left: 6px solid #b91c1c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">타임 올해의 인물 2026 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@12892223b648475ad0d37288450038485b6cee7b/tistory/upgrade/img/tm_key.png" alt="타임 올해의 인물 2025 2026 AI 핵심 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">핵심 정리</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #b91c1c; color: #ffffff; padding: 10px; border: 1px solid #b91c1c;">연도</th>
+<th style="background: #b91c1c; color: #ffffff; padding: 10px; border: 1px solid #b91c1c;">선정</th>
+<th style="background: #b91c1c; color: #ffffff; padding: 10px; border: 1px solid #b91c1c;">발표일</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">2026년</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">다리오 아모데이 (앤트로픽 CEO)</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">2026년 12월 10일</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">2025년</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">AI의 설계자들 (8인)</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">2025년 12월 11일</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">타임의 올해의 인물은 좋든 나쁘든 그해 세계에 가장 큰 영향을 준 사람이나 집단을 고르는 상입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>먼저 2026년 선정부터 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #b91c1c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2026년, 다리오 아모데이 선정 이유</h2>
+<p data-ke-size="size16">타임은 아모데이를 새로운 형태의 지능을 개척하고, 새 시대의 가능성과 위험을 공개적으로 이야기하며, 시대를 규정하는 경쟁을 이끈 인물로 평가했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">AP 보도에 따르면 샘 제이콥스 편집장은 독자 편지에서 올해 가장 중요한 뉴스가 거듭해서 AI의 급격한 발전, 그리고 아모데이와 연결돼 있었다는 취지로 설명했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">선정은 AI를 규제해야 한다는 목소리가 커지는 가운데 나왔습니다. 아모데이는 업계 전체에 같은 규칙이 적용된다면 개발 속도를 늦추는 것도 바람직하다는 입장으로 알려져 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>아모데이는 어떤 인물일까요?</b></p>
+<h2 style="border-left: 6px solid #b91c1c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">다리오 아모데이와 앤트로픽은</h2>
+<p data-ke-size="size16">다리오 아모데이는 오픈AI 연구 부문 부사장 출신으로, 2021년 동료들과 함께 AI 기업 <b>앤트로픽</b>을 세웠습니다. 대화형 AI <b>클로드(Claude)</b>를 만드는 회사입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">앤트로픽은 창업 때부터 AI 안전 연구를 앞세웠고, 강력한 AI가 가져올 위험을 줄이는 방법을 공개적으로 이야기해 왔습니다. 동시에 최첨단 모델 경쟁에서도 앞줄에 서 있는 회사입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">타임이 아모데이를 고른 것은 AI를 만드는 기업의 대표가 위험을 가장 크게 경고하는 사람이기도 하다는, 지금 AI 산업의 복잡한 모습을 상징한다는 평가가 나옵니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">아모데이는 그동안 강력한 AI가 질병 치료와 과학 연구를 크게 앞당길 수 있다고 보면서도, 안전장치 없이 경쟁만 빨라지는 것을 경계해야 한다는 글과 인터뷰를 여러 차례 내놓았습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">올해 선정은 그런 메시지가 기술 업계 밖의 정치와 사회 논의로까지 퍼졌다는 점을 반영한 것으로 볼 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">내년에는 AI 규제 법안 논의가 미국 의회에서 본격화될 것이라는 전망도 나옵니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>1년 전에는 8명이 함께 선정됐습니다.</b></p>
+<h2 style="border-left: 6px solid #b91c1c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2025년, AI의 설계자들 8인</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #b91c1c; color: #ffffff; padding: 10px; border: 1px solid #b91c1c;">이름</th>
+<th style="background: #b91c1c; color: #ffffff; padding: 10px; border: 1px solid #b91c1c;">소속(선정 당시)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">젠슨 황</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">엔비디아 CEO</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">샘 올트먼</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">오픈AI CEO</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">일론 머스크</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">테슬라·xAI CEO</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">마크 저커버그</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">메타 CEO</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">리사 수</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">AMD CEO</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">데미스 허사비스</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">구글 딥마인드 CEO</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">다리오 아모데이</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">앤트로픽 CEO</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">페이페이 리</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">월드랩스 CEO</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">2025년 표지는 1932년 사진 "마천루 위의 점심"을 본떠 철골 위에 앉은 8명을 그렸습니다. AI라는 새 시대의 기반을 짓는 사람들이라는 뜻을 담았습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>두 해의 선정은 어떻게 다를까요?</b></p>
+<h2 style="border-left: 6px solid #b91c1c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2025년과 2026년 선정 비교</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@875b339b18f3343d968e37db3fef0f4bfc5fc40a/tistory/upgrade/img/tm_vs.png" alt="타임 올해의 인물 2025 AI 설계자들과 2026 다리오 아모데이 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">두 해 비교</span></p>
+<p data-ke-size="size16">2025년이 AI 산업 전체를 만든 리더들을 한꺼번에 조명했다면, 2026년은 그 가운데 한 사람을 골랐습니다. 아모데이는 2025년 8인에도 포함됐던 인물입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">같은 사람이 집단 선정에 이어 단독으로 다시 이름을 올렸다는 점에서, AI 경쟁의 무게중심이 어디로 옮겨 갔는지 보여 준다는 해석이 나옵니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>원글의 잘못된 부분도 바로잡겠습니다.</b></p>
+<h2 style="border-left: 6px solid #b91c1c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">"98년 만에 첫 집단 선정"은 사실과 달라</h2>
+<p data-ke-size="size16">원글은 2025년 선정을 두고 1927년 이후 처음으로 집단이 뽑혔다고 썼지만, 타임은 이전에도 여러 번 집단을 선정했습니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>2006년: 당신(You), 인터넷에서 콘텐츠를 만드는 모든 사람</li>
+<li>2014년: 에볼라 대응에 나선 의료진과 사람들</li>
+<li>2017년: 침묵을 깬 사람들(성폭력 고발 운동)</li>
+</ul>
+<p data-ke-size="size16">따라서 2025년은 "AI를 만든 사람들을 집단으로 선정한 해"로 이해하는 것이 정확합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>최근 수상자 흐름도 함께 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #b91c1c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">최근 5년 타임 올해의 인물</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@bdb0e994319d6ab0b27b3159c9e861d3613392b5/tistory/upgrade/img/tm_time.png" alt="최근 5년 타임 올해의 인물 연표" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">최근 5년</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #b91c1c; color: #ffffff; padding: 10px; border: 1px solid #b91c1c;">연도</th>
+<th style="background: #b91c1c; color: #ffffff; padding: 10px; border: 1px solid #b91c1c;">올해의 인물</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">2022</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">볼로디미르 젤렌스키와 우크라이나의 정신</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">2023</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">테일러 스위프트</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">2024</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">도널드 트럼프</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">2025</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center; background: #fef2f2;">AI의 설계자들</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">2026</td><td style="padding: 10px; border: 1px solid #fecaca; text-align: center;">다리오 아모데이</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">일론 머스크는 2021년 단독으로 선정된 뒤 2025년 집단 선정에 다시 포함됐습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>AI가 2년 연속 주인공이 된 배경은 무엇일까요?</b></p>
+<h2 style="border-left: 6px solid #b91c1c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">AI가 2년 연속 주인공이 된 배경</h2>
+<p data-ke-size="size16">2025년 타임은 AI가 의료, 교육, 산업 전반에서 핵심 기술로 떠오르는 동시에 에너지 소비, 일자리, 허위정보, 권력 집중 같은 문제도 키웠다고 짚었습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2026년에는 AI 모델이 더 강력해지면서 보안과 규제 문제가 본격적인 정치 쟁점이 됐습니다. 그 한가운데에서 위험을 경고하면서도 경쟁을 이끈 인물로 아모데이가 꼽혔습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>우리에게는 어떤 의미가 있을까요?</b></p>
+<h2 style="border-left: 6px solid #b91c1c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">투자자와 직장인이 볼 포인트</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>AI 반도체·데이터센터 투자는 2026년에도 이어지는 흐름</li>
+<li>AI 규제와 안전 기준 논의가 기업 전략의 변수로 부상</li>
+<li>업무에 AI 도구를 쓰는 능력이 직무 경쟁력으로 연결</li>
+</ul>
+<p data-ke-size="size16">올해의 인물 선정이 곧바로 주가나 산업 전망을 바꾸지는 않습니다. 다만 한 해의 흐름을 정리하는 지표로 보고 관련 산업과 정책 변화를 꾸준히 살펴보는 것이 좋습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #b91c1c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">타임 올해의 인물 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 2026년 타임 올해의 인물은 누구인가요?</b><br />A. 앤트로픽 CEO 다리오 아모데이입니다. 2026년 12월 10일 발표됐습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 2025년에는 누가 선정됐나요?</b><br />A. 젠슨 황, 샘 올트먼 등 8명을 묶은 "AI의 설계자들"입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 집단이 선정된 것은 2025년이 처음인가요?</b><br />A. 아닙니다. 2006년 "당신", 2014년 에볼라 대응자, 2017년 침묵을 깬 사람들 등 전례가 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 올해의 인물은 좋은 의미의 상인가요?</b><br />A. 꼭 그렇지는 않습니다. 좋든 나쁘든 가장 큰 영향을 준 대상을 뽑습니다.</p>
+<h2 style="border-left: 6px solid #b91c1c; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 타임 올해의 인물 핵심 요약</h2>
+<div data-polished="1" style="background: #fef2f2; border-left: 5px solid #b91c1c; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 2026년 타임 올해의 인물은 <b>다리오 아모데이</b>(2026년 12월 10일 발표)입니다.<br />② 2025년 <b>AI의 설계자들</b> 8인에 이어 2년 연속 AI가 주인공이 됐습니다.<br />③ 집단 선정은 2006·2014·2017년에도 있어 <b>2025년이 처음은 아닙니다</b>.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: TIME 올해의 인물 발표(2025-12-11·2026-12-10), AP 보도(2026-12-10), TIME 역대 올해의 인물 목록. 이 글은 정보 제공용이며 특정 종목 투자를 권하지 않습니다.</p>
