@@ -1,0 +1,170 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 21일</p>
+<p data-ke-size="size16"><b>2026년 육아휴직급여는 첫 3개월 통상임금 100%, 월 최대 250만 원이고 4~6개월은 200만 원, 7개월부터는 80%에 월 최대 160만 원입니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">9월에 쓴 글을 12월 기준으로 다시 정리했습니다. 2025년 개편 내용이 그대로 이어지고 있어 금액 계산, 한부모 우대, 6+6 부모육아휴직제, 신청 기한까지 한 번에 담았습니다.</p>
+<h2 style="border-left: 6px solid #4338ca; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">육아휴직급여 2026 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@fc19141c8c586481c404ac214b0bdafcec4a9aeb/tistory/upgrade/img/yh_key.png" alt="육아휴직급여 2026 월 상한액 핵심 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">핵심 정리</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #4338ca; color: #ffffff; padding: 10px; border: 1px solid #4338ca;">기간</th>
+<th style="background: #4338ca; color: #ffffff; padding: 10px; border: 1px solid #4338ca;">지급률</th>
+<th style="background: #4338ca; color: #ffffff; padding: 10px; border: 1px solid #4338ca;">월 상한</th>
+<th style="background: #4338ca; color: #ffffff; padding: 10px; border: 1px solid #4338ca;">월 하한</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">1~3개월</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">통상임금 100%</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">250만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">70만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center; background: #eef2ff;">4~6개월</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center; background: #eef2ff;">통상임금 100%</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center; background: #eef2ff;">200만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center; background: #eef2ff;">70만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">7개월 이후</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">통상임금 80%</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">160만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">70만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">통상임금이 상한보다 적으면 통상임금만큼, 많으면 상한액까지만 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>누가 받을 수 있는지부터 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #4338ca; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">지원 대상과 조건</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>만 8세 이하 또는 초등학교 2학년 이하 자녀를 키우는 근로자</li>
+<li>30일 이상 육아휴직 사용</li>
+<li>휴직 시작 전 고용보험 가입 기간(피보험 단위기간) 180일 이상</li>
+</ul>
+<p data-ke-size="size16">엄마와 아빠가 같은 자녀로 각각 쓸 수 있고, 동시에 써도 됩니다. 육아휴직 기간은 1인 1년이 기본이며 부모가 각각 3개월 이상 쓰는 등 요건을 채우면 1년 6개월까지 늘어납니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>가장 큰 변화는 지급 방식입니다.</b></p>
+<h2 style="border-left: 6px solid #4338ca; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">사후지급금 폐지, 매달 전액</h2>
+<p data-ke-size="size16">예전에는 급여의 25%를 떼어 두었다가 복직 후 6개월을 근무해야 줬습니다. 이 <b>사후지급금 제도는 2025년 1월 1일 폐지</b>돼 지금은 휴직 중에 매달 전액을 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">복직하지 못하고 퇴사하게 되더라도 이미 받은 급여를 돌려줄 필요가 없다는 뜻이기도 합니다. 휴직 중 생활비 계획을 세우기가 훨씬 쉬워졌습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>실제로 얼마를 받는지 계산해 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #4338ca; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">월급별 육아휴직급여 계산 예시</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@debc9d82e866356f5b3112fb28d59ca4b8d0d74f/tistory/upgrade/img/yh_month.png" alt="육아휴직급여 개월차별 월 상한액" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">개월차별 월 상한</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #4338ca; color: #ffffff; padding: 10px; border: 1px solid #4338ca;">통상임금</th>
+<th style="background: #4338ca; color: #ffffff; padding: 10px; border: 1px solid #4338ca;">1~3개월</th>
+<th style="background: #4338ca; color: #ffffff; padding: 10px; border: 1px solid #4338ca;">4~6개월</th>
+<th style="background: #4338ca; color: #ffffff; padding: 10px; border: 1px solid #4338ca;">7개월~</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">200만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">200만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">200만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">160만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center; background: #eef2ff;">300만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center; background: #eef2ff;">250만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center; background: #eef2ff;">200만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center; background: #eef2ff;">160만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">150만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">150만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">150만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">120만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">통상임금 300만 원이라면 1년 동안 약 2,190만 원(250×3 + 200×3 + 160×6)을 받는 셈입니다. 고용24의 모의계산으로 내 금액을 미리 볼 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>한부모라면 더 받습니다.</b></p>
+<h2 style="border-left: 6px solid #4338ca; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">한부모 육아휴직급여 우대</h2>
+<p data-ke-size="size16">한부모 근로자는 첫 3개월 월 상한이 <b>300만 원</b>으로 높습니다. 4개월부터는 일반 기준(4~6개월 200만 원, 7개월부터 160만 원)이 적용됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">한부모가족 증명서 등 한부모임을 확인할 서류가 필요하니 신청 전에 주민센터에서 미리 발급받아 두세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예를 들어 통상임금 320만 원인 한부모 근로자는 첫 3개월 동안 매달 300만 원, 4~6개월은 200만 원, 7개월부터 160만 원을 받습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">일반 근로자보다 첫 3개월에 150만 원을 더 받는 셈입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">한부모 우대가 적용되는지는 육아휴직급여를 신청할 때 고용센터가 서류로 확인하니, 신청서에 한부모 여부를 빠뜨리지 말고 표시하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>부부가 함께 쓰면 금액이 크게 늘어납니다.</b></p>
+<h2 style="border-left: 6px solid #4338ca; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">6+6 부모육아휴직제 특례</h2>
+<p data-ke-size="size16">자녀가 생후 <b>18개월 이내</b>일 때 부모가 모두 육아휴직을 쓰면 첫 6개월은 통상임금 100%에 월 상한이 단계적으로 올라갑니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #4338ca; color: #ffffff; padding: 10px; border: 1px solid #4338ca;">개월차</th>
+<th style="background: #4338ca; color: #ffffff; padding: 10px; border: 1px solid #4338ca;">1인 월 상한</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">1~2개월</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">250만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center; background: #eef2ff;">3개월</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center; background: #eef2ff;">300만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">4개월</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">350만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center; background: #eef2ff;">5개월</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center; background: #eef2ff;">400만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">6개월</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">450만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">부모 각각 6개월을 쓰면 1인 최대 2,000만 원, 부부 합산 최대 4,000만 원입니다. 따로 신청서는 없고 각자 육아휴직급여를 신청하면 고용센터가 적용합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>휴직 전에 확인할 것도 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #4338ca; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">휴직 전 확인할 체크리스트</h2>
+<p data-ke-size="size16">휴직을 시작하기 전에 몇 가지를 확인해 두면 급여를 놓치지 않습니다. 특히 고용보험 가입 기간과 회사 신청 시점이 중요합니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>고용보험 피보험 단위기간 180일 이상인지</li>
+<li>회사에 휴직 시작 30일 전까지 신청했는지</li>
+<li>통상임금에 들어가는 고정 수당이 무엇인지</li>
+<li>배우자와 휴직 시기를 어떻게 나눌지</li>
+</ul>
+<p data-ke-size="size16">부부가 함께 쓸 계획이라면 자녀 생후 18개월 안에 두 사람 모두 시작해야 6+6 특례를 받습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">한 사람이 먼저 쓰고 다른 사람이 늦게 시작하면 특례 기간을 놓칠 수 있으니 날짜를 미리 계산해 두세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">휴직 기간에도 건강보험료는 줄어든 금액으로 내거나 복직 후 정산하는 경우가 많으니 회사에 함께 확인하면 좋습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">회사가 육아휴직을 거부하거나 휴직을 이유로 불이익을 주는 것은 법으로 금지돼 있습니다. 이런 일이 생기면 관할 고용노동지청이나 고용노동부 고객상담센터(1350)에 상담할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">복직 뒤에는 휴직 전과 같은 업무나 같은 수준의 임금을 받는 자리로 돌아가는 것이 원칙입니다. 복직 날짜를 회사와 미리 정해 두면 마찰을 줄일 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청 기한을 놓치면 받을 수 없습니다.</b></p>
+<h2 style="border-left: 6px solid #4338ca; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신청 기간과 방법</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@735ad7a21623a035d66aa9b97d9f219e7f1510e2/tistory/upgrade/img/yh_flow.png" alt="육아휴직급여 신청 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">신청 순서</span></p>
+<p data-ke-size="size16">휴직 시작 1개월 뒤부터 신청할 수 있고, <b>휴직이 끝난 날부터 12개월 안</b>에 해야 합니다. 이 기한이 지나면 받지 못합니다.</p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>회사에 휴직 30일 전까지 신청</li>
+<li>사업주가 육아휴직 확인서를 고용센터에 제출</li>
+<li>고용24 온라인 또는 고용센터 방문 신청</li>
+<li>매달 또는 몇 달치를 모아서 신청 가능</li>
+</ol>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>휴직 중 받을 수 있는 다른 지원도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #4338ca; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">휴직 중 함께 받는 지원</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>부모급여: 0세 월 100만 원, 1세 월 50만 원</li>
+<li>아동수당: 나이 기준에 따라 매달 지급</li>
+<li>첫만남이용권: 출생 때 바우처</li>
+</ul>
+<p data-ke-size="size16">육아휴직급여와 이 지원들은 함께 받을 수 있습니다. 휴직 중 회사에서 따로 금품을 받으면 급여가 줄어들 수 있으니 미리 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">휴직 대신 근무시간을 줄이는 육아기 근로시간 단축도 있습니다. 주 10시간까지는 통상임금 100%를 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #4338ca; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">육아휴직급여 2026 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 2026년에 최대 얼마까지 받나요?</b><br />A. 일반은 첫 3개월 월 250만 원, 6+6 특례는 6개월차 월 450만 원까지입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 사후지급금이 아직 있나요?</b><br />A. 없습니다. 2025년 1월에 폐지돼 매달 전액을 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 신청은 언제까지 해야 하나요?</b><br />A. 휴직이 끝난 날부터 12개월 안입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 계약직도 받을 수 있나요?</b><br />A. 고용보험 가입 기간 180일 이상 등 조건을 채우면 받을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 통상임금에는 무엇이 들어가나요?</b><br />A. 기본급과 매달 고정으로 받는 수당입니다. 회사 인사팀에 확인하면 정확합니다.</p>
+<h2 style="border-left: 6px solid #4338ca; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 육아휴직급여 2026 핵심 요약</h2>
+<div data-polished="1" style="background: #eef2ff; border-left: 5px solid #4338ca; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 첫 3개월 <b>월 250만 원</b>, 4~6개월 200만 원, 7개월부터 160만 원이 상한입니다.<br />② 사후지급금은 폐지돼 <b>매달 전액</b>을 받고, 한부모는 첫 3개월 300만 원입니다.<br />③ 부모가 함께 쓰면 6+6 특례로 <b>월 최대 450만 원</b>, 신청은 종료 후 12개월 안입니다.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 고용노동부 육아휴직급여 안내, 고용보험법 시행령(2025년 개편), 고용24. 개인별 금액은 고용24 모의계산이나 고용노동부 고객상담센터(1350)에서 확인하세요.</p>
