@@ -60,7 +60,7 @@
 <tr><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">150만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">150만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">150만 원</td><td style="padding: 10px; border: 1px solid #c7d2fe; text-align: center;">120만 원</td></tr>
 </tbody>
 </table>
-<p data-ke-size="size16">통상임금 300만 원이라면 1년 동안 약 2,190만 원(250×3 + 200×3 + 160×6)을 받는 셈입니다. 고용24의 모의계산으로 내 금액을 미리 볼 수 있습니다.</p>
+<p data-ke-size="size16">통상임금 300만 원이라면 1년 동안 약 2,310만 원(250×3 + 200×3 + 160×6)을 받는 셈입니다. 고용24의 모의계산으로 내 금액을 미리 볼 수 있습니다.</p>
 
 <p data-ke-size="size16">&nbsp;</p>
 <p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>한부모라면 더 받습니다.</b></p>
