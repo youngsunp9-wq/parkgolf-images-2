@@ -74,7 +74,7 @@
 <p data-ke-size="size16">다만 법을 고쳐야 시행할 수 있어 아직 실제 공급 일정은 나오지 않았습니다. 공고가 나오면 다시 정리해 드리겠습니다.</p>
 
 <p data-ke-size="size16">&nbsp;</p>
-<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청 전에 확인할 조건도 정리했습니다.</b></p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>부모님이 도와주실 때 살펴볼 점도 있습니다.</b></p>
 <h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">부모님이 도와줄 때 주의할 점</h2>
 <p data-ke-size="size16">자녀의 청약을 위해 부모님이 계약금 등을 보태 주시는 경우가 많습니다. 이때 금액이 크면 증여세 문제가 생길 수 있으니 미리 확인하세요.</p>
 
@@ -94,7 +94,7 @@
 <p data-ke-size="size16">무엇보다 자녀가 직접 공고를 읽고 판단하도록 돕는 것이 중요합니다. 부모님은 일정과 서류를 함께 챙겨 주는 역할을 맡으시면 됩니다.</p>
 
 <p data-ke-size="size16">&nbsp;</p>
-<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>우리 가족에게 맞는 유형은 무엇일까요?</b></p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청 전에 확인할 조건도 정리했습니다.</b></p>
 <h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">청약 전에 꼭 확인할 조건</h2>
 <p data-ke-size="size16">뉴홈은 공공분양이라 누구나 신청할 수 있는 것이 아닙니다. 신청하는 사람뿐 아니라 함께 사는 가족까지 집이 없어야 하는 경우가 대부분입니다.</p>
 <ul style="line-height: 1.9;" data-ke-list-type="disc">
