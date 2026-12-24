@@ -1,0 +1,152 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 24일</p>
+<p data-ke-size="size16"><b>실업크레딧을 신청하면 실업급여를 받는 동안 국민연금 보험료의 75%를 나라가 내 주고, 본인은 한 달 최대 16,640원만 냅니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예전 글에는 금액을 적지 못했습니다. 이번에는 2026년 보험료율 9.5%를 적용한 국민연금공단의 최신 안내로 금액, 조건, 신청 기한을 모두 정리했습니다.</p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">실업크레딧 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@2dc490c7bddc7a931ac88156e4cb965bd8b793ca/tistory/upgrade/img/uc_key.png" alt="실업크레딧 2026 국민연금 보험료 75% 지원 핵심 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">핵심 정리</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">항목</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">지원</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">국민연금 보험료의 75%</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">본인부담</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">25%, 월 최대 16,640원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">기간</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">평생 최대 12개월</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">기한</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">구직급여 종료일 다음 달 15일까지</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">자동으로 적용되지 않습니다. 실업급여를 받고 있어도 따로 신청하지 않으면 그 기간은 국민연금 가입기간으로 쌓이지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>내가 대상인지부터 확인해 볼까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">지원 대상 조건</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>18세 이상 60세 미만</li>
+<li>국민연금 보험료를 <b>1개월 이상</b> 낸 적이 있는 사람</li>
+<li>고용보험의 구직급여를 30일 이상 받는 사람</li>
+</ul>
+<p data-ke-size="size16">60세가 넘은 뒤에 받는 구직급여 기간은 지원 횟수에서 빠집니다. 59세에 실업급여를 받기 시작했다면 60세 전까지의 기간만 인정됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>재산과 소득이 많으면 제외될 수 있습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">재산 6억 원·소득 1,680만 원 기준</h2>
+<p data-ke-size="size16">재산세 과세표준 합계가 <b>6억 원</b>을 넘거나, 근로소득과 사업소득을 뺀 종합소득이 연 <b>1,680만 원</b>을 넘으면 지원받지 못합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">과세표준은 시세가 아닙니다. 재산세 고지서에 적힌 과세표준 금액을 보면 됩니다. 시세가 6억 원을 넘는 집이라도 과세표준은 그보다 낮은 것이 보통입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">퇴직 전에 받던 월급은 이 소득 기준에 들어가지 않습니다. 이자, 배당, 연금, 기타소득을 주로 본다고 생각하면 쉽습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>금액은 이렇게 계산합니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">얼마나 내고 얼마나 지원받나</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@d8ef052d1be82c5dede6ad0320839dec79adc315/tistory/upgrade/img/uc_pay.png" alt="실업크레딧 본인부담 정부지원 월 최대 금액 2026" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">월 최대 금액</span></p>
+<p data-ke-size="size16">퇴직 전 3개월 평균 소득의 절반을 <b>인정소득</b>으로 봅니다. 상한은 월 70만 원이고, 여기에 보험료율 9.5%를 곱합니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">인정소득</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">보험료(9.5%)</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">정부 75%</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">본인 25%</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">50만 원</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">47,500원</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">35,625원</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">11,875원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">60만 원</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">57,000원</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">42,750원</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">14,250원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">70만 원(상한)</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">66,500원</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">49,860원</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">16,640원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">월급이 140만 원을 넘었던 사람은 대부분 상한인 70만 원이 적용됩니다. 상한 금액은 공단이 안내한 숫자이고, 나머지는 단순 계산이라 끝자리가 조금 다를 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>새해에는 금액이 조금 달라집니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2027년에는 본인부담 17,500원</h2>
+<p data-ke-size="size16">국민연금 보험료율은 2027년에 10%로 오릅니다. 공단은 2027년 실업크레딧을 <b>본인 최대 17,500원, 지원 최대 52,500원</b>으로 예정해 안내하고 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">지원 비율 75%는 그대로입니다. 본인 부담이 한 달 860원 늘어나는 대신 정부 지원도 2,640원 늘어납니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>몇 달이나 받을 수 있는지도 중요합니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">지원 기간, 30일마다 1회</h2>
+<p data-ke-size="size16">구직급여를 받는 날을 30일로 나눠 횟수를 정합니다. 구직급여가 120일이면 4회, 180일이면 6회입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">여러 번 실직하더라도 평생 합쳐 <b>12회</b>까지만 받을 수 있습니다. 12개월을 모두 채우면 본인이 내는 돈은 상한 기준으로 약 20만 원입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">받은 날이 30일이 될 때마다 보험료가 고지되고, 30일이 안 되는 남은 날은 고지되지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청은 두 곳 가운데 편한 곳에서 하면 됩니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신청 방법, 고용센터와 국민연금공단</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@f45c5bf563becb6e7c2ad97f08ff567465d6d608/tistory/upgrade/img/uc_flow.png" alt="실업크레딧 신청 순서 고용센터 국민연금공단" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">신청 순서</span></p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>고용센터: 수급자격 인정이나 실업인정을 신청할 때 함께 신청</li>
+<li>국민연금공단: 누리집, 모바일 앱, 방문, 우편, 팩스, 전화 1355</li>
+</ul>
+<p data-ke-size="size16">가장 쉬운 방법은 고용센터에서 실업급여를 신청하는 날 함께 신청하는 것입니다. 공단에 따로 갈 필요가 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>기한을 놓치면 되돌릴 수 없습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신청 기한, 다음 달 15일</h2>
+<p data-ke-size="size16">구직급여가 끝난 날이 속한 달의 <b>다음 달 15일</b>까지 신청해야 합니다. 1월 20일에 구직급여가 끝났다면 2월 15일이 마지막 날입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">신청한 뒤 본인부담 보험료를 내야 가입기간이 추가됩니다. 고지서를 받고도 내지 않으면 그 달은 인정되지 않으니 자동이체를 해 두면 편합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>실제 상황에 대입하면 훨씬 쉽습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">사례로 보는 실업크레딧</h2>
+<p data-ke-size="size16">월급 250만 원을 받던 45세 직장인이 구직급여를 180일 받는다고 해 보겠습니다. 평균 소득의 절반은 125만 원이지만 상한에 걸려 인정소득은 70만 원입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이 사람은 한 달 16,640원씩 6번, 모두 <b>99,840원</b>을 냅니다. 정부가 약 29만 9천 원을 보태 주고 국민연금 가입기간은 6개월 늘어납니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">같은 기간을 나중에 추후납부로 채우려면 보험료 전액을 본인이 내야 합니다. 그래서 대상이 되는 동안 신청해 두는 편이 훨씬 유리합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">반대로 인정소득이 40만 원대로 낮은 사람은 본인부담도 1만 원 안팎으로 줄어듭니다. 소득이 적었던 사람일수록 부담 없이 가입기간을 채울 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">배우자도 함께 실직했다면 각자 따로 신청해야 합니다. 부부라도 가입기간은 한 사람씩 쌓이기 때문입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그렇다면 정말 신청하는 것이 이득일까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신청하면 좋은 사람</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>가입기간이 <b>10년(120개월)</b>에 조금 모자란 사람</li>
+<li>실직이 잦아 가입기간에 빈 곳이 많은 사람</li>
+<li>노후 연금액을 조금이라도 늘리고 싶은 사람</li>
+</ul>
+<p data-ke-size="size16">국민연금은 10년을 채워야 매달 연금으로 받습니다. 실업크레딧 기간도 이 10년에 들어가므로 몇 달이 모자란 사람에게는 효과가 특히 큽니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">인정소득이 70만 원까지라서 평균 소득이 높았던 사람은 연금액이 크게 늘지 않을 수 있습니다. 예상 연금액은 공단 1355에서 상담받아 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문으로 마무리하겠습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">실업크레딧 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 실업급여를 받으면 자동으로 되나요?</b><br />A. 아닙니다. 고용센터나 국민연금공단에 따로 신청해야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 국민연금을 이미 내고 있어도 되나요?</b><br />A. 됩니다. 공단은 보험료를 내는 중에도 중복해서 납부할 수 있다고 안내합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 조기재취업수당을 받으면 어떻게 되나요?</b><br />A. 구직급여를 실제로 받은 날을 기준으로 봅니다. 개인별 횟수는 공단에 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 실업크레딧만 신청하면 국민연금에 가입되나요?</b><br />A. 아닙니다. 실업크레딧 신청은 가입 신청과 별개입니다. 가입을 원하면 1355로 문의하세요.</p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 실업크레딧 핵심 요약</h2>
+<div data-polished="1" style="background: #f5f3ff; border-left: 5px solid #7c3aed; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 국민연금 보험료 <b>75% 지원</b>, 본인은 월 최대 <b>16,640원</b>(2027년 17,500원 예정).<br />② 평생 <b>12개월</b>, 재산 과세표준 6억 원·종합소득 1,680만 원 초과는 제외.<br />③ 구직급여 종료일 <b>다음 달 15일</b>까지 고용센터나 공단에 신청.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 국민연금공단 전자민원 실업크레딧 안내, 국민연금 온에어 "실업크레딧 제도"(2026-11-24). 2027년 금액은 공단이 예정으로 안내한 값입니다. 개인별 대상 여부는 국민연금 고객센터(1355)에서 확인하세요.</p>
