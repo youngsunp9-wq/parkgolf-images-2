@@ -1,0 +1,190 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 28일</p>
+<p data-ke-size="size16"><b>국민내일배움카드는 5년 동안 직업훈련비 300만 원을 지원하고, 조건이 맞으면 200만 원을 더해 최대 500만 원까지 쓸 수 있습니다.</b></p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">현금을 주는 카드가 아니라 고용24에 등록된 강의를 들을 때 수강료에서 빠지는 방식입니다. 누가 못 받는지, 실제로 얼마를 내는지까지 정리했습니다.</p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국민내일배움카드 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@ff95d0ea39bf8dd030e955e0288b5175ce2cd83d/tistory/upgrade/img/nc_key.png" alt="국민내일배움카드 2026 지원 한도와 자부담 핵심 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">핵심 정리</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">항목</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">지원 한도</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">300만 원, 추가 대상 최대 500만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">본인부담</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">정부 승인 훈련비의 0~55%</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">유효기간</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">5년, 지나면 잔액 소멸</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">신청</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">고용24 또는 고용센터, 상시</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">문의</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">국번 없이 1350</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">학원에 다니는 실업자만 쓰는 카드로 아는 분이 많지만 직장인과 자영업자도 받을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그래도 발급이 안 되는 사람이 있습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">발급 제외 대상부터 확인</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@14b4865ba88bdade63077b778ae7363b1d28884b/tistory/upgrade/img/nc_vs.png" alt="국민내일배움카드 발급 제외 대상과 가능 대상 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">발급 기준 비교</span></p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>공무원, 사립학교 교직원</li>
+<li>75세 이상</li>
+<li>대규모 기업 직원 가운데 45세 미만이면서 월 임금 300만 원 이상</li>
+<li>월 소득 500만 원 이상 특수형태근로종사자</li>
+<li>창업 1년 미만이거나 연 매출 4억 원 이상 자영업자</li>
+<li>졸업까지 2년 이상 남은 대학생, 고등학교 1~2학년</li>
+<li>생계급여를 받는 사람(조건부 수급자는 가능)</li>
+</ul>
+<p data-ke-size="size16">대기업 조건은 <b>세 가지가 모두</b> 맞아야 제외입니다. 월급이 많아도 45세가 넘었다면 이 항목에는 걸리지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>한도를 200만 원 더 받는 사람은 누구일까요?</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">200만원 추가 지원 대상</h2>
+<p data-ke-size="size16">기본 300만 원을 다 쓴 뒤 아래에 해당하면 <b>200만 원</b>을 더 받을 수 있습니다. 모두 합쳐 500만 원을 넘지는 못합니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>기간제, 파견, 단시간, 일용 근로자로 일하는 사람</li>
+<li>기초생활수급자, 차상위계층</li>
+<li>장애인, 한부모가족</li>
+<li>자립준비청년, 북한이탈주민</li>
+<li>고용위기지역이나 특별고용지원업종 종사자</li>
+</ul>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 이전 글의 "비정규직 100만 원 추가"는 200만 원으로 바로잡았습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">추가 한도는 자동으로 붙지 않습니다. 증빙서류를 들고 고용센터를 방문해 신청해야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>한도만큼 중요한 것이 본인부담입니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">자부담은 왜 과정마다 다를까</h2>
+<p data-ke-size="size16">본인이 내는 비율은 보통 <b>15~55%</b>입니다. 그 직종의 취업률이 높을수록 적게 내고, 취미로 많이 듣는 과정일수록 많이 냅니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">수강료 100만 원</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">내가 낼 돈</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">자부담 15%</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">15만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">자부담 35%</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">35만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">자부담 55%</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">55만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">저소득층, 장애인, 한부모가족처럼 보호가 필요한 사람은 부담이 없거나 매우 낮습니다. 정확한 금액은 고용24 훈련과정 상세 화면에 나옵니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>수백만 원짜리 과정은 계산이 또 다릅니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">K-디지털·국가기간 훈련은 별도 계산</h2>
+<p data-ke-size="size16">국가기간·전략산업직종 훈련과 K-디지털 트레이닝은 훈련비가 300만 원을 넘어도 한 번은 한도와 관계없이 지원받을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예전에는 전액 무료로 알려졌지만 2026년부터 <b>훈련비의 최대 10%</b>를 본인이 내도록 바뀌었다는 안내가 나와 있습니다. 취약계층은 면제됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">무료라는 광고만 보고 신청하지 말고 과정 상세 화면의 자비부담액을 확인하세요. 기회가 한 번뿐이라 과정 선택도 신중해야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>수업을 들으면서 받는 돈도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">훈련장려금은 누가 받나</h2>
+<p data-ke-size="size16">실업 상태이거나 주 15시간 미만으로 일하면서 <b>140시간 이상</b> 과정을 들으면 훈련장려금이 나올 수 있습니다. 교통비와 식비에 보태는 돈입니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>한 달 출석률이 80%에 못 미치면 지급되지 않음</li>
+<li>실업급여를 받는 동안에는 지급되지 않음</li>
+<li>금액은 과정과 하루 훈련시간, 출석일에 따라 다름</li>
+</ul>
+<p data-ke-size="size16">훈련이 끝나고 30일 안에 만족도 조사를 하지 않으면 마지막 달 장려금을 놓칠 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이제 신청 순서를 따라가 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">고용24 신청 방법 4단계</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@a5dcf1c93dc7aa35f0016c73bab9d6e5977b8d0e/tistory/upgrade/img/nc_flow.png" alt="국민내일배움카드 고용24 신청 순서 4단계" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">신청 순서</span></p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>실업 상태라면 고용24에서 구직 신청</li>
+<li>국민내일배움카드 발급 신청서 작성</li>
+<li>심사 뒤 실물 카드 수령</li>
+<li>훈련과정 검색 후 수강 신청과 결제</li>
+</ol>
+<p data-ke-size="size16">재직자와 자영업자는 구직 신청 없이 카드부터 신청하면 됩니다. 다만 K-디지털 트레이닝 같은 긴 과정은 일하는 중이라도 구직 신청이 필요합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>카드를 받은 뒤 과정을 고르는 요령입니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">좋은 훈련과정 고르는 법</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>취업률과 수강평을 함께 보기</li>
+<li>실제 수업 시간과 출석 기준 확인</li>
+<li>교재비와 재료비가 따로 있는지 문의</li>
+<li>자격증 과정이면 시험 일정과 맞는지 확인</li>
+</ul>
+<p data-ke-size="size16">강의 수가 많은 인기 자격증이라도 자부담률이 높으면 총비용이 비쌀 수 있습니다. 같은 자격증 과정을 세 곳쯤 비교해 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">온라인 과정은 시간 조절이 쉽지만 정해진 진도율을 채워야 합니다. 일정이 바쁜 직장인은 주말반과 비교해서 고르는 편이 좋습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>중간에 그만두면 손해가 있습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">중도 포기하면 한도가 깎입니다</h2>
+<p data-ke-size="size16">질병이나 사고 같은 사정 없이 그만두면 다음에 쓸 한도가 줄어듭니다. 포기한 횟수에 따라 차감액이 커집니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">중도 포기</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">추가로 깎이는 한도</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">1회</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">20만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">2회</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">50만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">3회</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">100만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">아프거나 취업이 돼서 그만둔다면 바로 훈련기관과 고용센터에 알리고 증빙을 남기세요. 대리 출석은 부정수급이라 받은 돈의 몇 배를 물어낼 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>나이와 상황별로 쓰는 방법도 다릅니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">이런 사람은 이렇게 쓰세요</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">상황</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">추천하는 방법</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">퇴사 직후</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">구직 신청 후 140시간 이상 과정</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">재직 중</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">주말·온라인 단기 과정</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">50대 재취업</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">요양보호사, 조경 등 자격 과정</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">직무 전환</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">K-디지털 트레이닝 상담부터</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">과정을 정하지 못했다면 고용센터 상담을 먼저 받는 것이 좋습니다. 상담에서 훈련이 필요하다고 인정돼야 수강할 수 있는 과정도 있기 때문입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">한도 300만 원을 한 번에 다 쓰지 말고 자격증과 실무 과정을 나눠 계획하면 5년 동안 알차게 쓸 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>새해에 바뀌는 점도 궁금하실 겁니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2027년에 달라지는 점은</h2>
+<p data-ke-size="size16">12월 28일 현재 2027년 한도나 자부담 비율을 바꾼다는 <b>공식 공고는 확인하지 못했습니다</b>. 온라인의 2027년 안내 글도 대부분 지금 기준을 옮긴 것입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">지금 카드를 받아도 5년 동안 쓸 수 있으니 필요하다면 미리 발급받아 두어도 됩니다. 인기 과정은 연초에 빨리 마감되므로 개강일부터 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 모았습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국민내일배움카드 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 직장인도 신청할 수 있나요?</b><br />A. 가능합니다. 대규모 기업 직원은 나이와 월 임금 기준만 추가로 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 5년이 지나면 남은 돈은 어떻게 되나요?</b><br />A. 모두 사라집니다. 훈련이 더 필요하면 카드를 다시 신청해야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 실업급여를 받으면서 써도 되나요?</b><br />A. 훈련비 지원은 받을 수 있습니다. 다만 훈련장려금은 실업급여와 함께 나오지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 65세도 받을 수 있나요?</b><br />A. 75세 미만이고 다른 제외 조건에 걸리지 않으면 신청할 수 있습니다.</p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 국민내일배움카드 핵심 요약</h2>
+<div data-polished="1" style="background: #eff6ff; border-left: 5px solid #1d4ed8; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 5년간 <b>300만 원</b>, 추가 대상이면 최대 <b>500만 원</b>.<br />② 본인부담은 보통 <b>15~55%</b>, 과정 상세 화면에서 확인.<br />③ 신청은 고용24, 중도 포기하면 다음 한도가 깎입니다.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 고용24 국민내일배움카드 발급안내, 고용노동부 국민내일배움카드 운영규정 안내. 발급 여부와 자부담은 고용센터 심사와 훈련과정에 따라 달라집니다.</p>
