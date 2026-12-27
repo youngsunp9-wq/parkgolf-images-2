@@ -1,0 +1,164 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 28일</p>
+<p data-ke-size="size16"><b>2027년 1월 1일부터 코스피와 코스닥의 모든 상장사가 정보보호 공시를 해야 합니다.</b> 매출 3,000억 원 이상이라는 기준이 사라지면서 대상이 약 4배로 늘어납니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">첫 제출 기한은 2027년 6월 30일입니다. 무엇이 바뀌는지, 투자자가 어떤 숫자를 봐야 하는지 정리했습니다.</p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">정보보호 공시 2027 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@2f7c382c4f55901ca7b22e8a75df7448c1f6a584/tistory/upgrade/img/is_cnt.png" alt="정보보호 공시 의무 기업 수 666곳에서 2700곳으로 확대" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">대상 기업 수</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #334155; color: #ffffff; padding: 10px; border: 1px solid #334155;">구분</th>
+<th style="background: #334155; color: #ffffff; padding: 10px; border: 1px solid #334155;">지금</th>
+<th style="background: #334155; color: #ffffff; padding: 10px; border: 1px solid #334155;">2027년부터</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">상장사</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">매출 3,000억 원 이상</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">전체(스팩 제외)</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center; background: #f8fafc;">ISMS 의무 기업</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center; background: #f8fafc;">일부만 해당</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center; background: #f8fafc;">새로 포함</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">금융사·공공기관</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">예외</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">예외 삭제</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center; background: #f8fafc;">소기업</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center; background: #f8fafc;">예외</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center; background: #f8fafc;">2029년부터 적용</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">비상장 기업이라도 정보보호 관리체계(ISMS) 인증을 의무로 받는 곳은 대상입니다. 플랫폼과 게임, 클라우드 회사가 여기에 들어갑니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>애초에 무엇을 공개하는 제도일까요?</b></p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">정보보호 공시로 공개되는 내용</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>정보기술 투자액 가운데 정보보호에 쓴 돈</li>
+<li>정보보호를 맡은 인력 수</li>
+<li>인증과 평가, 점검을 받은 현황</li>
+<li>이용자를 위한 정보보호 활동</li>
+</ul>
+<p data-ke-size="size16">회사가 해킹에 얼마나 대비하는지를 숫자로 비교할 수 있게 만든 제도입니다. 2022년부터 일정 규모가 넘는 기업에 의무가 됐습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">재무제표에는 보안 투자가 따로 드러나지 않습니다. 그래서 회사끼리 견주어 보려면 이 공시가 가장 편한 자료입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>왜 지금 대상을 넓혔을까요?</b></p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">대상이 넓어진 배경</h2>
+<p data-ke-size="size16">정부는 통신사 유심 정보 유출, 카드사 고객 정보 유출, 무단 소액결제 사고가 이어지자 2025년 10월 <b>범부처 정보보호 종합대책</b>을 냈습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이때 공시 대상을 666곳에서 상장사 전체인 약 2,700곳으로 넓히겠다고 밝혔고, 2026년 10월 20일 국무회의에서 시행령 개정안이 통과됐습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>날짜를 순서대로 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">시행 일정과 첫 제출일</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@170e174fef4026624c8237a68f21a98c29832041/tistory/upgrade/img/is_time.png" alt="정보보호 공시 의무화 일정 2027년 2029년" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">주요 일정</span></p>
+<p data-ke-size="size16">새로 대상이 된 회사는 <b>2027년 6월 30일</b>까지 공시해야 합니다. 이때 내는 내용은 2026년 한 해의 투자와 인력 현황입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이미 지나간 해의 자료를 모아야 하므로 연초부터 회계와 인사 자료를 나누는 작업이 시작될 것으로 보입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>예외가 사라진 업종도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">금융사와 공공기관도 포함</h2>
+<p data-ke-size="size16">그동안 금융회사와 전자금융업자, 공공기관은 다른 법으로 관리된다는 이유로 빠져 있었습니다. 이 예외 규정이 삭제됐습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">은행과 증권사의 보안 투자를 같은 양식으로 비교할 수 있게 되는 셈입니다. 고객 정보를 많이 가진 업종이라 투자자가 관심 있게 볼 만합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>작은 회사에는 시간을 더 줍니다.</b></p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">소기업은 2029년부터</h2>
+<p data-ke-size="size16">중소기업기본법 시행령에서 정한 소기업은 <b>2029년 1월 1일</b>부터 적용됩니다. 전담 인력이 없는 회사의 부담을 고려한 유예입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">다만 매출이 늘어 소기업에서 벗어나면 그전에 의무가 생길 수 있습니다. 성장하는 코스닥 기업이라면 해마다 확인해야 하는 부분입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>지키지 않으면 어떻게 될까요?</b></p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">과태료 1천만원, 실효성 논란</h2>
+<p data-ke-size="size16">공시를 하지 않거나 검증과 수정 요청에 따르지 않으면 <b>1천만 원 이하</b> 과태료를 물 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">큰 회사에는 부담이 작은 금액이라 효과가 약하다는 지적이 있습니다. 대신 공시를 빠뜨렸다는 사실 자체가 평판에 남는다는 점은 무시하기 어렵습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>투자자라면 어떤 숫자를 봐야 할까요?</b></p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">투자자가 볼 숫자 3가지</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #334155; color: #ffffff; padding: 10px; border: 1px solid #334155;">숫자</th>
+<th style="background: #334155; color: #ffffff; padding: 10px; border: 1px solid #334155;">보는 방법</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">보안 투자 비중</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">전체 정보기술 투자 가운데 몇 %인가</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center; background: #f8fafc;">전담 인력</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center; background: #f8fafc;">직원 수에 비해 충분한가</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">3년 변화</td><td style="padding: 10px; border: 1px solid #cbd5e1; text-align: center;">사고 뒤에만 반짝 늘지 않았나</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">금액만 보면 큰 회사가 늘 앞섭니다. 같은 업종끼리 <b>비중</b>으로 비교해야 의미가 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">숫자가 갑자기 크게 바뀌었다면 실제 투자가 늘었는지, 계산 기준이 달라졌는지 설명을 찾아보세요. 공시 첫해에는 회사마다 기준이 들쭉날쭉할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>보안 투자는 실제로 늘고 있을까요?</b></p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">보안 투자는 얼마나 늘었나</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@aa9d5c5ed534ab6e33222b2fe66badb2623f16c0/tistory/upgrade/img/is_inv.png" alt="정보보호 공시 기업 투자 합계 2022년부터 2025년 추이" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">투자 합계 추이</span></p>
+<p data-ke-size="size16">공시 기업의 정보보호 투자 합계는 2022년 약 1조 5,072억 원에서 2025년 약 2조 4,230억 원으로 늘었습니다. 3년 사이 약 <b>61%</b> 증가입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">대상이 넓어지면 합계는 더 커지지만 이는 회사 수가 늘어난 영향도 있습니다. 2027년 수치를 전년과 바로 비교하면 착각하기 쉽습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>보안 관련주에는 호재일까요?</b></p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">보안 관련주, 이렇게 따져 보기</h2>
+<p data-ke-size="size16">공시 의무가 생긴다고 바로 보안 제품 주문이 늘어나는 것은 아닙니다. 컨설팅과 인증 지원 수요가 먼저 생기고 장비와 솔루션 투자는 회사 사정에 따라 갈릴 수 있습니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>중소 상장사를 고객으로 많이 둔 회사인지</li>
+<li>일회성 매출인지, 해마다 받는 구독 매출인지</li>
+<li>실제 수주가 공시로 확인되는지</li>
+</ul>
+<p data-ke-size="size16">정책 기대만으로 오른 주가는 실적이 확인되지 않으면 되돌아오기도 합니다. 분기보고서의 수주잔고를 함께 보는 습관이 도움이 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>회사 담당자라면 준비가 급합니다.</b></p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">새로 대상이 된 회사의 준비</h2>
+<p data-ke-size="size16">처음 공시하는 회사는 숫자를 모으는 일부터 막힙니다. 보안 제품 구입비와 유지보수비, 외부 관제 비용이 여러 부서에 흩어져 있기 때문입니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>2026년 정보기술 비용에서 보안 비용을 따로 분류</li>
+<li>보안 업무를 맡은 직원과 외주 인력 집계</li>
+<li>계산한 근거를 문서로 보관</li>
+</ul>
+<p data-ke-size="size16">정부는 바뀐 내용을 담은 가이드라인과 컨설팅을 지원할 계획입니다. 나중에 검증을 받을 수 있으니 <b>근거 자료</b>를 남기는 것이 숫자만큼 중요합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">회사 주주라면 주주총회나 투자자 문의 창구에서 공시 준비 상황을 물어볼 수도 있습니다. 답변의 구체적인 정도만 봐도 보안을 얼마나 챙기는 회사인지 짐작할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>직접 찾아보는 방법도 어렵지 않습니다.</b></p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">정보보호 공시 찾아보는 법</h2>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>검색창에 "정보보호 공시 종합 포털" 입력</li>
+<li>회사 이름이나 연도로 검색</li>
+<li>투자액과 인력, 인증 현황 확인</li>
+<li>같은 업종의 다른 회사와 비교</li>
+</ol>
+<p data-ke-size="size16">한국인터넷진흥원이 운영하는 포털에서 무료로 볼 수 있습니다. 새로 대상이 된 회사의 자료는 2027년 6월 말 이후에 한꺼번에 올라올 것으로 보입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">정보보호 공시 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 코넥스 기업도 대상인가요?</b><br />A. 이번 개정은 코스피와 코스닥 상장법인 기준입니다. 다만 ISMS 인증 의무 대상이면 상장 여부와 관계없이 포함됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 첫 공시는 언제 나오나요?</b><br />A. 제출 기한이 매년 6월 30일이라 2027년 상반기에 나옵니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 스팩도 공시하나요?</b><br />A. 기업인수목적회사는 제외됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 공시한 회사는 안전하다고 봐도 되나요?</b><br />A. 아닙니다. 투자와 인력을 공개하는 제도이지 사고가 없다는 보증은 아닙니다.</p>
+<h2 style="border-left: 6px solid #334155; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 정보보호 공시 핵심 요약</h2>
+<div data-polished="1" style="background: #f8fafc; border-left: 5px solid #334155; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① <b>2027년 1월 1일</b>부터 코스피·코스닥 전체 상장사 의무.<br />② 첫 제출은 <b>6월 30일</b>까지, 소기업은 2029년부터.<br />③ 금액보다 <b>투자 비중과 3년 변화</b>를 보세요.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 과학기술정보통신부 정보보호산업법 시행령 개정 발표 보도(이슈온 2026-10-22), 법률신문 해설. 대상 기업 수는 발표 시점에 따라 차이가 있습니다. 이 글은 투자 권유가 아닙니다.</p>
