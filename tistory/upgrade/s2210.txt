@@ -1,0 +1,192 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 28일</p>
+<p data-ke-size="size16"><b>고령자 매입임대주택은 만 65세 이상 무주택 어르신이 시중 시세의 40% 수준으로 사는 공공임대입니다.</b> 자격을 유지하면 사는 기간에 제한이 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이전 글에 적은 시세 30%는 일반 매입임대 기준이라 고쳤습니다. 2026년 실제 공고에 나온 소득과 자산 금액으로 내가 되는지 확인해 보세요.</p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">고령자 매입임대주택 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@3533392d0ec21933e9b7d85b9324b469554115c4/tistory/upgrade/img/sr_key.png" alt="고령자 매입임대주택 2026 나이 임대료 거주기간 핵심" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">핵심 정리</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">항목</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">대상</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">만 65세 이상 무주택세대구성원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">임대료</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">시중 시세의 40% 수준</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">계약</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">2년마다 재계약, 거주기간 제한 없음</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">주택</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">다가구·다세대·아파트 등 기존 주택</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">문의</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">LH 1600-1004</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">새로 짓는 아파트 단지가 아니라 동네에 이미 있는 집을 LH가 사서 빌려주는 방식입니다. 살던 동네를 떠나지 않아도 되는 점이 큰 장점입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>누가 먼저 들어갈 수 있을까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">1순위와 2순위 자격</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">순위</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">대상</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">1순위</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">생계·의료급여 수급자, 지원대상 한부모가족</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">1순위</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">수급자·차상위 저소득 고령자</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">1순위</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">주거지원 시급가구, 소득 70% 이하 장애인</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">2순위</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">소득 50% 이하이면서 자산 기준 충족</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">2순위</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">소득 100% 이하 장애인(자산 기준 충족)</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">1순위 신청자를 먼저 뽑고 집이 남을 때 2순위로 넘어갑니다. 인기 지역은 1순위에서 끝나는 경우도 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">주거지원 시급가구는 최저주거기준에 못 미치는 집에 살거나 소득에 비해 월세 부담이 큰 가구입니다. 수급자가 아니어도 여기에 해당하는지 상담해 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>2순위라면 소득표를 봐야 합니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2순위 소득 기준, 1인 267만원</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@a388024ff61b2e255ad057792b18030ec63c636e/tistory/upgrade/img/sr_inc.png" alt="고령자 매입임대 2순위 월평균소득 50% 가구원수별 금액" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">소득 기준</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">가구원</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">월 소득 50% 이하</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">1인</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">2,669,354원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">2인</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">3,519,762원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">3인</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">4,084,215원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">4인</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">4,401,101원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">세금을 떼기 전 금액이고 같은 세대 가족의 소득을 모두 더합니다. 근로소득뿐 아니라 사업소득, 재산소득, 기타소득도 들어갑니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>소득이 맞아도 재산에서 걸릴 수 있습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">자산과 자동차 기준</h2>
+<p data-ke-size="size16">2026년 기준은 총자산 <b>2억 4,500만 원 이하</b>, 자동차는 <b>4,542만 원 이하</b>입니다. 2순위와 장애인 신청자에게 적용됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">총자산은 부동산, 예금, 자동차를 더하고 빚을 뺀 금액입니다. 지금 사는 전셋집의 보증금도 재산으로 잡힌다는 점을 놓치지 마세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">자동차가 여러 대면 가장 비싼 한 대로 봅니다. 새해에는 금액이 바뀔 수 있으니 신청하는 공고의 표를 다시 확인해야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>무주택 기준은 생각보다 넓습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">자녀와 함께 살면 무주택 확인</h2>
+<p data-ke-size="size16">본인뿐 아니라 <b>세대구성원 전원</b>이 집과 분양권을 갖고 있지 않아야 합니다. 같은 주소에 사는 자녀나 자녀의 배우자가 집을 갖고 있으면 문제가 됩니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">배우자는 주소가 달라도 함께 봅니다. 자녀와 주소를 나눌 계획이라면 공고일 전에 정리돼 있어야 하고, 실제로 따로 살아야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>한 달에 얼마를 내게 될까요?</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">보증금과 월세 조절하는 법</h2>
+<p data-ke-size="size16">금액은 집마다 달라 계약할 때 정확히 나옵니다. 대신 보증금과 월세를 서로 바꿀 수 있습니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">바꾸는 방법</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">2026년 공고 예시</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">보증금 300만 원 더 내기</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">월세 15,000원 감소</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">보증금 300만 원 줄이기</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">월세 8,750원 증가</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">목돈이 조금 있다면 보증금을 올리는 쪽이 유리합니다. 은행에 300만 원을 넣어 매달 15,000원의 이자를 받기는 쉽지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">수급자 등은 보증금을 월세 12개월분까지 낮출 수 있고, 생계급여와 주거급여를 함께 받는 분은 보증금 없이 월세로 돌리는 제도도 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신청은 온라인보다 방문이 기본입니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신청 방법과 준비 서류</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@3a397f1d2b3c33082cb59963721d42bc095a7553/tistory/upgrade/img/sr_flow.png" alt="고령자 매입임대주택 신청 순서 행정복지센터 접수" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">신청 순서</span></p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>LH 청약플러스나 행정복지센터에서 공고 확인</li>
+<li>접수 기간에 주민등록지 행정복지센터 방문</li>
+<li>소득·자산·주택 심사</li>
+<li>예비입주자 순번 발표 후 차례대로 계약</li>
+</ol>
+<p data-ke-size="size16">신분증, 신청서, 주민등록표 등본과 초본이 기본입니다. 수급자나 장애인 증명서, 가족관계증명서도 해당하면 챙기세요. 서류는 <b>공고일 이후 발급</b>한 것이어야 합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>공고가 짧게 나오는 점을 조심해야 합니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">공고는 언제 나올까</h2>
+<p data-ke-size="size16">정해진 날짜 없이 지역마다 나옵니다. 인천은 2026년 2차 공고를 9월 22일에 내고 10월 13일부터 <b>단 사흘</b>만 접수했습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">공고일에 그 자치구에 주민등록이 있어야 하고 옆 동네 물량에는 신청할 수 없었습니다. 이사를 앞두고 있다면 주소를 옮기는 시점까지 생각해야 합니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>LH 청약플러스에서 관심 지역 알림 신청</li>
+<li>행정복지센터 복지 담당자에게 연락처 남기기</li>
+<li>자녀가 대신 공고를 확인해 주기</li>
+</ul>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>뽑혀도 바로 이사하는 것은 아닙니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">예비입주자로 뽑힌 뒤</h2>
+<p data-ke-size="size16">모집은 대부분 <b>예비입주자</b>를 뽑는 것입니다. 살던 사람이 나가고 수리가 끝나야 차례가 오므로 상당한 기간을 기다릴 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">기다리는 동안 집을 사거나 소득이 크게 늘면 자격을 잃습니다. 전화번호가 바뀌면 LH에 꼭 알려야 연락을 놓치지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">집을 보러 갈 때는 계단과 승강기, 화장실 손잡이, 병원까지 거리를 확인하세요. 한번 들어가면 오래 살 집이라 월세보다 중요한 기준입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자녀가 도와주면 훨씬 수월한 일도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">부모님 대신 자녀가 챙길 일</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>공고 확인과 관심 지역 알림 설정</li>
+<li>가족의 주택 소유 여부 미리 점검</li>
+<li>부모님 소득과 예금, 자동차 금액 정리</li>
+<li>대리 신청이면 위임장과 신분증 준비</li>
+</ul>
+<p data-ke-size="size16">접수 기간이 짧아 서류를 떼다가 끝나는 일이 많습니다. 어떤 서류가 필요한지 미리 적어 두고 공고가 나온 날 바로 발급받으세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>다른 공공임대와도 비교해 보세요.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">다른 어르신 임대주택과 비교</h2>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">종류</th>
+<th style="background: #7c3aed; color: #ffffff; padding: 10px; border: 1px solid #7c3aed;">특징</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">고령자 매입임대</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">동네 기존 주택, 시세 40% 수준</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">영구임대</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">아파트 단지, 저소득층 중심</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">국민임대</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center;">30년 임대, 시세 60~80%</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">전세임대</td><td style="padding: 10px; border: 1px solid #ddd6fe; text-align: center; background: #f5f3ff;">살 집을 직접 고르면 LH가 계약</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">한 곳만 기다리지 말고 자격이 되는 유형에 함께 지원하는 것이 좋습니다. 어디가 맞는지 헷갈리면 마이홈 상담전화 1600-1004에서 물어보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">고령자 매입임대주택 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 만 64세인데 신청할 수 있나요?</b><br />A. 공고일에 만 65세 이상이어야 합니다. 배우자가 65세를 넘었다면 배우자 이름으로 알아보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 임대료가 시세의 30% 아닌가요?</b><br />A. 일반 매입임대 안내가 30% 수준이고, LH 고령자형 안내는 40% 수준입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 몇 년까지 살 수 있나요?</b><br />A. 2년마다 재계약하며 자격을 유지하면 거주기간 제한이 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 이미 매입임대에 사는데 옮길 수 있나요?</b><br />A. 2026년 공고에서는 고령자 매입임대에 이미 사는 사람은 신청할 수 없었습니다.</p>
+<h2 style="border-left: 6px solid #7c3aed; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 고령자 매입임대 핵심 요약</h2>
+<div data-polished="1" style="background: #f5f3ff; border-left: 5px solid #7c3aed; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 만 65세 이상 무주택, 임대료는 <b>시세 40%</b> 수준.<br />② 2순위 소득은 1인 <b>약 267만 원</b>, 자산 2억 4,500만 원 이하.<br />③ 접수가 며칠뿐이니 <b>공고 알림</b>을 꼭 켜 두세요.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: LH 고령자 매입임대주택 안내, LH 인천지역본부 2026년 2차 고령자 매입임대 예비입주자 모집공고(2026-09-22), 마이홈포털 매입임대 자산 기준. 금액과 자격은 공고마다 다르므로 신청할 공고문을 확인하세요.</p>
