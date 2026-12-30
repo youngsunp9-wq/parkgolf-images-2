@@ -1,0 +1,201 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 31일</p>
+<p data-ke-size="size16"><b>해외주식 양도소득세는 1년 순수익에서 250만 원을 뺀 금액의 22%입니다.</b> 1,000만 원을 벌었다면 165만 원을 냅니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2026년에 판 주식은 <b>2027년 5월</b>에 직접 신고해야 합니다. 계산법과 신고 순서, 새해부터 할 수 있는 절세 방법을 정리했습니다.</p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">해외주식 양도소득세 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@de3062d7c8ecd2235ca6844f6739b001542c8d72/tistory/upgrade/img/ft_key.png" alt="해외주식 양도소득세 기본공제 세율 신고 기간 핵심 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">핵심 정리</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">항목</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">기본공제</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">한 사람에 1년 250만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">세율</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">양도소득세 20% + 지방소득세 2%</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">대상 기간</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">2026년 1월 1일부터 12월 31일까지 판 주식</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">신고</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">2027년 5월, 본인이 직접</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">해외 상장 ETF</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">해외주식과 똑같이 과세</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">회사가 처리해 주는 연말정산과 다릅니다. 증권사가 세금을 미리 떼지도 않으므로 신고를 잊으면 그대로 가산세로 이어집니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>내 수익이면 얼마를 낼지 계산해 보겠습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">해외주식 세금 계산법과 예시</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@1e39df9488e8b104dc802313c263b849b0247b4e/tistory/upgrade/img/ft_tax.png" alt="해외주식 순수익별 양도소득세 계산 예시 그래프" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">수익별 세금</span></p>
+<p data-ke-size="size16">계산식은 하나입니다. <b>(1년 순수익 - 250만 원) × 22%</b>입니다. 순수익은 번 돈에서 잃은 돈과 매매 수수료를 뺀 금액입니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">1년 순수익</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">세금을 매기는 금액</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">세금</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">200만 원</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">0원</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">0원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">500만 원</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">250만 원</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">55만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">1,000만 원</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">750만 원</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">165만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">3,000만 원</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">2,750만 원</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">605만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">아직 팔지 않은 주식의 평가이익은 들어가지 않습니다. 실제로 팔아서 <b>확정된 손익</b>만 계산합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그런데 주가가 그대로여도 세금이 나올 수 있습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">환율이 오르면 세금도 늘어납니다</h2>
+<p data-ke-size="size16">세금은 달러가 아니라 <b>원화</b>로 계산합니다. 살 때와 팔 때의 환율을 각각 적용하므로 환율이 오른 만큼도 이익으로 잡힙니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예를 들어 1만 달러에 사서 1만 달러에 팔아도, 환율이 1,300원에서 1,400원이 됐다면 원화로는 100만 원을 번 셈입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">반대로 환율이 내렸다면 달러로는 이익이어도 원화 이익은 줄어듭니다. 증권사 앱의 달러 수익률만 보고 세금을 짐작하면 틀리기 쉽습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>손실 난 종목은 세금을 줄이는 데 쓸 수 있습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">손익통산, 손실로 세금 줄이기</h2>
+<p data-ke-size="size16">같은 해에 판 주식끼리는 이익과 손실을 합칩니다. 증권사가 달라도, 나라가 달라도 모두 더합니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">상황</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">손실 종목 보유</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">손실 종목 매도</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">A종목 이익</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">1,500만 원</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">1,500만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">B종목 손실</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">반영 안 됨</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">-600만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">세금</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">275만 원</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">143만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">이 예시에서는 손실 종목을 판 것만으로 세금이 <b>132만 원</b> 줄었습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 19px;" data-ke-size="size18">⚠️ 남은 손실은 다음 해로 넘길 수 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>국내주식 손실도 합칠 수 있을까요?</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국내주식 손실과 합칠 수 있나</h2>
+<p data-ke-size="size16">이전 글에서 국내주식과는 상계되지 않는다고 적었는데 정확하지 않아 바로잡습니다. <b>세금을 매기는 국내주식</b>의 손익은 해외주식과 합칠 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">대주주가 판 상장주식이나 비상장주식이 여기에 해당합니다. 일반 개인이 장내에서 판 국내주식은 원래 세금을 매기지 않으므로 손실도 쓸 수 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">부동산이나 파생상품의 손익과도 합치지 않습니다. 250만 원 공제도 국내와 해외를 통틀어 한 번만 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>언제 판 것까지 2026년 수익일까요?</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">연말 매도, 2026년분인지 확인하는 법</h2>
+<p data-ke-size="size16">기준은 주문한 날이 아니라 <b>결제일</b>입니다. 12월 31일에 가까워서 판 주식은 결제가 해를 넘겨 2027년 수익이 됩니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">시장</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">2026년분 마지막 거래일</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">미국</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">현지 12월 29일</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">대만</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">12월 29일</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">일본·홍콩</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">12월 28일</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">이보다 늦게 팔았다면 신고는 <b>2028년 5월</b>입니다. 증권사마다 마감 시각이 조금 다르니 거래 내역의 결제일을 직접 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>5월이 되면 이 순서대로 하면 됩니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2027년 5월 홈택스 신고 순서</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@f162b94e1160a2c060eb40ec161ae54ea33fa402/tistory/upgrade/img/ft_flow.png" alt="해외주식 양도소득세 홈택스 신고 순서" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">신고 순서</span></p>
+<ol style="line-height: 1.9;" data-ke-list-type="decimal">
+<li>증권사 앱에서 양도소득세 계산 자료 받기</li>
+<li>여러 증권사를 썼다면 손익 모두 합치기</li>
+<li>홈택스 세금신고에서 양도소득세 정기신고 선택</li>
+<li>국외주식 거래 내역 입력 뒤 제출</li>
+<li>지방소득세 신고까지 마치기</li>
+</ol>
+<p data-ke-size="size16">증권사가 준 계산 자료를 내면 복잡한 명세서를 따로 쓰지 않아도 됩니다. 스마트폰 손택스에서도 신고할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>직접 하기 어렵다면 다른 방법도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">증권사 신고대행, 이럴 때 편합니다</h2>
+<p data-ke-size="size16">많은 증권사가 봄에 신고대행을 받습니다. 보통 <b>3~4월</b>에 앱에서 신청하고, 비용은 무료이거나 1만 원 안팎입니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>증권사 한 곳만 썼다면 대행이 가장 편함</li>
+<li>두 곳 이상이면 다른 증권사 자료도 받아 주는지 확인</li>
+<li>신청 기간이 끝나면 5월에 직접 신고</li>
+</ul>
+<p data-ke-size="size16">각 증권사에 따로 대행을 맡기면 250만 원 공제가 겹쳐 잘못 신고될 수 있습니다. 반드시 <b>한 곳에서 합쳐</b> 신고하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>2026년에 복귀계좌를 쓴 분은 하나 더 챙기세요.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국내시장 복귀계좌(RIA) 감면</h2>
+<p data-ke-size="size16">2026년에는 해외주식을 팔아 국내 주식에 다시 투자하면 양도소득세를 줄여 주는 계좌가 있었습니다. 감면은 <b>2027년 5월 신고</b> 때 적용됩니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">판 시기</th>
+<th style="background: #1d4ed8; color: #ffffff; padding: 10px; border: 1px solid #1d4ed8;">감면율</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">2026년 5월까지</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">100%</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">6월부터 7월까지</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center; background: #eff6ff;">80%</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">8월부터 12월까지</td><td style="padding: 10px; border: 1px solid #bfdbfe; text-align: center;">50%</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">한도는 매도금액 5,000만 원이고, 1년 안에 원금을 빼면 혜택이 사라집니다. 2025년 12월 23일 이전부터 가진 주식만 대상이었습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">새해에도 이어지는지는 확인되지 않았습니다. 이미 만든 계좌라면 돈을 빼기 전에 1년이 지났는지 꼭 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>신고를 놓치면 얼마나 더 낼까요?</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">신고 안 하면 붙는 가산세</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>무신고 가산세: 낼 세금의 20%</li>
+<li>납부지연 가산세: 밀린 세금에 하루 0.022%</li>
+</ul>
+<p data-ke-size="size16">세금 165만 원을 신고하지 않았다면 가산세만 <b>33만 원</b>입니다. 여기에 늦은 날수만큼 이자처럼 더 붙습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">늦었더라도 스스로 신고하는 편이 낫습니다. 국세청은 증권사의 거래 자료를 볼 수 있어 그냥 지나가기를 기대하기 어렵습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>새해에는 이렇게 준비해 보세요.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2027년에 미리 하는 절세 습관</h2>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>수익이 큰 종목은 두 해로 나눠 팔아 공제 두 번 받기</li>
+<li>11월쯤 올해 확정 손익을 미리 계산하기</li>
+<li>12월 중순까지 손실 종목 정리 여부 결정하기</li>
+<li>수수료와 환전 비용까지 넣어 비교하기</li>
+</ul>
+<p data-ke-size="size16">배우자에게 주식을 증여한 뒤 파는 방법은 주의해야 합니다. 증여받고 <b>1년 안에</b> 팔면 처음 산 가격으로 세금을 계산합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">세금만 보고 좋은 종목을 서둘러 파는 것은 손해일 수 있습니다. 투자 판단이 먼저이고 절세는 그다음입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">해외주식 양도소득세 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 수익이 250만 원 이하여도 신고하나요?</b><br />A. 낼 세금은 없지만 원칙은 신고 대상입니다. 이전 글의 "신고 의무가 없다"는 설명은 바로잡습니다. 손실이 났을 때도 자료를 정리해 두세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 배당금도 여기에 들어가나요?</b><br />A. 아닙니다. 배당금은 배당소득으로 따로 과세합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 부부는 공제를 각각 받나요?</b><br />A. 네. 한 사람에 250만 원씩입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 국내에 상장된 해외 ETF도 같나요?</b><br />A. 다릅니다. 국내 상장 해외 ETF는 배당소득세 방식으로 과세합니다.</p>
+<h2 style="border-left: 6px solid #1d4ed8; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 해외주식 양도소득세 핵심 요약</h2>
+<div data-polished="1" style="background: #eff6ff; border-left: 5px solid #1d4ed8; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 순수익에서 <b>250만 원</b>을 빼고 <b>22%</b>.<br />② 2026년에 판 주식은 <b>2027년 5월</b>에 직접 신고.<br />③ 모든 증권사 손익을 합치고, 놓치면 <b>가산세 20%</b>.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 국세청 양도소득세 확정신고 안내(2026-05-04)를 정리한 자료, 뉴시스(2026-12-26). 2027년 신고 일정은 국세청 공지로 확인하세요. 이 글은 세무 상담이나 투자 권유가 아닙니다.</p>
