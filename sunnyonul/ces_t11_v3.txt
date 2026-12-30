@@ -13,7 +13,7 @@
 <p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>먼저 달력부터 펴 보겠습니다. 쉬는 날과 발표 날이 바짝 붙어 있습니다.</b></p>
 
 <div data-toc="1" style="background: #f5f8fd !important; border: 1px solid #dbe4f3 !important; border-radius: 12px !important; padding: 18px 22px !important; margin: 0 0 28px !important;"><p style="margin: 0 0 8px !important; font-weight: 800 !important; color: #0b1f3a !important; font-size: 19px !important;">📑 목차</p><ol style="margin: 0 !important; padding-left: 22px !important; line-height: 1.8 !important; font-size: 18px !important;"><li style="margin: 4px 0 !important;"><a href="#toc1" style="color: #1e3a8a !important; text-decoration: none !important;">CES 2027 개막 전 증시 달력, 쉬는 날 먼저 확인</a></li><li style="margin: 4px 0 !important;"><a href="#toc2" style="color: #1e3a8a !important; text-decoration: none !important;">CES 2027 관련주, 세 묶음으로 나눠 보기</a></li><li style="margin: 4px 0 !important;"><a href="#toc3" style="color: #1e3a8a !important; text-decoration: none !important;">삼성과 현대차 휴머노이드, 손이냐 몸이냐</a></li><li style="margin: 4px 0 !important;"><a href="#toc4" style="color: #1e3a8a !important; text-decoration: none !important;">LG전자 클로이드, 바퀴에서 두 다리로</a></li><li style="margin: 4px 0 !important;"><a href="#toc5" style="color: #1e3a8a !important; text-decoration: none !important;">부스 없는 현대차, 기아와 현대모비스가 대신</a></li><li style="margin: 4px 0 !important;"><a href="#toc6" style="color: #1e3a8a !important; text-decoration: none !important;">빚투가 늘어난 로봇주, 왜 위험 신호일까</a></li><li style="margin: 4px 0 !important;"><a href="#toc7" style="color: #1e3a8a !important; text-decoration: none !important;">좋은 발표에도 주가가 내리는 이유</a></li><li style="margin: 4px 0 !important;"><a href="#toc8" style="color: #1e3a8a !important; text-decoration: none !important;">공시로 확인하는 법, 기사와 계약은 다르다</a></li><li style="margin: 4px 0 !important;"><a href="#toc9" style="color: #1e3a8a !important; text-decoration: none !important;">CES 2027 개막 전 점검표 5가지</a></li><li style="margin: 4px 0 !important;"><a href="#toc10" style="color: #1e3a8a !important; text-decoration: none !important;">CES 2027 관련주 자주 묻는 질문</a></li><li style="margin: 4px 0 !important;"><a href="#toc11" style="color: #1e3a8a !important; text-decoration: none !important;">📌 CES 2027 관련주 핵심 요약</a></li></ol></div><h2 id="toc1" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 개막 전 증시 달력, 쉬는 날 먼저 확인</h2>
-<p style="text-align: center;"><img src="https://raw.githubusercontent.com/youngsunp9-wq/parkgolf-images-2/56ce050a519f8cff43b25613e565eda530a4dcf9/sunnyonul/img2/t11_cal.png" alt="CES 2027 개막 전 국내 증시 휴장 개장 일정" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">CES 2027 개막 전 증시 달력 · 자료: 한국거래소, 각 회사 · 파인더스 경제인사이트 작성</span></p>
+<p style="text-align: center;"><img src="https://raw.githubusercontent.com/youngsunp9-wq/parkgolf-images-2/a9457e1e404362134a140e4f069aedee2c5c4abb/sunnyonul/img2/t11_cal.png" alt="CES 2027 개막 전 국내 증시 휴장 개장 일정" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">CES 2027 개막 전 증시 달력 · 자료: 한국거래소, 각 회사 · 파인더스 경제인사이트 작성</span></p>
 
 
 <table style="width: 100%; border-collapse: collapse; font-size: 16px; margin: 12px 0 20px;">
@@ -55,7 +55,7 @@
 <p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>가장 큰 관심을 받는 두 로봇도 자세히 보면 방향이 다릅니다.</b></p>
 
 <h2 id="toc3" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">삼성과 현대차 휴머노이드, 손이냐 몸이냐</h2>
-<p style="text-align: center;"><img src="https://raw.githubusercontent.com/youngsunp9-wq/parkgolf-images-2/4741b879d3c74e3622696ff1ae2262b235d2e3b9/sunnyonul/img2/t11_robot.png" alt="삼성전자 현대차그룹 휴머노이드 로봇 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">삼성과 현대차그룹 휴머노이드 비교 · 자료: 중앙일보 · 파인더스 경제인사이트 작성</span></p>
+<p style="text-align: center;"><img src="https://raw.githubusercontent.com/youngsunp9-wq/parkgolf-images-2/e4aca997b8b4508b07df353f99ba02eda765df70/sunnyonul/img2/t11_robot.png" alt="삼성전자 현대차그룹 휴머노이드 로봇 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">삼성과 현대차그룹 휴머노이드 비교 · 자료: 중앙일보 · 파인더스 경제인사이트 작성</span></p>
 
 
 <table style="width: 100%; border-collapse: collapse; font-size: 16px; margin: 12px 0 20px;">
@@ -140,9 +140,7 @@
 
 
 <p data-ke-size="size16">&nbsp;</p>
-<p>작년 이맘때를 떠올려 보면 이해가 쉽습니다. CES 2026 기간에도 관련주가 모두 오르지는 않았습니다.</p>
-<p data-ke-size="size16">&nbsp;</p>
-<p>새 로봇을 내놓은 회사는 올랐지만, 이름만 함께 오르내리던 종목 가운데는 내린 곳도 있었습니다.</p>
+<p>작년 이맘때를 떠올려 보면 이해가 쉽습니다. CES 2026 기간에도 관련주가 모두 오르지는 않았습니다. 크게 오른 회사도 있었지만, 새 로봇을 선보이고도 내린 회사가 있었습니다.</p>
 
 
 <p data-ke-size="size16">&nbsp;</p>
@@ -170,7 +168,7 @@
 <p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이 방법으로 다음 주에 확인할 질문을 만들어 봤습니다.</b></p>
 
 <h2 id="toc9" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 개막 전 점검표 5가지</h2>
-<p style="text-align: center;"><img src="https://raw.githubusercontent.com/youngsunp9-wq/parkgolf-images-2/898519c48abeed8a8eb34b5cfcd617314c3ece4d/sunnyonul/img2/t11_check.png" alt="CES 2027 관련주 개막 전 점검표" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">CES 2027 관련주 점검표 · 파인더스 경제인사이트 작성</span></p>
+<p style="text-align: center;"><img src="https://raw.githubusercontent.com/youngsunp9-wq/parkgolf-images-2/dfd3b32ec6e946bd8923ddccb522788339ebe7b0/sunnyonul/img2/t11_check.png" alt="CES 2027 관련주 개막 전 점검표" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">CES 2027 관련주 점검표 · 파인더스 경제인사이트 작성</span></p>
 
 
 <ul>
