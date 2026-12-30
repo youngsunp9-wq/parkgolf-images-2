@@ -1,0 +1,196 @@
+<p>__THUMB__</p>
+<p style="font-size: 13px; color: #888; margin: 0 0 16px 0;" data-ke-size="size16">최종 업데이트: 2026년 12월 31일</p>
+<p data-ke-size="size16"><b>국민연금을 받으면서 일해도 월 소득이 519만 3,511원 미만이면 연금이 깎이지 않습니다.</b> 월급으로 따지면 약 632만 원까지입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2026년 6월 17일에 기준이 200만 원 올라간 덕분입니다. 내 월급이 괜찮은지, 이미 깎인 돈은 돌려받는지 차례로 정리했습니다.</p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국민연금 감액 기준 한눈에</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@cdb5101cd9e5e4bf557740e1fad592fc64f6c235/tistory/upgrade/img/np_key.png" alt="국민연금 노령연금 감액 기준 519만원 핵심 정리" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">핵심 정리</span></p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">항목</th>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">예전</th>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">지금</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">감액 시작 소득</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">월 319만 3,511원 초과</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">월 519만 3,511원 이상</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">감액 구간</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">5개</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">3개</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">적용 소득</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">2024년 소득까지</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">2025년 소득부터</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">정부는 해마다 약 10만 명이 감액 없이 연금을 받을 것으로 봅니다. 다만 감액 제도가 완전히 없어진 것은 아닙니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>519만 원은 월급을 말하는 것이 아닙니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">월급 632만원까지 괜찮은 이유</h2>
+<p data-ke-size="size16">기준이 되는 것은 통장에 찍히는 월급이 아니라 <b>소득금액</b>입니다. 총급여에서 근로소득공제를 뺀 금액입니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">1년 총급여</th>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">월 소득금액</th>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">감액</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">6,000만 원</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">약 394만 원</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">없음</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">7,200만 원</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">약 489만 원</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">없음</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">7,586만 원</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">약 519만 원</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">경계</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">8,000만 원</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">약 552만 원</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">있음</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">연봉 약 <b>7,586만 원</b>, 한 달 632만 원 정도가 경계입니다. 상여금과 수당도 총급여에 들어가므로 월급만 보지 말고 1년 전체로 계산하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>모든 수입이 다 들어가는 것도 아닙니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">감액에 들어가는 소득과 빠지는 소득</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@0b4fc78fe82bd452b86cf1074b5e82d8904466ab/tistory/upgrade/img/np_vs.png" alt="국민연금 감액 대상 소득과 제외 소득 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">소득 구분</span></p>
+<p data-ke-size="size16">일해서 번 돈인 근로소득과 사업소득만 봅니다. 이자, 배당금, 연금저축과 IRP에서 받는 돈은 아무리 많아도 감액과 관계가 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">부동산 임대로 버는 돈은 <b>사업소득</b>에 들어갑니다. 임대소득은 빠진다고 적은 글도 있으니, 임대 수입이 큰 분은 공단에 직접 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">사업소득도 매출 전체가 아니라 경비를 뺀 금액으로 계산합니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">그래서 은퇴 뒤 생활비를 월급, 사적연금, 배당금으로 나눠 받으면 같은 돈을 벌어도 감액을 피하기 쉽습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">부부라면 각자의 소득을 따로 보므로 배우자의 월급은 내 연금에 영향을 주지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>기준을 넘으면 얼마나 깎일까요?</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">519만원을 넘으면 깎이는 금액</h2>
+<p style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/youngsunp9-wq/parkgolf-images-2@870da4b22ff42ccc7c0af5b4d5a6fd506d9fe6e2/tistory/upgrade/img/np_cut.png" alt="월 소득금액별 국민연금 감액 추정액 그래프" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #888;">감액 추정</span></p>
+<p data-ke-size="size16">기준을 넘는 순간 <b>한 달 15만 원</b>부터 시작합니다. 넘은 금액이 커질수록 더 깎입니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">월 소득금액</th>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">한 달 감액</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">519만 3,511원 미만</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">0원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">619만 3,511원 미만까지</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">15만 원부터 30만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">719만 3,511원 미만까지</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">30만 원부터 50만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">그 이상</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">50만 원 이상</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">아무리 많이 벌어도 연금의 <b>절반</b>까지만 깎입니다. 연금이 월 80만 원이면 최대 40만 원입니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>몇천 원 차이로 15만 원이 갈릴 수도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">경계에 있다면 조심할 점</h2>
+<p data-ke-size="size16">월 소득금액이 518만 원이면 감액이 없지만 520만 원이면 약 15만 원이 깎입니다. 소득은 2만 원 늘었는데 손에 쥐는 돈은 줄어드는 셈입니다.</p>
+<ul style="line-height: 1.9;" data-ke-list-type="disc">
+<li>연말 상여금이 있는지</li>
+<li>프리랜서 수입을 함께 신고하는지</li>
+<li>일한 달이 1년 중 몇 달인지</li>
+</ul>
+<p data-ke-size="size16">월 소득은 1년 소득을 <b>일한 달수</b>로 나눠 계산합니다. 몇 달만 일했다면 12로 나누는 것이 아니므로 생각보다 높게 나올 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이미 깎인 돈은 돌려받을 수 있습니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2025년에 깎인 연금 환급</h2>
+<p data-ke-size="size16">새 기준은 <b>2025년 소득</b>부터 거슬러 적용합니다. 2025년 기준선은 월 508만 9,062원입니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">항목</th>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">환급 시작</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">2026년 7월 말부터 차례로</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">신청</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">필요 없음, 자동 입금</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">대상</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">약 10만 명</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">평균 금액</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">한 사람 약 60만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">공단이 국세청의 소득 자료를 확인한 뒤 돌려줍니다. 2025년에 연금이 줄었는데 아직 소식이 없다면 국민연금 고객센터 1355에 물어보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">감액 때문에 못 받던 <b>부양가족연금</b>도 함께 받을 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>감액은 평생 이어지는 것이 아닙니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">감액은 최대 5년만</h2>
+<p data-ke-size="size16">감액은 연금을 받을 나이가 된 때부터 <b>5년 동안</b>만 적용합니다. 그 뒤에는 소득이 얼마든 연금을 전부 받습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예를 들어 63세에 연금을 받기 시작했다면 68세부터는 월급이 많아도 깎이지 않습니다. 5년 안에 일을 그만두면 그때부터 다시 전액이 나옵니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">일을 시작하거나 그만두면 공단에 알려야 합니다. 신고가 늦으면 더 받은 연금을 나중에 돌려줘야 할 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>소득이 아주 높다면 다른 선택도 있습니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">연기연금으로 미루는 방법</h2>
+<p data-ke-size="size16">감액을 피하기 어렵다면 연금을 늦게 받는 방법이 있습니다. 1년 늦출 때마다 연금이 <b>7.2%</b>씩 늘고, 5년이면 36%가 늘어납니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">원래 연금</th>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">5년 미룬 뒤</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">월 80만 원</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">약 108만 8천 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">월 100만 원</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">136만 원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">월 150만 원</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">204만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">오래 받을수록 유리하지만 그동안 받지 못한 연금도 생각해야 합니다. 건강이 좋지 않거나 생활비가 급하다면 맞지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>연금이 늘면 건강보험료도 살펴야 합니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">건강보험료까지 함께 보기</h2>
+<p data-ke-size="size16">자녀의 건강보험에 피부양자로 올라 있다면 연금과 다른 소득을 더해 <b>1년 2,000만 원</b>을 넘는지 확인하세요. 넘으면 지역가입자가 되어 보험료를 따로 냅니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">직장에 다니면 직장가입자가 되어 월급에서 건강보험료를 냅니다. 퇴직한 뒤에는 지역보험료가 크게 오를 수 있습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">연금을 미뤄 월 수령액이 늘어나면 이 기준을 넘기 쉬워집니다. 감액만 피하려다 보험료가 늘지 않는지 함께 따져 보세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>새해에는 기준이 또 달라질까요?</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">2027년 감액 기준은 어떻게 되나</h2>
+<p data-ke-size="size16">기준선은 가입자 평균소득인 <b>A값에 200만 원</b>을 더한 금액입니다. A값은 해마다 바뀌므로 2027년 기준선도 달라집니다.</p>
+<table style="width: 100%; border-collapse: collapse; margin: 8px 0 20px 0; font-size: 15px;" data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">연도</th>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">A값</th>
+<th style="background: #0f766e; color: #ffffff; padding: 10px; border: 1px solid #0f766e;">감액 시작</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">2025년</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">308만 9,062원</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">508만 9,062원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">2026년</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">319만 3,511원</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center; background: #f0fdfa;">519만 3,511원</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">2027년</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">발표 확인 필요</td><td style="padding: 10px; border: 1px solid #99f6e4; text-align: center;">A값 + 200만 원</td></tr>
+</tbody>
+</table>
+<p data-ke-size="size16">이 글을 고친 12월 31일에는 2027년 A값의 공식 발표를 찾지 못했습니다. 경계에 있는 분은 새해에 공단 누리집의 감액 계산기로 다시 확인하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 정리했습니다.</b></p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">국민연금 감액 자주 묻는 질문</h2>
+<p data-ke-size="size16"><b>Q. 주식 배당금이 많으면 깎이나요?</b><br />A. 깎이지 않습니다. 이자와 배당은 감액에 들어가지 않습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 월급 600만 원이면 어떻게 되나요?</b><br />A. 1년 7,200만 원이면 월 소득금액이 약 489만 원이라 감액이 없습니다.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 조기노령연금도 같은가요?</b><br />A. 다릅니다. 연금을 앞당겨 받는 중에 소득이 기준을 넘으면 지급이 멈출 수 있으니 먼저 공단에 문의하세요.</p>
+
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>Q. 기초연금도 이 기준인가요?</b><br />A. 아닙니다. 기초연금은 소득과 재산을 함께 보는 다른 제도입니다.</p>
+<h2 style="border-left: 6px solid #0f766e; padding: 4px 0 4px 12px; margin: 36px 0 16px 0;" data-ke-size="size26">📌 국민연금 감액 핵심 요약</h2>
+<div data-polished="1" style="background: #f0fdfa; border-left: 5px solid #0f766e; border-radius: 8px; padding: 18px 20px; margin: 0 0 24px 0;">
+<p style="margin: 0; line-height: 1.9;" data-ke-size="size16">① 월 소득금액 <b>519만 3,511원</b> 미만이면 감액 없음.<br />② 연봉으로는 약 <b>7,586만 원</b>까지 괜찮음.<br />③ 2025년에 깎인 연금은 신청 없이 <b>자동 환급</b>.</p>
+</div>
+<p style="font-size: 13px; color: #888;" data-ke-size="size16">참고: 보건복지부 노령연금 감액 제도 개선 발표 보도(디지털타임스·메디컬투데이 2026-06-16). 총급여별 소득금액과 감액 추정은 근로소득공제와 구간별 비율로 계산한 값이며 실제와 다를 수 있습니다.</p>
