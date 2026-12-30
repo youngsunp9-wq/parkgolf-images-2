@@ -1,0 +1,226 @@
+<div data-polished="1" style="font-size: 18px; line-height: 1.85; color: #222;">
+
+<p>__THUMB__</p>
+
+<p>CES 2027 관련주를 검색하면 로봇, 자동차, 가전 회사 이름이 한꺼번에 쏟아집니다. 정작 무엇을 보고 구분해야 하는지 알려 주는 글은 드뭅니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>마침 국내 증시는 연말 휴장에 들어갑니다. 주가창이 멈춘 나흘은 차분히 공부하기 좋은 시간입니다. 개막 전에 알아 둘 기준을 쉬운 말로 정리했습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>먼저 달력부터 펴 보겠습니다. 쉬는 날과 발표 날이 바짝 붙어 있습니다.</b></p>
+
+<div data-toc="1" style="background: #f5f8fd !important; border: 1px solid #dbe4f3 !important; border-radius: 12px !important; padding: 18px 22px !important; margin: 0 0 28px !important;"><p style="margin: 0 0 8px !important; font-weight: 800 !important; color: #0b1f3a !important; font-size: 19px !important;">📑 목차</p><ol style="margin: 0 !important; padding-left: 22px !important; line-height: 1.8 !important; font-size: 18px !important;"><li style="margin: 4px 0 !important;"><a href="#toc1" style="color: #1e3a8a !important; text-decoration: none !important;">CES 2027 개막 전 증시 달력, 쉬는 날 먼저 확인</a></li><li style="margin: 4px 0 !important;"><a href="#toc2" style="color: #1e3a8a !important; text-decoration: none !important;">CES 2027 관련주, 세 묶음으로 나눠 보기</a></li><li style="margin: 4px 0 !important;"><a href="#toc3" style="color: #1e3a8a !important; text-decoration: none !important;">삼성과 현대차 휴머노이드, 손이냐 몸이냐</a></li><li style="margin: 4px 0 !important;"><a href="#toc4" style="color: #1e3a8a !important; text-decoration: none !important;">LG전자 클로이드, 바퀴에서 두 다리로</a></li><li style="margin: 4px 0 !important;"><a href="#toc5" style="color: #1e3a8a !important; text-decoration: none !important;">부스 없는 현대차, 기아와 현대모비스가 대신</a></li><li style="margin: 4px 0 !important;"><a href="#toc6" style="color: #1e3a8a !important; text-decoration: none !important;">빚투가 늘어난 로봇주, 왜 위험 신호일까</a></li><li style="margin: 4px 0 !important;"><a href="#toc7" style="color: #1e3a8a !important; text-decoration: none !important;">좋은 발표에도 주가가 내리는 이유</a></li><li style="margin: 4px 0 !important;"><a href="#toc8" style="color: #1e3a8a !important; text-decoration: none !important;">공시로 확인하는 법, 기사와 계약은 다르다</a></li><li style="margin: 4px 0 !important;"><a href="#toc9" style="color: #1e3a8a !important; text-decoration: none !important;">CES 2027 개막 전 점검표 5가지</a></li><li style="margin: 4px 0 !important;"><a href="#toc10" style="color: #1e3a8a !important; text-decoration: none !important;">CES 2027 관련주 자주 묻는 질문</a></li><li style="margin: 4px 0 !important;"><a href="#toc11" style="color: #1e3a8a !important; text-decoration: none !important;">📌 CES 2027 관련주 핵심 요약</a></li></ol></div><h2 id="toc1" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 개막 전 증시 달력, 쉬는 날 먼저 확인</h2>
+<p style="text-align: center;"><img src="https://raw.githubusercontent.com/youngsunp9-wq/parkgolf-images-2/56ce050a519f8cff43b25613e565eda530a4dcf9/sunnyonul/img2/t11_cal.png" alt="CES 2027 개막 전 국내 증시 휴장 개장 일정" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">CES 2027 개막 전 증시 달력 · 자료: 한국거래소, 각 회사 · 파인더스 경제인사이트 작성</span></p>
+
+
+<table style="width: 100%; border-collapse: collapse; font-size: 16px; margin: 12px 0 20px;">
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>12월 31일~1월 3일</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">국내 증시 휴장</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>1월 4일(월)</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">오전 10시 개장, 마감은 그대로 오후 3시 30분</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>1월 5일(화)</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">낮 12시 삼성전자 발표</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>1월 6일(수)</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">새벽 1시 LG전자, 오전 6시 기아 발표</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>1월 7일(목)</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">새벽 3시 전시장 개장</td></tr>
+</tbody>
+</table>
+
+<p>모두 한국 시간입니다. 새해 첫 거래일은 평소보다 한 시간 늦게 열립니다. 증시 개장식이 있기 때문입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>미국 시장은 12월 31일에도 열립니다. 우리가 쉬는 동안 나온 소식은 1월 4일 아침에 한꺼번에 반영될 수 있습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그럼 관련주는 왜 이렇게 많을까요? 세 묶음으로 나누면 단순해집니다.</b></p>
+
+<h2 id="toc2" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 관련주, 세 묶음으로 나눠 보기</h2>
+
+<ul>
+<li><b>로봇을 만드는 회사</b>: 삼성전자, LG전자, 레인보우로보틱스처럼 완성된 로봇을 내놓는 곳</li>
+<li><b>부품을 만드는 회사</b>: 현대모비스처럼 관절 구동장치나 로봇 손을 만드는 곳</li>
+<li><b>기대를 받는 회사</b>: KH바텍처럼 기술이 비슷해 협력 가능성이 거론되는 곳</li>
+</ul>
+
+<p>세 묶음은 같은 뉴스에도 다르게 움직입니다. 12월에는 완성 로봇 회사보다 부품 쪽이 더 주목받았습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>특히 세 번째 묶음은 조심해서 봐야 합니다. 기술이 비슷하다는 것과 실제로 납품한다는 것은 전혀 다른 이야기입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>가장 큰 관심을 받는 두 로봇도 자세히 보면 방향이 다릅니다.</b></p>
+
+<h2 id="toc3" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">삼성과 현대차 휴머노이드, 손이냐 몸이냐</h2>
+<p style="text-align: center;"><img src="https://raw.githubusercontent.com/youngsunp9-wq/parkgolf-images-2/4741b879d3c74e3622696ff1ae2262b235d2e3b9/sunnyonul/img2/t11_robot.png" alt="삼성전자 현대차그룹 휴머노이드 로봇 비교" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">삼성과 현대차그룹 휴머노이드 비교 · 자료: 중앙일보 · 파인더스 경제인사이트 작성</span></p>
+
+
+<table style="width: 100%; border-collapse: collapse; font-size: 16px; margin: 12px 0 20px;">
+<tbody>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>구분</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;"><b>삼성전자</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;"><b>현대차그룹</b></td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>강점</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">섬세한 손 동작</td><td style="padding: 10px; border: 1px solid #dbe3f5;">균형 잡힌 몸과 힘</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>손가락</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">설계도 기준 5개</td><td style="padding: 10px; border: 1px solid #dbe3f5;">4개</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>바탕 기술</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">스마트폰 소형화, 정밀 가공</td><td style="padding: 10px; border: 1px solid #dbe3f5;">자동차 구동과 전장 부품</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #dbe3f5; background: #f1f5ff; width: 32%;"><b>첫 일터</b></td><td style="padding: 10px; border: 1px solid #dbe3f5;">스마트폰 조립 공정</td><td style="padding: 10px; border: 1px solid #dbe3f5;">미국 자동차 공장, 2028년부터</td></tr>
+</tbody>
+</table>
+
+<p>중앙일보가 12월 30일 보도한 내용을 표로 옮긴 것입니다. 삼성은 폴더블폰의 접히는 부품을 만들며 익힌 기술을 로봇 손가락에 활용한 것으로 알려졌습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>현대차그룹의 아틀라스는 손가락이 네 개입니다. 비용을 줄이면서도 대부분의 작업을 할 수 있다고 판단했기 때문입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>다만 삼성전자가 휴머노이드 공개를 공식 발표한 것은 아닙니다. 1월 5일 낮 12시에 직접 확인해야 할 부분입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>집안일을 맡겠다는 로봇도 있습니다. LG전자 이야기입니다.</b></p>
+
+<h2 id="toc4" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">LG전자 클로이드, 바퀴에서 두 다리로</h2>
+
+<p>지난 CES 2026에서 클로이드는 바퀴로 움직였습니다. 이번에는 두 발로 걷는 모습으로 나올 예정입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>볼 때 확인할 질문은 간단합니다. <b>언제 만들고, 누구에게 팔 것인가</b>입니다. 멋진 시연보다 생산과 판매 계획이 사업의 무게를 보여 줍니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>NH투자증권도 12월 30일 보고서에서 생산과 판매 계획을 LG전자 로봇 사업의 가치를 정할 요소로 꼽았습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그렇다면 전시관을 따로 꾸리지 않는 회사는 볼 필요가 없을까요?</b></p>
+
+<h2 id="toc5" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">부스 없는 현대차, 기아와 현대모비스가 대신</h2>
+
+<p>현대차 이름의 부스는 이번에 없습니다. 대신 기아가 아틀라스를 물류 현장에 쓰는 계획과 새 물류 로봇을 소개합니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>현대모비스는 고객사를 위한 비공개 공간을 열고 로봇 손 시제품을 보여 줍니다. 일반 관람객보다 <b>실제로 부품을 살 회사</b>를 겨냥한 구성입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>관전 포인트는 그룹 밖의 고객입니다. 같은 그룹 공장에만 쓰는 로봇과 다른 회사도 사 가는 로봇은 사업의 크기가 다릅니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>여기까지가 기대라면, 이제 반대편도 봐야 합니다.</b></p>
+
+<h2 id="toc6" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">빚투가 늘어난 로봇주, 왜 위험 신호일까</h2>
+
+<p>빚투는 증권사에서 돈을 빌려 주식을 사는 것을 말합니다. 정식 이름은 신용융자입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>뉴스웨이가 12월 28일 보도한 내용을 보면, 로봇주 6종목의 신용융자는 12월 2일부터 24일 사이 1,991억원에서 3,158억원으로 늘었습니다. 한 달도 안 돼 <b>절반 넘게</b> 불어난 셈입니다.</p>
+
+<ul>
+<li>주가가 오르면 이익도 커집니다</li>
+<li>주가가 많이 내리면 증권사가 주식을 강제로 팝니다</li>
+<li>강제로 나온 매물이 주가를 더 끌어내릴 수 있습니다</li>
+</ul>
+
+<p>그래서 빚으로 산 주식이 많은 종목은 작은 실망에도 크게 흔들리기 쉽습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>실망은 꼭 나쁜 발표에서만 나오는 것이 아닙니다.</b></p>
+
+<h2 id="toc7" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">좋은 발표에도 주가가 내리는 이유</h2>
+
+<p>주가는 미리 움직입니다. 많은 사람이 이미 아는 내용이 그대로 나오면 새로운 소식이 아니게 됩니다. 이때 먼저 산 사람들이 이익을 챙기며 팔 수 있습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>작년 이맘때를 떠올려 보면 이해가 쉽습니다. CES 2026 기간에도 관련주가 모두 오르지는 않았습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p>새 로봇을 내놓은 회사는 올랐지만, 이름만 함께 오르내리던 종목 가운데는 내린 곳도 있었습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p>딱 한 번의 사례라 올해도 똑같다고 말할 수는 없습니다. 다만 "CES가 열리면 무조건 오른다"는 말은 사실과 다릅니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>그럼 기대와 사실은 어떻게 구분할까요? 방법은 의외로 단순합니다.</b></p>
+
+<h2 id="toc8" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">공시로 확인하는 법, 기사와 계약은 다르다</h2>
+
+<p>회사가 큰 계약을 맺으면 금융감독원 전자공시시스템(DART)에 올라옵니다. 회원 가입 없이 누구나 무료로 볼 수 있습니다.</p>
+
+<ul>
+<li><b>1단계</b>: DART 검색창에 회사 이름 입력</li>
+<li><b>2단계</b>: 목록에서 단일판매·공급계약체결 찾기</li>
+<li><b>3단계</b>: 계약 상대, 금액, 기간 읽기</li>
+<li><b>4단계</b>: 금액이 작년 매출의 몇 퍼센트인지 확인</li>
+</ul>
+
+<p>기사에 "기대", "가능성", "거론"이라는 말이 많고 공시가 없다면 아직 계약 전 단계로 보는 편이 안전합니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>이 방법으로 다음 주에 확인할 질문을 만들어 봤습니다.</b></p>
+
+<h2 id="toc9" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 개막 전 점검표 5가지</h2>
+<p style="text-align: center;"><img src="https://raw.githubusercontent.com/youngsunp9-wq/parkgolf-images-2/898519c48abeed8a8eb34b5cfcd617314c3ece4d/sunnyonul/img2/t11_check.png" alt="CES 2027 관련주 개막 전 점검표" style="max-width: 100%; height: auto; border-radius: 10px;" /><br /><span style="font-size: 13px; color: #777;">CES 2027 관련주 점검표 · 파인더스 경제인사이트 작성</span></p>
+
+
+<ul>
+<li><b>직접 전시하는가</b>: 이름만 함께 언급되는 회사는 아닌지</li>
+<li><b>발표 시각을 아는가</b>: 삼성전자 발표는 국내 장이 열려 있을 때 나옵니다</li>
+<li><b>계약이 있는가</b>: DART에서 공급계약을 찾았는지</li>
+<li><b>실적이 받쳐 주는가</b>: 매출과 이익이 늘고 있는지</li>
+<li><b>빌린 돈이 많은가</b>: 신용융자가 갑자기 늘지 않았는지</li>
+</ul>
+
+<p>종목별 12월 종가와 1년 성적표가 궁금하다면 에셋파킹의 <a href="https://assetparking.tndlrs.com/2026/12/ces-2027-year-end-stocks-1230.html" style="color: #2f5bea; font-weight: 700;">CES 2027 시리즈 12편</a>에 표로 정리해 두었습니다.</p>
+
+<div style="background: #fff7ed; border-left: 6px solid #f97316; padding: 16px 18px; margin: 20px 0; border-radius: 8px;">
+⚠️ 이 글은 공개된 발표와 보도를 정리한 정보이며 특정 종목의 매수·매도를 권하지 않습니다. 행사 전 기대감으로 오른 종목은 개막 뒤 차익 매물이 나올 수 있습니다. 투자 판단과 책임은 본인에게 있습니다.
+</div>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>마지막으로 자주 나오는 질문을 모았습니다.</b></p>
+
+<h2 id="toc10" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">CES 2027 관련주 자주 묻는 질문</h2>
+
+<p><b>Q. CES 2027은 언제 열리나요?</b><br>
+A. 현지 시각 1월 6일부터 9일까지입니다. 한국 시간으로는 1월 7일 새벽 3시에 문을 엽니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p><b>Q. 한국 로봇 기업은 얼마나 나가나요?</b><br>
+A. 12월 30일 보도 기준 로봇 기업 674곳 가운데 한국은 117곳입니다. 중국 214곳, 미국 183곳 다음입니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p><b>Q. 레인보우로보틱스도 전시하나요?</b><br>
+A. 네. 산업통상부 공동관에서 이동형 휴머노이드와 네 발 로봇을 선보일 예정이라고 밝혔습니다.</p>
+
+
+<p data-ke-size="size16">&nbsp;</p>
+<p><b>Q. KH바텍은 삼성 로봇에 납품하나요?</b><br>
+A. 협력 가능성이 거론되지만, 삼성 휴머노이드용 공급계약 공시는 확인되지 않았습니다.</p>
+
+<h2 id="toc11" style="font-size: 24px; border-bottom: 2px solid #2f5bea; padding-bottom: 6px; margin-top: 40px;">📌 CES 2027 관련주 핵심 요약</h2>
+
+<div style="background: #f1f5ff; border-left: 6px solid #2f5bea; padding: 16px 18px; margin: 20px 0; border-radius: 8px;">
+· 국내 증시: 12월 31일~1월 3일 휴장, 1월 4일 오전 10시 개장<br>
+· 관련주: 로봇, 부품, 기대감 세 묶음으로 구분<br>
+· 삼성은 손, 현대차그룹은 몸에 강점<br>
+· 로봇주 빚투 증가로 변동성 주의<br>
+· 기대와 계약은 DART 공시로 구분
+</div>
+
+<p style="font-size: 14px; color: #777; margin-top: 30px;">※ 각 회사 발표와 2026년 12월 30일까지의 언론 보도 기준입니다. 일정은 바뀔 수 있습니다.</p>
+
+</div>
