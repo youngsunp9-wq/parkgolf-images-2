@@ -179,7 +179,7 @@
 <p data-ke-size="size16">&nbsp;</p>
 <p data-ke-size="size16">낡은 휴대전화도 서랍에 오래 두지 말고 버리는 것이 좋습니다. 버리기 전에 사진과 연락처를 옮기고 초기화하세요.</p>
 <p data-ke-size="size16">&nbsp;</p>
-<p data-ke-size="size16">배터리가 부풀어 오른 제품은 누르거나 뚫지 말고 주민센터에 어떻게 버릴지 먼저 물어보세요. 집 안에 그대로 오래 두는 것도 위험합니다.</p>
+<p data-ke-size="size16">배터리가 부풀어 오른 제품은 누르거나 뚫지 말고 주민센터에 어떻게 버릴지 먼저 물어보세요. 집 안에 그대로 오래 두는 것도 불이 날 수 있어 위험합니다.</p>
 
 <p data-ke-size="size16">&nbsp;</p>
 <p style="font-size: 20px; line-height: 1.7; color: #2f5bea; margin: 0;" data-ke-size="size18"><b>자주 묻는 질문을 모았습니다.</b></p>
